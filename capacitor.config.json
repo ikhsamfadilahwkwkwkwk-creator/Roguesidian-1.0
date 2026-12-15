@@ -1,0 +1,7 @@
+{
+  "appId": "com.obsidian.citadel",
+  "appName": "Obsidian Citadel",
+  "webDir": "www",
+  "backgroundColor": "#090608",
+  "android": { "allowMixedContent": false }
+}

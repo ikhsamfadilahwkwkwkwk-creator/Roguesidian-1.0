@@ -1,0 +1,5 @@
+{
+ "drop_level_example": "level = clamp(round(1 + 0.35*(stage-1) + 0.12*citadel_upgrades_owned + account_power/1200 + gauss(0, 1.2) + soldier_tree_floor_bonus), 1, 60)",
+ "decoupling_rule": "Roll rarity from the rarity table and level from the level formula with independent RNG draws; never use one to bias the other.",
+ "camera": "new_zoom = old_zoom / 1.30 (range 1/1.25 .. 1/1.35 for the requested 25-35% wider view)"
+}

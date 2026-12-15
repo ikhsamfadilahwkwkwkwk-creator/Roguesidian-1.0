@@ -1,0 +1,5462 @@
+[
+ {
+  "id": "sold_common_light_1",
+  "file": "soldiers/soldier_common_light_1.png",
+  "name": "Dawnlit Slinger",
+  "rarity": "common",
+  "element": "light",
+  "cls": "ranged",
+  "slot": 1,
+  "weapon_variant": 2,
+  "shield_variant": 0,
+  "stats": {
+   "hp": 73,
+   "dmg": 10.5,
+   "heal": 0.0,
+   "attack_speed": 1.2,
+   "range": 6.0,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "passive",
+   "name": "Dawn Resonance",
+   "desc": "+8% attack speed for each other Light soldier deployed.",
+   "unique": false
+  },
+  "passive": "Dawn Resonance: +8% attack speed for each other Light soldier deployed."
+ },
+ {
+  "id": "sold_common_light_2",
+  "file": "soldiers/soldier_common_light_2.png",
+  "name": "Gilded Slinger",
+  "rarity": "common",
+  "element": "light",
+  "cls": "ranged",
+  "slot": 2,
+  "weapon_variant": 0,
+  "shield_variant": 2,
+  "stats": {
+   "hp": 66,
+   "dmg": 9.4,
+   "heal": 0.0,
+   "attack_speed": 1.2,
+   "range": 6.0,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "passive",
+   "name": "Dawn Resonance",
+   "desc": "+8% attack speed for each other Light soldier deployed.",
+   "unique": false
+  },
+  "passive": "Dawn Resonance: +8% attack speed for each other Light soldier deployed."
+ },
+ {
+  "id": "sold_common_light_3",
+  "file": "soldiers/soldier_common_light_3.png",
+  "name": "Halcyon Slinger",
+  "rarity": "common",
+  "element": "light",
+  "cls": "ranged",
+  "slot": 3,
+  "weapon_variant": 3,
+  "shield_variant": 1,
+  "stats": {
+   "hp": 73,
+   "dmg": 10.4,
+   "heal": 0.0,
+   "attack_speed": 1.21,
+   "range": 6.0,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "passive",
+   "name": "Dawn Resonance",
+   "desc": "+8% attack speed for each other Light soldier deployed.",
+   "unique": false
+  },
+  "passive": "Dawn Resonance: +8% attack speed for each other Light soldier deployed."
+ },
+ {
+  "id": "sold_common_light_4",
+  "file": "soldiers/soldier_common_light_4.png",
+  "name": "Seraphic Slinger",
+  "rarity": "common",
+  "element": "light",
+  "cls": "ranged",
+  "slot": 4,
+  "weapon_variant": 2,
+  "shield_variant": 1,
+  "stats": {
+   "hp": 67,
+   "dmg": 9.5,
+   "heal": 0.0,
+   "attack_speed": 1.15,
+   "range": 6.0,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "passive",
+   "name": "Dawn Resonance",
+   "desc": "+8% attack speed for each other Light soldier deployed.",
+   "unique": false
+  },
+  "passive": "Dawn Resonance: +8% attack speed for each other Light soldier deployed."
+ },
+ {
+  "id": "sold_common_light_5",
+  "file": "soldiers/soldier_common_light_5.png",
+  "name": "Radiant Slinger",
+  "rarity": "common",
+  "element": "light",
+  "cls": "ranged",
+  "slot": 5,
+  "weapon_variant": 1,
+  "shield_variant": 1,
+  "stats": {
+   "hp": 66,
+   "dmg": 9.4,
+   "heal": 0.0,
+   "attack_speed": 1.23,
+   "range": 6.0,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "passive",
+   "name": "Dawn Resonance",
+   "desc": "+8% attack speed for each other Light soldier deployed.",
+   "unique": false
+  },
+  "passive": "Dawn Resonance: +8% attack speed for each other Light soldier deployed."
+ },
+ {
+  "id": "sold_common_light_6",
+  "file": "soldiers/soldier_common_light_6.png",
+  "name": "Sunsworn Apprentice",
+  "rarity": "common",
+  "element": "light",
+  "cls": "mage",
+  "slot": 6,
+  "weapon_variant": 1,
+  "shield_variant": 2,
+  "stats": {
+   "hp": 59,
+   "dmg": 13.8,
+   "heal": 0.0,
+   "attack_speed": 0.73,
+   "range": 5.5,
+   "aoe_radius": 2.5
+  },
+  "skill": {
+   "kind": "passive",
+   "name": "Dawn Resonance",
+   "desc": "+8% attack speed for each other Light soldier deployed.",
+   "unique": false
+  },
+  "passive": "Dawn Resonance: +8% attack speed for each other Light soldier deployed."
+ },
+ {
+  "id": "sold_common_light_7",
+  "file": "soldiers/soldier_common_light_7.png",
+  "name": "Candled Novice",
+  "rarity": "common",
+  "element": "light",
+  "cls": "healer",
+  "slot": 7,
+  "weapon_variant": 0,
+  "shield_variant": 1,
+  "stats": {
+   "hp": 78,
+   "dmg": 2.9,
+   "heal": 7.8,
+   "attack_speed": 0.94,
+   "range": 5.0,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "passive",
+   "name": "Dawn Resonance",
+   "desc": "+8% attack speed for each other Light soldier deployed.",
+   "unique": false
+  },
+  "passive": "Dawn Resonance: +8% attack speed for each other Light soldier deployed."
+ },
+ {
+  "id": "sold_common_fire_1",
+  "file": "soldiers/soldier_common_fire_1.png",
+  "name": "Ember Apprentice",
+  "rarity": "common",
+  "element": "fire",
+  "cls": "mage",
+  "slot": 1,
+  "weapon_variant": 0,
+  "shield_variant": 0,
+  "stats": {
+   "hp": 60,
+   "dmg": 14.0,
+   "heal": 0.0,
+   "attack_speed": 0.71,
+   "range": 5.5,
+   "aoe_radius": 2.5
+  },
+  "skill": {
+   "kind": "passive",
+   "name": "Ember Resonance",
+   "desc": "attacks ignite targets, burning for 3s.",
+   "unique": false
+  },
+  "passive": "Ember Resonance: attacks ignite targets, burning for 3s."
+ },
+ {
+  "id": "sold_common_fire_2",
+  "file": "soldiers/soldier_common_fire_2.png",
+  "name": "Cinder Slinger",
+  "rarity": "common",
+  "element": "fire",
+  "cls": "ranged",
+  "slot": 2,
+  "weapon_variant": 0,
+  "shield_variant": 1,
+  "stats": {
+   "hp": 74,
+   "dmg": 10.6,
+   "heal": 0.0,
+   "attack_speed": 1.15,
+   "range": 6.0,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "passive",
+   "name": "Ember Resonance",
+   "desc": "attacks ignite targets, burning for 3s.",
+   "unique": false
+  },
+  "passive": "Ember Resonance: attacks ignite targets, burning for 3s."
+ },
+ {
+  "id": "sold_common_fire_3",
+  "file": "soldiers/soldier_common_fire_3.png",
+  "name": "Scorched Slinger",
+  "rarity": "common",
+  "element": "fire",
+  "cls": "ranged",
+  "slot": 3,
+  "weapon_variant": 3,
+  "shield_variant": 0,
+  "stats": {
+   "hp": 73,
+   "dmg": 10.5,
+   "heal": 0.0,
+   "attack_speed": 1.23,
+   "range": 6.0,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "passive",
+   "name": "Ember Resonance",
+   "desc": "attacks ignite targets, burning for 3s.",
+   "unique": false
+  },
+  "passive": "Ember Resonance: attacks ignite targets, burning for 3s."
+ },
+ {
+  "id": "sold_common_fire_4",
+  "file": "soldiers/soldier_common_fire_4.png",
+  "name": "Pyre Footman",
+  "rarity": "common",
+  "element": "fire",
+  "cls": "melee",
+  "slot": 4,
+  "weapon_variant": 0,
+  "shield_variant": 1,
+  "stats": {
+   "hp": 114,
+   "dmg": 11.4,
+   "heal": 0.0,
+   "attack_speed": 1.01,
+   "range": 1.5,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "passive",
+   "name": "Ember Resonance",
+   "desc": "attacks ignite targets, burning for 3s.",
+   "unique": false
+  },
+  "passive": "Ember Resonance: attacks ignite targets, burning for 3s."
+ },
+ {
+  "id": "sold_common_fire_5",
+  "file": "soldiers/soldier_common_fire_5.png",
+  "name": "Molten Footman",
+  "rarity": "common",
+  "element": "fire",
+  "cls": "melee",
+  "slot": 5,
+  "weapon_variant": 2,
+  "shield_variant": 0,
+  "stats": {
+   "hp": 120,
+   "dmg": 12.0,
+   "heal": 0.0,
+   "attack_speed": 0.99,
+   "range": 1.5,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "passive",
+   "name": "Ember Resonance",
+   "desc": "attacks ignite targets, burning for 3s.",
+   "unique": false
+  },
+  "passive": "Ember Resonance: attacks ignite targets, burning for 3s."
+ },
+ {
+  "id": "sold_common_fire_6",
+  "file": "soldiers/soldier_common_fire_6.png",
+  "name": "Blazing Slinger",
+  "rarity": "common",
+  "element": "fire",
+  "cls": "ranged",
+  "slot": 6,
+  "weapon_variant": 2,
+  "shield_variant": 0,
+  "stats": {
+   "hp": 69,
+   "dmg": 9.8,
+   "heal": 0.0,
+   "attack_speed": 1.21,
+   "range": 6.0,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "passive",
+   "name": "Ember Resonance",
+   "desc": "attacks ignite targets, burning for 3s.",
+   "unique": false
+  },
+  "passive": "Ember Resonance: attacks ignite targets, burning for 3s."
+ },
+ {
+  "id": "sold_common_fire_7",
+  "file": "soldiers/soldier_common_fire_7.png",
+  "name": "Smoldering Footman",
+  "rarity": "common",
+  "element": "fire",
+  "cls": "melee",
+  "slot": 7,
+  "weapon_variant": 0,
+  "shield_variant": 2,
+  "stats": {
+   "hp": 119,
+   "dmg": 11.9,
+   "heal": 0.0,
+   "attack_speed": 1.02,
+   "range": 1.5,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "passive",
+   "name": "Ember Resonance",
+   "desc": "attacks ignite targets, burning for 3s.",
+   "unique": false
+  },
+  "passive": "Ember Resonance: attacks ignite targets, burning for 3s."
+ },
+ {
+  "id": "sold_common_dark_1",
+  "file": "soldiers/soldier_common_dark_1.png",
+  "name": "Umbral Footman",
+  "rarity": "common",
+  "element": "dark",
+  "cls": "melee",
+  "slot": 1,
+  "weapon_variant": 3,
+  "shield_variant": 2,
+  "stats": {
+   "hp": 122,
+   "dmg": 12.2,
+   "heal": 0.0,
+   "attack_speed": 0.95,
+   "range": 1.5,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "passive",
+   "name": "Umbral Resonance",
+   "desc": "heals this unit for 4% of damage dealt.",
+   "unique": false
+  },
+  "passive": "Umbral Resonance: heals this unit for 4% of damage dealt."
+ },
+ {
+  "id": "sold_common_dark_2",
+  "file": "soldiers/soldier_common_dark_2.png",
+  "name": "Gravebound Apprentice",
+  "rarity": "common",
+  "element": "dark",
+  "cls": "mage",
+  "slot": 2,
+  "weapon_variant": 1,
+  "shield_variant": 1,
+  "stats": {
+   "hp": 58,
+   "dmg": 13.4,
+   "heal": 0.0,
+   "attack_speed": 0.7,
+   "range": 5.5,
+   "aoe_radius": 2.5
+  },
+  "skill": {
+   "kind": "passive",
+   "name": "Umbral Resonance",
+   "desc": "heals this unit for 4% of damage dealt.",
+   "unique": false
+  },
+  "passive": "Umbral Resonance: heals this unit for 4% of damage dealt."
+ },
+ {
+  "id": "sold_common_dark_3",
+  "file": "soldiers/soldier_common_dark_3.png",
+  "name": "Eclipsed Slinger",
+  "rarity": "common",
+  "element": "dark",
+  "cls": "ranged",
+  "slot": 3,
+  "weapon_variant": 3,
+  "shield_variant": 2,
+  "stats": {
+   "hp": 69,
+   "dmg": 9.8,
+   "heal": 0.0,
+   "attack_speed": 1.25,
+   "range": 6.0,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "passive",
+   "name": "Umbral Resonance",
+   "desc": "heals this unit for 4% of damage dealt.",
+   "unique": false
+  },
+  "passive": "Umbral Resonance: heals this unit for 4% of damage dealt."
+ },
+ {
+  "id": "sold_common_dark_4",
+  "file": "soldiers/soldier_common_dark_4.png",
+  "name": "Duskwoven Slinger",
+  "rarity": "common",
+  "element": "dark",
+  "cls": "ranged",
+  "slot": 4,
+  "weapon_variant": 3,
+  "shield_variant": 0,
+  "stats": {
+   "hp": 74,
+   "dmg": 10.6,
+   "heal": 0.0,
+   "attack_speed": 1.24,
+   "range": 6.0,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "passive",
+   "name": "Umbral Resonance",
+   "desc": "heals this unit for 4% of damage dealt.",
+   "unique": false
+  },
+  "passive": "Umbral Resonance: heals this unit for 4% of damage dealt."
+ },
+ {
+  "id": "sold_common_dark_5",
+  "file": "soldiers/soldier_common_dark_5.png",
+  "name": "Hollow Novice",
+  "rarity": "common",
+  "element": "dark",
+  "cls": "healer",
+  "slot": 5,
+  "weapon_variant": 2,
+  "shield_variant": 1,
+  "stats": {
+   "hp": 78,
+   "dmg": 2.9,
+   "heal": 7.8,
+   "attack_speed": 0.87,
+   "range": 5.0,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "passive",
+   "name": "Umbral Resonance",
+   "desc": "heals this unit for 4% of damage dealt.",
+   "unique": false
+  },
+  "passive": "Umbral Resonance: heals this unit for 4% of damage dealt."
+ },
+ {
+  "id": "sold_common_dark_6",
+  "file": "soldiers/soldier_common_dark_6.png",
+  "name": "Nightbound Footman",
+  "rarity": "common",
+  "element": "dark",
+  "cls": "melee",
+  "slot": 6,
+  "weapon_variant": 3,
+  "shield_variant": 2,
+  "stats": {
+   "hp": 118,
+   "dmg": 11.8,
+   "heal": 0.0,
+   "attack_speed": 1.01,
+   "range": 1.5,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "passive",
+   "name": "Umbral Resonance",
+   "desc": "heals this unit for 4% of damage dealt.",
+   "unique": false
+  },
+  "passive": "Umbral Resonance: heals this unit for 4% of damage dealt."
+ },
+ {
+  "id": "sold_common_dark_7",
+  "file": "soldiers/soldier_common_dark_7.png",
+  "name": "Wraithtouched Footman",
+  "rarity": "common",
+  "element": "dark",
+  "cls": "melee",
+  "slot": 7,
+  "weapon_variant": 1,
+  "shield_variant": 1,
+  "stats": {
+   "hp": 120,
+   "dmg": 12.0,
+   "heal": 0.0,
+   "attack_speed": 1.0,
+   "range": 1.5,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "passive",
+   "name": "Umbral Resonance",
+   "desc": "heals this unit for 4% of damage dealt.",
+   "unique": false
+  },
+  "passive": "Umbral Resonance: heals this unit for 4% of damage dealt."
+ },
+ {
+  "id": "sold_common_tree_1",
+  "file": "soldiers/soldier_common_tree_1.png",
+  "name": "Mossbound Footman",
+  "rarity": "common",
+  "element": "tree",
+  "cls": "melee",
+  "slot": 1,
+  "weapon_variant": 1,
+  "shield_variant": 1,
+  "stats": {
+   "hp": 124,
+   "dmg": 12.4,
+   "heal": 0.0,
+   "attack_speed": 0.95,
+   "range": 1.5,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "passive",
+   "name": "Verdant Resonance",
+   "desc": "regenerates 1% max HP per second while standing on a pad.",
+   "unique": false
+  },
+  "passive": "Verdant Resonance: regenerates 1% max HP per second while standing on a pad."
+ },
+ {
+  "id": "sold_common_tree_2",
+  "file": "soldiers/soldier_common_tree_2.png",
+  "name": "Thornwoven Slinger",
+  "rarity": "common",
+  "element": "tree",
+  "cls": "ranged",
+  "slot": 2,
+  "weapon_variant": 2,
+  "shield_variant": 1,
+  "stats": {
+   "hp": 70,
+   "dmg": 10.1,
+   "heal": 0.0,
+   "attack_speed": 1.24,
+   "range": 6.0,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "passive",
+   "name": "Verdant Resonance",
+   "desc": "regenerates 1% max HP per second while standing on a pad.",
+   "unique": false
+  },
+  "passive": "Verdant Resonance: regenerates 1% max HP per second while standing on a pad."
+ },
+ {
+  "id": "sold_common_tree_3",
+  "file": "soldiers/soldier_common_tree_3.png",
+  "name": "Verdant Footman",
+  "rarity": "common",
+  "element": "tree",
+  "cls": "melee",
+  "slot": 3,
+  "weapon_variant": 2,
+  "shield_variant": 0,
+  "stats": {
+   "hp": 113,
+   "dmg": 11.3,
+   "heal": 0.0,
+   "attack_speed": 1.0,
+   "range": 1.5,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "passive",
+   "name": "Verdant Resonance",
+   "desc": "regenerates 1% max HP per second while standing on a pad.",
+   "unique": false
+  },
+  "passive": "Verdant Resonance: regenerates 1% max HP per second while standing on a pad."
+ },
+ {
+  "id": "sold_common_tree_4",
+  "file": "soldiers/soldier_common_tree_4.png",
+  "name": "Briar Footman",
+  "rarity": "common",
+  "element": "tree",
+  "cls": "melee",
+  "slot": 4,
+  "weapon_variant": 0,
+  "shield_variant": 2,
+  "stats": {
+   "hp": 117,
+   "dmg": 11.7,
+   "heal": 0.0,
+   "attack_speed": 1.02,
+   "range": 1.5,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "passive",
+   "name": "Verdant Resonance",
+   "desc": "regenerates 1% max HP per second while standing on a pad.",
+   "unique": false
+  },
+  "passive": "Verdant Resonance: regenerates 1% max HP per second while standing on a pad."
+ },
+ {
+  "id": "sold_common_tree_5",
+  "file": "soldiers/soldier_common_tree_5.png",
+  "name": "Elderwood Novice",
+  "rarity": "common",
+  "element": "tree",
+  "cls": "healer",
+  "slot": 5,
+  "weapon_variant": 1,
+  "shield_variant": 1,
+  "stats": {
+   "hp": 81,
+   "dmg": 3.0,
+   "heal": 8.1,
+   "attack_speed": 0.87,
+   "range": 5.0,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "passive",
+   "name": "Verdant Resonance",
+   "desc": "regenerates 1% max HP per second while standing on a pad.",
+   "unique": false
+  },
+  "passive": "Verdant Resonance: regenerates 1% max HP per second while standing on a pad."
+ },
+ {
+  "id": "sold_common_tree_6",
+  "file": "soldiers/soldier_common_tree_6.png",
+  "name": "Sapling Footman",
+  "rarity": "common",
+  "element": "tree",
+  "cls": "melee",
+  "slot": 6,
+  "weapon_variant": 2,
+  "shield_variant": 1,
+  "stats": {
+   "hp": 122,
+   "dmg": 12.2,
+   "heal": 0.0,
+   "attack_speed": 0.99,
+   "range": 1.5,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "passive",
+   "name": "Verdant Resonance",
+   "desc": "regenerates 1% max HP per second while standing on a pad.",
+   "unique": false
+  },
+  "passive": "Verdant Resonance: regenerates 1% max HP per second while standing on a pad."
+ },
+ {
+  "id": "sold_common_tree_7",
+  "file": "soldiers/soldier_common_tree_7.png",
+  "name": "Rootbound Novice",
+  "rarity": "common",
+  "element": "tree",
+  "cls": "healer",
+  "slot": 7,
+  "weapon_variant": 2,
+  "shield_variant": 1,
+  "stats": {
+   "hp": 85,
+   "dmg": 3.2,
+   "heal": 8.5,
+   "attack_speed": 0.94,
+   "range": 5.0,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "passive",
+   "name": "Verdant Resonance",
+   "desc": "regenerates 1% max HP per second while standing on a pad.",
+   "unique": false
+  },
+  "passive": "Verdant Resonance: regenerates 1% max HP per second while standing on a pad."
+ },
+ {
+  "id": "sold_common_rock_1",
+  "file": "soldiers/soldier_common_rock_1.png",
+  "name": "Granite Footman",
+  "rarity": "common",
+  "element": "rock",
+  "cls": "melee",
+  "slot": 1,
+  "weapon_variant": 0,
+  "shield_variant": 2,
+  "stats": {
+   "hp": 114,
+   "dmg": 11.4,
+   "heal": 0.0,
+   "attack_speed": 1.04,
+   "range": 1.5,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "passive",
+   "name": "Bedrock Resonance",
+   "desc": "takes 10% less damage and slows struck enemies.",
+   "unique": false
+  },
+  "passive": "Bedrock Resonance: takes 10% less damage and slows struck enemies."
+ },
+ {
+  "id": "sold_common_rock_2",
+  "file": "soldiers/soldier_common_rock_2.png",
+  "name": "Obsidian Novice",
+  "rarity": "common",
+  "element": "rock",
+  "cls": "healer",
+  "slot": 2,
+  "weapon_variant": 0,
+  "shield_variant": 0,
+  "stats": {
+   "hp": 76,
+   "dmg": 2.9,
+   "heal": 7.6,
+   "attack_speed": 0.87,
+   "range": 5.0,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "passive",
+   "name": "Bedrock Resonance",
+   "desc": "takes 10% less damage and slows struck enemies.",
+   "unique": false
+  },
+  "passive": "Bedrock Resonance: takes 10% less damage and slows struck enemies."
+ },
+ {
+  "id": "sold_common_rock_3",
+  "file": "soldiers/soldier_common_rock_3.png",
+  "name": "Flintbound Footman",
+  "rarity": "common",
+  "element": "rock",
+  "cls": "melee",
+  "slot": 3,
+  "weapon_variant": 2,
+  "shield_variant": 0,
+  "stats": {
+   "hp": 121,
+   "dmg": 12.1,
+   "heal": 0.0,
+   "attack_speed": 1.02,
+   "range": 1.5,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "passive",
+   "name": "Bedrock Resonance",
+   "desc": "takes 10% less damage and slows struck enemies.",
+   "unique": false
+  },
+  "passive": "Bedrock Resonance: takes 10% less damage and slows struck enemies."
+ },
+ {
+  "id": "sold_common_rock_4",
+  "file": "soldiers/soldier_common_rock_4.png",
+  "name": "Quarried Slinger",
+  "rarity": "common",
+  "element": "rock",
+  "cls": "ranged",
+  "slot": 4,
+  "weapon_variant": 2,
+  "shield_variant": 1,
+  "stats": {
+   "hp": 72,
+   "dmg": 10.3,
+   "heal": 0.0,
+   "attack_speed": 1.18,
+   "range": 6.0,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "passive",
+   "name": "Bedrock Resonance",
+   "desc": "takes 10% less damage and slows struck enemies.",
+   "unique": false
+  },
+  "passive": "Bedrock Resonance: takes 10% less damage and slows struck enemies."
+ },
+ {
+  "id": "sold_common_rock_5",
+  "file": "soldiers/soldier_common_rock_5.png",
+  "name": "Basalt Novice",
+  "rarity": "common",
+  "element": "rock",
+  "cls": "healer",
+  "slot": 5,
+  "weapon_variant": 0,
+  "shield_variant": 0,
+  "stats": {
+   "hp": 76,
+   "dmg": 2.8,
+   "heal": 7.6,
+   "attack_speed": 0.89,
+   "range": 5.0,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "passive",
+   "name": "Bedrock Resonance",
+   "desc": "takes 10% less damage and slows struck enemies.",
+   "unique": false
+  },
+  "passive": "Bedrock Resonance: takes 10% less damage and slows struck enemies."
+ },
+ {
+  "id": "sold_common_rock_6",
+  "file": "soldiers/soldier_common_rock_6.png",
+  "name": "Cairn Footman",
+  "rarity": "common",
+  "element": "rock",
+  "cls": "melee",
+  "slot": 6,
+  "weapon_variant": 1,
+  "shield_variant": 1,
+  "stats": {
+   "hp": 125,
+   "dmg": 12.5,
+   "heal": 0.0,
+   "attack_speed": 0.95,
+   "range": 1.5,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "passive",
+   "name": "Bedrock Resonance",
+   "desc": "takes 10% less damage and slows struck enemies.",
+   "unique": false
+  },
+  "passive": "Bedrock Resonance: takes 10% less damage and slows struck enemies."
+ },
+ {
+  "id": "sold_common_rock_7",
+  "file": "soldiers/soldier_common_rock_7.png",
+  "name": "Slate Footman",
+  "rarity": "common",
+  "element": "rock",
+  "cls": "melee",
+  "slot": 7,
+  "weapon_variant": 3,
+  "shield_variant": 1,
+  "stats": {
+   "hp": 126,
+   "dmg": 12.6,
+   "heal": 0.0,
+   "attack_speed": 1.01,
+   "range": 1.5,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "passive",
+   "name": "Bedrock Resonance",
+   "desc": "takes 10% less damage and slows struck enemies.",
+   "unique": false
+  },
+  "passive": "Bedrock Resonance: takes 10% less damage and slows struck enemies."
+ },
+ {
+  "id": "sold_uncommon_light_1",
+  "file": "soldiers/soldier_uncommon_light_1.png",
+  "name": "Dawnlit Adept",
+  "rarity": "uncommon",
+  "element": "light",
+  "cls": "mage",
+  "slot": 1,
+  "weapon_variant": 0,
+  "shield_variant": 2,
+  "stats": {
+   "hp": 76,
+   "dmg": 17.8,
+   "heal": 0.0,
+   "attack_speed": 0.7,
+   "range": 5.5,
+   "aoe_radius": 2.5
+  },
+  "skill": {
+   "kind": "passive",
+   "name": "Dawn Resonance",
+   "desc": "+8% attack speed for each other Light soldier deployed.",
+   "unique": false
+  },
+  "passive": "Dawn Resonance: +8% attack speed for each other Light soldier deployed."
+ },
+ {
+  "id": "sold_uncommon_light_2",
+  "file": "soldiers/soldier_uncommon_light_2.png",
+  "name": "Gilded Acolyte",
+  "rarity": "uncommon",
+  "element": "light",
+  "cls": "healer",
+  "slot": 2,
+  "weapon_variant": 2,
+  "shield_variant": 1,
+  "stats": {
+   "hp": 94,
+   "dmg": 3.5,
+   "heal": 9.4,
+   "attack_speed": 0.89,
+   "range": 5.0,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "passive",
+   "name": "Dawn Resonance",
+   "desc": "+8% attack speed for each other Light soldier deployed.",
+   "unique": false
+  },
+  "passive": "Dawn Resonance: +8% attack speed for each other Light soldier deployed."
+ },
+ {
+  "id": "sold_uncommon_light_3",
+  "file": "soldiers/soldier_uncommon_light_3.png",
+  "name": "Halcyon Archer",
+  "rarity": "uncommon",
+  "element": "light",
+  "cls": "ranged",
+  "slot": 3,
+  "weapon_variant": 3,
+  "shield_variant": 1,
+  "stats": {
+   "hp": 84,
+   "dmg": 12.0,
+   "heal": 0.0,
+   "attack_speed": 1.23,
+   "range": 6.0,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "passive",
+   "name": "Dawn Resonance",
+   "desc": "+8% attack speed for each other Light soldier deployed.",
+   "unique": false
+  },
+  "passive": "Dawn Resonance: +8% attack speed for each other Light soldier deployed."
+ },
+ {
+  "id": "sold_uncommon_light_4",
+  "file": "soldiers/soldier_uncommon_light_4.png",
+  "name": "Seraphic Shieldbearer",
+  "rarity": "uncommon",
+  "element": "light",
+  "cls": "melee",
+  "slot": 4,
+  "weapon_variant": 3,
+  "shield_variant": 0,
+  "stats": {
+   "hp": 157,
+   "dmg": 15.7,
+   "heal": 0.0,
+   "attack_speed": 1.04,
+   "range": 1.5,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "passive",
+   "name": "Dawn Resonance",
+   "desc": "+8% attack speed for each other Light soldier deployed.",
+   "unique": false
+  },
+  "passive": "Dawn Resonance: +8% attack speed for each other Light soldier deployed."
+ },
+ {
+  "id": "sold_uncommon_light_5",
+  "file": "soldiers/soldier_uncommon_light_5.png",
+  "name": "Radiant Archer",
+  "rarity": "uncommon",
+  "element": "light",
+  "cls": "ranged",
+  "slot": 5,
+  "weapon_variant": 0,
+  "shield_variant": 2,
+  "stats": {
+   "hp": 86,
+   "dmg": 12.3,
+   "heal": 0.0,
+   "attack_speed": 1.24,
+   "range": 6.0,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "passive",
+   "name": "Dawn Resonance",
+   "desc": "+8% attack speed for each other Light soldier deployed.",
+   "unique": false
+  },
+  "passive": "Dawn Resonance: +8% attack speed for each other Light soldier deployed."
+ },
+ {
+  "id": "sold_uncommon_light_6",
+  "file": "soldiers/soldier_uncommon_light_6.png",
+  "name": "Sunsworn Shieldbearer",
+  "rarity": "uncommon",
+  "element": "light",
+  "cls": "melee",
+  "slot": 6,
+  "weapon_variant": 1,
+  "shield_variant": 1,
+  "stats": {
+   "hp": 143,
+   "dmg": 14.3,
+   "heal": 0.0,
+   "attack_speed": 0.96,
+   "range": 1.5,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "passive",
+   "name": "Dawn Resonance",
+   "desc": "+8% attack speed for each other Light soldier deployed.",
+   "unique": false
+  },
+  "passive": "Dawn Resonance: +8% attack speed for each other Light soldier deployed."
+ },
+ {
+  "id": "sold_uncommon_light_7",
+  "file": "soldiers/soldier_uncommon_light_7.png",
+  "name": "Candled Acolyte",
+  "rarity": "uncommon",
+  "element": "light",
+  "cls": "healer",
+  "slot": 7,
+  "weapon_variant": 0,
+  "shield_variant": 2,
+  "stats": {
+   "hp": 101,
+   "dmg": 3.8,
+   "heal": 10.1,
+   "attack_speed": 0.9,
+   "range": 5.0,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "passive",
+   "name": "Dawn Resonance",
+   "desc": "+8% attack speed for each other Light soldier deployed.",
+   "unique": false
+  },
+  "passive": "Dawn Resonance: +8% attack speed for each other Light soldier deployed."
+ },
+ {
+  "id": "sold_uncommon_fire_1",
+  "file": "soldiers/soldier_uncommon_fire_1.png",
+  "name": "Ember Adept",
+  "rarity": "uncommon",
+  "element": "fire",
+  "cls": "mage",
+  "slot": 1,
+  "weapon_variant": 3,
+  "shield_variant": 0,
+  "stats": {
+   "hp": 79,
+   "dmg": 18.3,
+   "heal": 0.0,
+   "attack_speed": 0.72,
+   "range": 5.5,
+   "aoe_radius": 2.5
+  },
+  "skill": {
+   "kind": "passive",
+   "name": "Ember Resonance",
+   "desc": "attacks ignite targets, burning for 3s.",
+   "unique": false
+  },
+  "passive": "Ember Resonance: attacks ignite targets, burning for 3s."
+ },
+ {
+  "id": "sold_uncommon_fire_2",
+  "file": "soldiers/soldier_uncommon_fire_2.png",
+  "name": "Cinder Archer",
+  "rarity": "uncommon",
+  "element": "fire",
+  "cls": "ranged",
+  "slot": 2,
+  "weapon_variant": 2,
+  "shield_variant": 0,
+  "stats": {
+   "hp": 89,
+   "dmg": 12.8,
+   "heal": 0.0,
+   "attack_speed": 1.21,
+   "range": 6.0,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "passive",
+   "name": "Ember Resonance",
+   "desc": "attacks ignite targets, burning for 3s.",
+   "unique": false
+  },
+  "passive": "Ember Resonance: attacks ignite targets, burning for 3s."
+ },
+ {
+  "id": "sold_uncommon_fire_3",
+  "file": "soldiers/soldier_uncommon_fire_3.png",
+  "name": "Scorched Archer",
+  "rarity": "uncommon",
+  "element": "fire",
+  "cls": "ranged",
+  "slot": 3,
+  "weapon_variant": 3,
+  "shield_variant": 0,
+  "stats": {
+   "hp": 84,
+   "dmg": 11.9,
+   "heal": 0.0,
+   "attack_speed": 1.22,
+   "range": 6.0,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "passive",
+   "name": "Ember Resonance",
+   "desc": "attacks ignite targets, burning for 3s.",
+   "unique": false
+  },
+  "passive": "Ember Resonance: attacks ignite targets, burning for 3s."
+ },
+ {
+  "id": "sold_uncommon_fire_4",
+  "file": "soldiers/soldier_uncommon_fire_4.png",
+  "name": "Pyre Acolyte",
+  "rarity": "uncommon",
+  "element": "fire",
+  "cls": "healer",
+  "slot": 4,
+  "weapon_variant": 2,
+  "shield_variant": 0,
+  "stats": {
+   "hp": 105,
+   "dmg": 3.9,
+   "heal": 10.5,
+   "attack_speed": 0.88,
+   "range": 5.0,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "passive",
+   "name": "Ember Resonance",
+   "desc": "attacks ignite targets, burning for 3s.",
+   "unique": false
+  },
+  "passive": "Ember Resonance: attacks ignite targets, burning for 3s."
+ },
+ {
+  "id": "sold_uncommon_fire_5",
+  "file": "soldiers/soldier_uncommon_fire_5.png",
+  "name": "Molten Shieldbearer",
+  "rarity": "uncommon",
+  "element": "fire",
+  "cls": "melee",
+  "slot": 5,
+  "weapon_variant": 3,
+  "shield_variant": 2,
+  "stats": {
+   "hp": 144,
+   "dmg": 14.4,
+   "heal": 0.0,
+   "attack_speed": 1.03,
+   "range": 1.5,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "passive",
+   "name": "Ember Resonance",
+   "desc": "attacks ignite targets, burning for 3s.",
+   "unique": false
+  },
+  "passive": "Ember Resonance: attacks ignite targets, burning for 3s."
+ },
+ {
+  "id": "sold_uncommon_fire_6",
+  "file": "soldiers/soldier_uncommon_fire_6.png",
+  "name": "Blazing Acolyte",
+  "rarity": "uncommon",
+  "element": "fire",
+  "cls": "healer",
+  "slot": 6,
+  "weapon_variant": 3,
+  "shield_variant": 0,
+  "stats": {
+   "hp": 106,
+   "dmg": 4.0,
+   "heal": 10.6,
+   "attack_speed": 0.93,
+   "range": 5.0,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "passive",
+   "name": "Ember Resonance",
+   "desc": "attacks ignite targets, burning for 3s.",
+   "unique": false
+  },
+  "passive": "Ember Resonance: attacks ignite targets, burning for 3s."
+ },
+ {
+  "id": "sold_uncommon_fire_7",
+  "file": "soldiers/soldier_uncommon_fire_7.png",
+  "name": "Smoldering Adept",
+  "rarity": "uncommon",
+  "element": "fire",
+  "cls": "mage",
+  "slot": 7,
+  "weapon_variant": 2,
+  "shield_variant": 0,
+  "stats": {
+   "hp": 78,
+   "dmg": 18.3,
+   "heal": 0.0,
+   "attack_speed": 0.68,
+   "range": 5.5,
+   "aoe_radius": 2.5
+  },
+  "skill": {
+   "kind": "passive",
+   "name": "Ember Resonance",
+   "desc": "attacks ignite targets, burning for 3s.",
+   "unique": false
+  },
+  "passive": "Ember Resonance: attacks ignite targets, burning for 3s."
+ },
+ {
+  "id": "sold_uncommon_dark_1",
+  "file": "soldiers/soldier_uncommon_dark_1.png",
+  "name": "Umbral Acolyte",
+  "rarity": "uncommon",
+  "element": "dark",
+  "cls": "healer",
+  "slot": 1,
+  "weapon_variant": 0,
+  "shield_variant": 2,
+  "stats": {
+   "hp": 94,
+   "dmg": 3.5,
+   "heal": 9.4,
+   "attack_speed": 0.89,
+   "range": 5.0,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "passive",
+   "name": "Umbral Resonance",
+   "desc": "heals this unit for 4% of damage dealt.",
+   "unique": false
+  },
+  "passive": "Umbral Resonance: heals this unit for 4% of damage dealt."
+ },
+ {
+  "id": "sold_uncommon_dark_2",
+  "file": "soldiers/soldier_uncommon_dark_2.png",
+  "name": "Gravebound Shieldbearer",
+  "rarity": "uncommon",
+  "element": "dark",
+  "cls": "melee",
+  "slot": 2,
+  "weapon_variant": 0,
+  "shield_variant": 1,
+  "stats": {
+   "hp": 158,
+   "dmg": 15.8,
+   "heal": 0.0,
+   "attack_speed": 1.04,
+   "range": 1.5,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "passive",
+   "name": "Umbral Resonance",
+   "desc": "heals this unit for 4% of damage dealt.",
+   "unique": false
+  },
+  "passive": "Umbral Resonance: heals this unit for 4% of damage dealt."
+ },
+ {
+  "id": "sold_uncommon_dark_3",
+  "file": "soldiers/soldier_uncommon_dark_3.png",
+  "name": "Eclipsed Acolyte",
+  "rarity": "uncommon",
+  "element": "dark",
+  "cls": "healer",
+  "slot": 3,
+  "weapon_variant": 0,
+  "shield_variant": 1,
+  "stats": {
+   "hp": 95,
+   "dmg": 3.6,
+   "heal": 9.5,
+   "attack_speed": 0.88,
+   "range": 5.0,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "passive",
+   "name": "Umbral Resonance",
+   "desc": "heals this unit for 4% of damage dealt.",
+   "unique": false
+  },
+  "passive": "Umbral Resonance: heals this unit for 4% of damage dealt."
+ },
+ {
+  "id": "sold_uncommon_dark_4",
+  "file": "soldiers/soldier_uncommon_dark_4.png",
+  "name": "Duskwoven Archer",
+  "rarity": "uncommon",
+  "element": "dark",
+  "cls": "ranged",
+  "slot": 4,
+  "weapon_variant": 0,
+  "shield_variant": 2,
+  "stats": {
+   "hp": 90,
+   "dmg": 12.9,
+   "heal": 0.0,
+   "attack_speed": 1.23,
+   "range": 6.0,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "passive",
+   "name": "Umbral Resonance",
+   "desc": "heals this unit for 4% of damage dealt.",
+   "unique": false
+  },
+  "passive": "Umbral Resonance: heals this unit for 4% of damage dealt."
+ },
+ {
+  "id": "sold_uncommon_dark_5",
+  "file": "soldiers/soldier_uncommon_dark_5.png",
+  "name": "Hollow Shieldbearer",
+  "rarity": "uncommon",
+  "element": "dark",
+  "cls": "melee",
+  "slot": 5,
+  "weapon_variant": 1,
+  "shield_variant": 1,
+  "stats": {
+   "hp": 140,
+   "dmg": 14.0,
+   "heal": 0.0,
+   "attack_speed": 1.05,
+   "range": 1.5,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "passive",
+   "name": "Umbral Resonance",
+   "desc": "heals this unit for 4% of damage dealt.",
+   "unique": false
+  },
+  "passive": "Umbral Resonance: heals this unit for 4% of damage dealt."
+ },
+ {
+  "id": "sold_uncommon_dark_6",
+  "file": "soldiers/soldier_uncommon_dark_6.png",
+  "name": "Nightbound Shieldbearer",
+  "rarity": "uncommon",
+  "element": "dark",
+  "cls": "melee",
+  "slot": 6,
+  "weapon_variant": 0,
+  "shield_variant": 1,
+  "stats": {
+   "hp": 149,
+   "dmg": 14.9,
+   "heal": 0.0,
+   "attack_speed": 1.03,
+   "range": 1.5,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "passive",
+   "name": "Umbral Resonance",
+   "desc": "heals this unit for 4% of damage dealt.",
+   "unique": false
+  },
+  "passive": "Umbral Resonance: heals this unit for 4% of damage dealt."
+ },
+ {
+  "id": "sold_uncommon_dark_7",
+  "file": "soldiers/soldier_uncommon_dark_7.png",
+  "name": "Wraithtouched Acolyte",
+  "rarity": "uncommon",
+  "element": "dark",
+  "cls": "healer",
+  "slot": 7,
+  "weapon_variant": 2,
+  "shield_variant": 2,
+  "stats": {
+   "hp": 97,
+   "dmg": 3.6,
+   "heal": 9.7,
+   "attack_speed": 0.91,
+   "range": 5.0,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "passive",
+   "name": "Umbral Resonance",
+   "desc": "heals this unit for 4% of damage dealt.",
+   "unique": false
+  },
+  "passive": "Umbral Resonance: heals this unit for 4% of damage dealt."
+ },
+ {
+  "id": "sold_uncommon_tree_1",
+  "file": "soldiers/soldier_uncommon_tree_1.png",
+  "name": "Mossbound Adept",
+  "rarity": "uncommon",
+  "element": "tree",
+  "cls": "mage",
+  "slot": 1,
+  "weapon_variant": 0,
+  "shield_variant": 2,
+  "stats": {
+   "hp": 76,
+   "dmg": 17.7,
+   "heal": 0.0,
+   "attack_speed": 0.67,
+   "range": 5.5,
+   "aoe_radius": 2.5
+  },
+  "skill": {
+   "kind": "passive",
+   "name": "Verdant Resonance",
+   "desc": "regenerates 1% max HP per second while standing on a pad.",
+   "unique": false
+  },
+  "passive": "Verdant Resonance: regenerates 1% max HP per second while standing on a pad."
+ },
+ {
+  "id": "sold_uncommon_tree_2",
+  "file": "soldiers/soldier_uncommon_tree_2.png",
+  "name": "Thornwoven Acolyte",
+  "rarity": "uncommon",
+  "element": "tree",
+  "cls": "healer",
+  "slot": 2,
+  "weapon_variant": 3,
+  "shield_variant": 0,
+  "stats": {
+   "hp": 97,
+   "dmg": 3.6,
+   "heal": 9.7,
+   "attack_speed": 0.91,
+   "range": 5.0,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "passive",
+   "name": "Verdant Resonance",
+   "desc": "regenerates 1% max HP per second while standing on a pad.",
+   "unique": false
+  },
+  "passive": "Verdant Resonance: regenerates 1% max HP per second while standing on a pad."
+ },
+ {
+  "id": "sold_uncommon_tree_3",
+  "file": "soldiers/soldier_uncommon_tree_3.png",
+  "name": "Verdant Archer",
+  "rarity": "uncommon",
+  "element": "tree",
+  "cls": "ranged",
+  "slot": 3,
+  "weapon_variant": 3,
+  "shield_variant": 0,
+  "stats": {
+   "hp": 88,
+   "dmg": 12.5,
+   "heal": 0.0,
+   "attack_speed": 1.24,
+   "range": 6.0,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "passive",
+   "name": "Verdant Resonance",
+   "desc": "regenerates 1% max HP per second while standing on a pad.",
+   "unique": false
+  },
+  "passive": "Verdant Resonance: regenerates 1% max HP per second while standing on a pad."
+ },
+ {
+  "id": "sold_uncommon_tree_4",
+  "file": "soldiers/soldier_uncommon_tree_4.png",
+  "name": "Briar Archer",
+  "rarity": "uncommon",
+  "element": "tree",
+  "cls": "ranged",
+  "slot": 4,
+  "weapon_variant": 3,
+  "shield_variant": 1,
+  "stats": {
+   "hp": 93,
+   "dmg": 13.3,
+   "heal": 0.0,
+   "attack_speed": 1.17,
+   "range": 6.0,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "passive",
+   "name": "Verdant Resonance",
+   "desc": "regenerates 1% max HP per second while standing on a pad.",
+   "unique": false
+  },
+  "passive": "Verdant Resonance: regenerates 1% max HP per second while standing on a pad."
+ },
+ {
+  "id": "sold_uncommon_tree_5",
+  "file": "soldiers/soldier_uncommon_tree_5.png",
+  "name": "Elderwood Shieldbearer",
+  "rarity": "uncommon",
+  "element": "tree",
+  "cls": "melee",
+  "slot": 5,
+  "weapon_variant": 2,
+  "shield_variant": 2,
+  "stats": {
+   "hp": 141,
+   "dmg": 14.1,
+   "heal": 0.0,
+   "attack_speed": 1.0,
+   "range": 1.5,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "passive",
+   "name": "Verdant Resonance",
+   "desc": "regenerates 1% max HP per second while standing on a pad.",
+   "unique": false
+  },
+  "passive": "Verdant Resonance: regenerates 1% max HP per second while standing on a pad."
+ },
+ {
+  "id": "sold_uncommon_tree_6",
+  "file": "soldiers/soldier_uncommon_tree_6.png",
+  "name": "Sapling Archer",
+  "rarity": "uncommon",
+  "element": "tree",
+  "cls": "ranged",
+  "slot": 6,
+  "weapon_variant": 1,
+  "shield_variant": 1,
+  "stats": {
+   "hp": 92,
+   "dmg": 13.2,
+   "heal": 0.0,
+   "attack_speed": 1.17,
+   "range": 6.0,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "passive",
+   "name": "Verdant Resonance",
+   "desc": "regenerates 1% max HP per second while standing on a pad.",
+   "unique": false
+  },
+  "passive": "Verdant Resonance: regenerates 1% max HP per second while standing on a pad."
+ },
+ {
+  "id": "sold_uncommon_tree_7",
+  "file": "soldiers/soldier_uncommon_tree_7.png",
+  "name": "Rootbound Archer",
+  "rarity": "uncommon",
+  "element": "tree",
+  "cls": "ranged",
+  "slot": 7,
+  "weapon_variant": 0,
+  "shield_variant": 2,
+  "stats": {
+   "hp": 82,
+   "dmg": 11.8,
+   "heal": 0.0,
+   "attack_speed": 1.19,
+   "range": 6.0,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "passive",
+   "name": "Verdant Resonance",
+   "desc": "regenerates 1% max HP per second while standing on a pad.",
+   "unique": false
+  },
+  "passive": "Verdant Resonance: regenerates 1% max HP per second while standing on a pad."
+ },
+ {
+  "id": "sold_uncommon_rock_1",
+  "file": "soldiers/soldier_uncommon_rock_1.png",
+  "name": "Granite Adept",
+  "rarity": "uncommon",
+  "element": "rock",
+  "cls": "mage",
+  "slot": 1,
+  "weapon_variant": 3,
+  "shield_variant": 1,
+  "stats": {
+   "hp": 78,
+   "dmg": 18.1,
+   "heal": 0.0,
+   "attack_speed": 0.7,
+   "range": 5.5,
+   "aoe_radius": 2.5
+  },
+  "skill": {
+   "kind": "passive",
+   "name": "Bedrock Resonance",
+   "desc": "takes 10% less damage and slows struck enemies.",
+   "unique": false
+  },
+  "passive": "Bedrock Resonance: takes 10% less damage and slows struck enemies."
+ },
+ {
+  "id": "sold_uncommon_rock_2",
+  "file": "soldiers/soldier_uncommon_rock_2.png",
+  "name": "Obsidian Shieldbearer",
+  "rarity": "uncommon",
+  "element": "rock",
+  "cls": "melee",
+  "slot": 2,
+  "weapon_variant": 1,
+  "shield_variant": 1,
+  "stats": {
+   "hp": 141,
+   "dmg": 14.1,
+   "heal": 0.0,
+   "attack_speed": 1.02,
+   "range": 1.5,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "passive",
+   "name": "Bedrock Resonance",
+   "desc": "takes 10% less damage and slows struck enemies.",
+   "unique": false
+  },
+  "passive": "Bedrock Resonance: takes 10% less damage and slows struck enemies."
+ },
+ {
+  "id": "sold_uncommon_rock_3",
+  "file": "soldiers/soldier_uncommon_rock_3.png",
+  "name": "Flintbound Archer",
+  "rarity": "uncommon",
+  "element": "rock",
+  "cls": "ranged",
+  "slot": 3,
+  "weapon_variant": 2,
+  "shield_variant": 0,
+  "stats": {
+   "hp": 82,
+   "dmg": 11.7,
+   "heal": 0.0,
+   "attack_speed": 1.26,
+   "range": 6.0,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "passive",
+   "name": "Bedrock Resonance",
+   "desc": "takes 10% less damage and slows struck enemies.",
+   "unique": false
+  },
+  "passive": "Bedrock Resonance: takes 10% less damage and slows struck enemies."
+ },
+ {
+  "id": "sold_uncommon_rock_4",
+  "file": "soldiers/soldier_uncommon_rock_4.png",
+  "name": "Quarried Archer",
+  "rarity": "uncommon",
+  "element": "rock",
+  "cls": "ranged",
+  "slot": 4,
+  "weapon_variant": 3,
+  "shield_variant": 1,
+  "stats": {
+   "hp": 87,
+   "dmg": 12.4,
+   "heal": 0.0,
+   "attack_speed": 1.25,
+   "range": 6.0,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "passive",
+   "name": "Bedrock Resonance",
+   "desc": "takes 10% less damage and slows struck enemies.",
+   "unique": false
+  },
+  "passive": "Bedrock Resonance: takes 10% less damage and slows struck enemies."
+ },
+ {
+  "id": "sold_uncommon_rock_5",
+  "file": "soldiers/soldier_uncommon_rock_5.png",
+  "name": "Basalt Archer",
+  "rarity": "uncommon",
+  "element": "rock",
+  "cls": "ranged",
+  "slot": 5,
+  "weapon_variant": 0,
+  "shield_variant": 0,
+  "stats": {
+   "hp": 91,
+   "dmg": 13.0,
+   "heal": 0.0,
+   "attack_speed": 1.24,
+   "range": 6.0,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "passive",
+   "name": "Bedrock Resonance",
+   "desc": "takes 10% less damage and slows struck enemies.",
+   "unique": false
+  },
+  "passive": "Bedrock Resonance: takes 10% less damage and slows struck enemies."
+ },
+ {
+  "id": "sold_uncommon_rock_6",
+  "file": "soldiers/soldier_uncommon_rock_6.png",
+  "name": "Cairn Archer",
+  "rarity": "uncommon",
+  "element": "rock",
+  "cls": "ranged",
+  "slot": 6,
+  "weapon_variant": 2,
+  "shield_variant": 1,
+  "stats": {
+   "hp": 90,
+   "dmg": 12.9,
+   "heal": 0.0,
+   "attack_speed": 1.23,
+   "range": 6.0,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "passive",
+   "name": "Bedrock Resonance",
+   "desc": "takes 10% less damage and slows struck enemies.",
+   "unique": false
+  },
+  "passive": "Bedrock Resonance: takes 10% less damage and slows struck enemies."
+ },
+ {
+  "id": "sold_uncommon_rock_7",
+  "file": "soldiers/soldier_uncommon_rock_7.png",
+  "name": "Slate Acolyte",
+  "rarity": "uncommon",
+  "element": "rock",
+  "cls": "healer",
+  "slot": 7,
+  "weapon_variant": 0,
+  "shield_variant": 2,
+  "stats": {
+   "hp": 102,
+   "dmg": 3.8,
+   "heal": 10.2,
+   "attack_speed": 0.94,
+   "range": 5.0,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "passive",
+   "name": "Bedrock Resonance",
+   "desc": "takes 10% less damage and slows struck enemies.",
+   "unique": false
+  },
+  "passive": "Bedrock Resonance: takes 10% less damage and slows struck enemies."
+ },
+ {
+  "id": "sold_rare_light_1",
+  "file": "soldiers/soldier_rare_light_1.png",
+  "name": "Dawnlit Knight",
+  "rarity": "rare",
+  "element": "light",
+  "cls": "melee",
+  "slot": 1,
+  "weapon_variant": 3,
+  "shield_variant": 0,
+  "stats": {
+   "hp": 188,
+   "dmg": 18.8,
+   "heal": 0.0,
+   "attack_speed": 0.98,
+   "range": 1.5,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "passive",
+   "name": "Dawn Resonance",
+   "desc": "+8% attack speed for each other Light soldier deployed.",
+   "unique": false
+  },
+  "passive": "Dawn Resonance: +8% attack speed for each other Light soldier deployed."
+ },
+ {
+  "id": "sold_rare_light_2",
+  "file": "soldiers/soldier_rare_light_2.png",
+  "name": "Gilded Cleric",
+  "rarity": "rare",
+  "element": "light",
+  "cls": "healer",
+  "slot": 2,
+  "weapon_variant": 0,
+  "shield_variant": 1,
+  "stats": {
+   "hp": 123,
+   "dmg": 4.6,
+   "heal": 12.3,
+   "attack_speed": 0.93,
+   "range": 5.0,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "passive",
+   "name": "Dawn Resonance",
+   "desc": "+8% attack speed for each other Light soldier deployed.",
+   "unique": false
+  },
+  "passive": "Dawn Resonance: +8% attack speed for each other Light soldier deployed."
+ },
+ {
+  "id": "sold_rare_light_3",
+  "file": "soldiers/soldier_rare_light_3.png",
+  "name": "Halcyon Knight",
+  "rarity": "rare",
+  "element": "light",
+  "cls": "melee",
+  "slot": 3,
+  "weapon_variant": 2,
+  "shield_variant": 2,
+  "stats": {
+   "hp": 202,
+   "dmg": 20.2,
+   "heal": 0.0,
+   "attack_speed": 0.99,
+   "range": 1.5,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "passive",
+   "name": "Dawn Resonance",
+   "desc": "+8% attack speed for each other Light soldier deployed.",
+   "unique": false
+  },
+  "passive": "Dawn Resonance: +8% attack speed for each other Light soldier deployed."
+ },
+ {
+  "id": "sold_rare_light_4",
+  "file": "soldiers/soldier_rare_light_4.png",
+  "name": "Seraphic Knight",
+  "rarity": "rare",
+  "element": "light",
+  "cls": "melee",
+  "slot": 4,
+  "weapon_variant": 2,
+  "shield_variant": 1,
+  "stats": {
+   "hp": 189,
+   "dmg": 18.9,
+   "heal": 0.0,
+   "attack_speed": 1.02,
+   "range": 1.5,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "passive",
+   "name": "Dawn Resonance",
+   "desc": "+8% attack speed for each other Light soldier deployed.",
+   "unique": false
+  },
+  "passive": "Dawn Resonance: +8% attack speed for each other Light soldier deployed."
+ },
+ {
+  "id": "sold_rare_light_5",
+  "file": "soldiers/soldier_rare_light_5.png",
+  "name": "Radiant Knight",
+  "rarity": "rare",
+  "element": "light",
+  "cls": "melee",
+  "slot": 5,
+  "weapon_variant": 1,
+  "shield_variant": 2,
+  "stats": {
+   "hp": 180,
+   "dmg": 18.0,
+   "heal": 0.0,
+   "attack_speed": 1.04,
+   "range": 1.5,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "passive",
+   "name": "Dawn Resonance",
+   "desc": "+8% attack speed for each other Light soldier deployed.",
+   "unique": false
+  },
+  "passive": "Dawn Resonance: +8% attack speed for each other Light soldier deployed."
+ },
+ {
+  "id": "sold_rare_light_6",
+  "file": "soldiers/soldier_rare_light_6.png",
+  "name": "Sunsworn Cleric",
+  "rarity": "rare",
+  "element": "light",
+  "cls": "healer",
+  "slot": 6,
+  "weapon_variant": 1,
+  "shield_variant": 2,
+  "stats": {
+   "hp": 124,
+   "dmg": 4.6,
+   "heal": 12.4,
+   "attack_speed": 0.93,
+   "range": 5.0,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "passive",
+   "name": "Dawn Resonance",
+   "desc": "+8% attack speed for each other Light soldier deployed.",
+   "unique": false
+  },
+  "passive": "Dawn Resonance: +8% attack speed for each other Light soldier deployed."
+ },
+ {
+  "id": "sold_rare_light_7",
+  "file": "soldiers/soldier_rare_light_7.png",
+  "name": "Candled Crossbowman",
+  "rarity": "rare",
+  "element": "light",
+  "cls": "ranged",
+  "slot": 7,
+  "weapon_variant": 1,
+  "shield_variant": 1,
+  "stats": {
+   "hp": 112,
+   "dmg": 16.0,
+   "heal": 0.0,
+   "attack_speed": 1.19,
+   "range": 6.0,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "passive",
+   "name": "Dawn Resonance",
+   "desc": "+8% attack speed for each other Light soldier deployed.",
+   "unique": false
+  },
+  "passive": "Dawn Resonance: +8% attack speed for each other Light soldier deployed."
+ },
+ {
+  "id": "sold_rare_fire_1",
+  "file": "soldiers/soldier_rare_fire_1.png",
+  "name": "Ember Warlock",
+  "rarity": "rare",
+  "element": "fire",
+  "cls": "mage",
+  "slot": 1,
+  "weapon_variant": 1,
+  "shield_variant": 0,
+  "stats": {
+   "hp": 98,
+   "dmg": 22.8,
+   "heal": 0.0,
+   "attack_speed": 0.71,
+   "range": 5.5,
+   "aoe_radius": 2.5
+  },
+  "skill": {
+   "kind": "passive",
+   "name": "Ember Resonance",
+   "desc": "attacks ignite targets, burning for 3s.",
+   "unique": false
+  },
+  "passive": "Ember Resonance: attacks ignite targets, burning for 3s."
+ },
+ {
+  "id": "sold_rare_fire_2",
+  "file": "soldiers/soldier_rare_fire_2.png",
+  "name": "Cinder Knight",
+  "rarity": "rare",
+  "element": "fire",
+  "cls": "melee",
+  "slot": 2,
+  "weapon_variant": 0,
+  "shield_variant": 2,
+  "stats": {
+   "hp": 180,
+   "dmg": 18.0,
+   "heal": 0.0,
+   "attack_speed": 0.96,
+   "range": 1.5,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "passive",
+   "name": "Ember Resonance",
+   "desc": "attacks ignite targets, burning for 3s.",
+   "unique": false
+  },
+  "passive": "Ember Resonance: attacks ignite targets, burning for 3s."
+ },
+ {
+  "id": "sold_rare_fire_3",
+  "file": "soldiers/soldier_rare_fire_3.png",
+  "name": "Scorched Crossbowman",
+  "rarity": "rare",
+  "element": "fire",
+  "cls": "ranged",
+  "slot": 3,
+  "weapon_variant": 1,
+  "shield_variant": 1,
+  "stats": {
+   "hp": 109,
+   "dmg": 15.6,
+   "heal": 0.0,
+   "attack_speed": 1.18,
+   "range": 6.0,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "passive",
+   "name": "Ember Resonance",
+   "desc": "attacks ignite targets, burning for 3s.",
+   "unique": false
+  },
+  "passive": "Ember Resonance: attacks ignite targets, burning for 3s."
+ },
+ {
+  "id": "sold_rare_fire_4",
+  "file": "soldiers/soldier_rare_fire_4.png",
+  "name": "Pyre Knight",
+  "rarity": "rare",
+  "element": "fire",
+  "cls": "melee",
+  "slot": 4,
+  "weapon_variant": 2,
+  "shield_variant": 2,
+  "stats": {
+   "hp": 198,
+   "dmg": 19.8,
+   "heal": 0.0,
+   "attack_speed": 0.98,
+   "range": 1.5,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "passive",
+   "name": "Ember Resonance",
+   "desc": "attacks ignite targets, burning for 3s.",
+   "unique": false
+  },
+  "passive": "Ember Resonance: attacks ignite targets, burning for 3s."
+ },
+ {
+  "id": "sold_rare_fire_5",
+  "file": "soldiers/soldier_rare_fire_5.png",
+  "name": "Molten Cleric",
+  "rarity": "rare",
+  "element": "fire",
+  "cls": "healer",
+  "slot": 5,
+  "weapon_variant": 2,
+  "shield_variant": 2,
+  "stats": {
+   "hp": 135,
+   "dmg": 5.1,
+   "heal": 13.5,
+   "attack_speed": 0.89,
+   "range": 5.0,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "passive",
+   "name": "Ember Resonance",
+   "desc": "attacks ignite targets, burning for 3s.",
+   "unique": false
+  },
+  "passive": "Ember Resonance: attacks ignite targets, burning for 3s."
+ },
+ {
+  "id": "sold_rare_fire_6",
+  "file": "soldiers/soldier_rare_fire_6.png",
+  "name": "Blazing Cleric",
+  "rarity": "rare",
+  "element": "fire",
+  "cls": "healer",
+  "slot": 6,
+  "weapon_variant": 0,
+  "shield_variant": 0,
+  "stats": {
+   "hp": 137,
+   "dmg": 5.1,
+   "heal": 13.7,
+   "attack_speed": 0.88,
+   "range": 5.0,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "passive",
+   "name": "Ember Resonance",
+   "desc": "attacks ignite targets, burning for 3s.",
+   "unique": false
+  },
+  "passive": "Ember Resonance: attacks ignite targets, burning for 3s."
+ },
+ {
+  "id": "sold_rare_fire_7",
+  "file": "soldiers/soldier_rare_fire_7.png",
+  "name": "Smoldering Crossbowman",
+  "rarity": "rare",
+  "element": "fire",
+  "cls": "ranged",
+  "slot": 7,
+  "weapon_variant": 3,
+  "shield_variant": 2,
+  "stats": {
+   "hp": 111,
+   "dmg": 15.8,
+   "heal": 0.0,
+   "attack_speed": 1.24,
+   "range": 6.0,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "passive",
+   "name": "Ember Resonance",
+   "desc": "attacks ignite targets, burning for 3s.",
+   "unique": false
+  },
+  "passive": "Ember Resonance: attacks ignite targets, burning for 3s."
+ },
+ {
+  "id": "sold_rare_dark_1",
+  "file": "soldiers/soldier_rare_dark_1.png",
+  "name": "Umbral Warlock",
+  "rarity": "rare",
+  "element": "dark",
+  "cls": "mage",
+  "slot": 1,
+  "weapon_variant": 2,
+  "shield_variant": 2,
+  "stats": {
+   "hp": 102,
+   "dmg": 23.9,
+   "heal": 0.0,
+   "attack_speed": 0.69,
+   "range": 5.5,
+   "aoe_radius": 2.5
+  },
+  "skill": {
+   "kind": "passive",
+   "name": "Umbral Resonance",
+   "desc": "heals this unit for 4% of damage dealt.",
+   "unique": false
+  },
+  "passive": "Umbral Resonance: heals this unit for 4% of damage dealt."
+ },
+ {
+  "id": "sold_rare_dark_2",
+  "file": "soldiers/soldier_rare_dark_2.png",
+  "name": "Gravebound Crossbowman",
+  "rarity": "rare",
+  "element": "dark",
+  "cls": "ranged",
+  "slot": 2,
+  "weapon_variant": 1,
+  "shield_variant": 0,
+  "stats": {
+   "hp": 116,
+   "dmg": 16.5,
+   "heal": 0.0,
+   "attack_speed": 1.18,
+   "range": 6.0,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "passive",
+   "name": "Umbral Resonance",
+   "desc": "heals this unit for 4% of damage dealt.",
+   "unique": false
+  },
+  "passive": "Umbral Resonance: heals this unit for 4% of damage dealt."
+ },
+ {
+  "id": "sold_rare_dark_3",
+  "file": "soldiers/soldier_rare_dark_3.png",
+  "name": "Eclipsed Crossbowman",
+  "rarity": "rare",
+  "element": "dark",
+  "cls": "ranged",
+  "slot": 3,
+  "weapon_variant": 1,
+  "shield_variant": 2,
+  "stats": {
+   "hp": 107,
+   "dmg": 15.2,
+   "heal": 0.0,
+   "attack_speed": 1.14,
+   "range": 6.0,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "passive",
+   "name": "Umbral Resonance",
+   "desc": "heals this unit for 4% of damage dealt.",
+   "unique": false
+  },
+  "passive": "Umbral Resonance: heals this unit for 4% of damage dealt."
+ },
+ {
+  "id": "sold_rare_dark_4",
+  "file": "soldiers/soldier_rare_dark_4.png",
+  "name": "Duskwoven Crossbowman",
+  "rarity": "rare",
+  "element": "dark",
+  "cls": "ranged",
+  "slot": 4,
+  "weapon_variant": 3,
+  "shield_variant": 0,
+  "stats": {
+   "hp": 119,
+   "dmg": 17.0,
+   "heal": 0.0,
+   "attack_speed": 1.14,
+   "range": 6.0,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "passive",
+   "name": "Umbral Resonance",
+   "desc": "heals this unit for 4% of damage dealt.",
+   "unique": false
+  },
+  "passive": "Umbral Resonance: heals this unit for 4% of damage dealt."
+ },
+ {
+  "id": "sold_rare_dark_5",
+  "file": "soldiers/soldier_rare_dark_5.png",
+  "name": "Hollow Crossbowman",
+  "rarity": "rare",
+  "element": "dark",
+  "cls": "ranged",
+  "slot": 5,
+  "weapon_variant": 2,
+  "shield_variant": 1,
+  "stats": {
+   "hp": 117,
+   "dmg": 16.6,
+   "heal": 0.0,
+   "attack_speed": 1.16,
+   "range": 6.0,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "passive",
+   "name": "Umbral Resonance",
+   "desc": "heals this unit for 4% of damage dealt.",
+   "unique": false
+  },
+  "passive": "Umbral Resonance: heals this unit for 4% of damage dealt."
+ },
+ {
+  "id": "sold_rare_dark_6",
+  "file": "soldiers/soldier_rare_dark_6.png",
+  "name": "Nightbound Crossbowman",
+  "rarity": "rare",
+  "element": "dark",
+  "cls": "ranged",
+  "slot": 6,
+  "weapon_variant": 3,
+  "shield_variant": 1,
+  "stats": {
+   "hp": 117,
+   "dmg": 16.7,
+   "heal": 0.0,
+   "attack_speed": 1.18,
+   "range": 6.0,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "passive",
+   "name": "Umbral Resonance",
+   "desc": "heals this unit for 4% of damage dealt.",
+   "unique": false
+  },
+  "passive": "Umbral Resonance: heals this unit for 4% of damage dealt."
+ },
+ {
+  "id": "sold_rare_dark_7",
+  "file": "soldiers/soldier_rare_dark_7.png",
+  "name": "Wraithtouched Knight",
+  "rarity": "rare",
+  "element": "dark",
+  "cls": "melee",
+  "slot": 7,
+  "weapon_variant": 2,
+  "shield_variant": 1,
+  "stats": {
+   "hp": 183,
+   "dmg": 18.3,
+   "heal": 0.0,
+   "attack_speed": 1.02,
+   "range": 1.5,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "passive",
+   "name": "Umbral Resonance",
+   "desc": "heals this unit for 4% of damage dealt.",
+   "unique": false
+  },
+  "passive": "Umbral Resonance: heals this unit for 4% of damage dealt."
+ },
+ {
+  "id": "sold_rare_tree_1",
+  "file": "soldiers/soldier_rare_tree_1.png",
+  "name": "Mossbound Knight",
+  "rarity": "rare",
+  "element": "tree",
+  "cls": "melee",
+  "slot": 1,
+  "weapon_variant": 3,
+  "shield_variant": 0,
+  "stats": {
+   "hp": 196,
+   "dmg": 19.6,
+   "heal": 0.0,
+   "attack_speed": 0.96,
+   "range": 1.5,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "passive",
+   "name": "Verdant Resonance",
+   "desc": "regenerates 1% max HP per second while standing on a pad.",
+   "unique": false
+  },
+  "passive": "Verdant Resonance: regenerates 1% max HP per second while standing on a pad."
+ },
+ {
+  "id": "sold_rare_tree_2",
+  "file": "soldiers/soldier_rare_tree_2.png",
+  "name": "Thornwoven Crossbowman",
+  "rarity": "rare",
+  "element": "tree",
+  "cls": "ranged",
+  "slot": 2,
+  "weapon_variant": 1,
+  "shield_variant": 0,
+  "stats": {
+   "hp": 113,
+   "dmg": 16.1,
+   "heal": 0.0,
+   "attack_speed": 1.2,
+   "range": 6.0,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "passive",
+   "name": "Verdant Resonance",
+   "desc": "regenerates 1% max HP per second while standing on a pad.",
+   "unique": false
+  },
+  "passive": "Verdant Resonance: regenerates 1% max HP per second while standing on a pad."
+ },
+ {
+  "id": "sold_rare_tree_3",
+  "file": "soldiers/soldier_rare_tree_3.png",
+  "name": "Verdant Cleric",
+  "rarity": "rare",
+  "element": "tree",
+  "cls": "healer",
+  "slot": 3,
+  "weapon_variant": 1,
+  "shield_variant": 2,
+  "stats": {
+   "hp": 135,
+   "dmg": 5.1,
+   "heal": 13.5,
+   "attack_speed": 0.87,
+   "range": 5.0,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "passive",
+   "name": "Verdant Resonance",
+   "desc": "regenerates 1% max HP per second while standing on a pad.",
+   "unique": false
+  },
+  "passive": "Verdant Resonance: regenerates 1% max HP per second while standing on a pad."
+ },
+ {
+  "id": "sold_rare_tree_4",
+  "file": "soldiers/soldier_rare_tree_4.png",
+  "name": "Briar Cleric",
+  "rarity": "rare",
+  "element": "tree",
+  "cls": "healer",
+  "slot": 4,
+  "weapon_variant": 1,
+  "shield_variant": 2,
+  "stats": {
+   "hp": 136,
+   "dmg": 5.1,
+   "heal": 13.6,
+   "attack_speed": 0.89,
+   "range": 5.0,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "passive",
+   "name": "Verdant Resonance",
+   "desc": "regenerates 1% max HP per second while standing on a pad.",
+   "unique": false
+  },
+  "passive": "Verdant Resonance: regenerates 1% max HP per second while standing on a pad."
+ },
+ {
+  "id": "sold_rare_tree_5",
+  "file": "soldiers/soldier_rare_tree_5.png",
+  "name": "Elderwood Warlock",
+  "rarity": "rare",
+  "element": "tree",
+  "cls": "mage",
+  "slot": 5,
+  "weapon_variant": 2,
+  "shield_variant": 0,
+  "stats": {
+   "hp": 100,
+   "dmg": 23.3,
+   "heal": 0.0,
+   "attack_speed": 0.68,
+   "range": 5.5,
+   "aoe_radius": 2.5
+  },
+  "skill": {
+   "kind": "passive",
+   "name": "Verdant Resonance",
+   "desc": "regenerates 1% max HP per second while standing on a pad.",
+   "unique": false
+  },
+  "passive": "Verdant Resonance: regenerates 1% max HP per second while standing on a pad."
+ },
+ {
+  "id": "sold_rare_tree_6",
+  "file": "soldiers/soldier_rare_tree_6.png",
+  "name": "Sapling Crossbowman",
+  "rarity": "rare",
+  "element": "tree",
+  "cls": "ranged",
+  "slot": 6,
+  "weapon_variant": 2,
+  "shield_variant": 1,
+  "stats": {
+   "hp": 116,
+   "dmg": 16.5,
+   "heal": 0.0,
+   "attack_speed": 1.24,
+   "range": 6.0,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "passive",
+   "name": "Verdant Resonance",
+   "desc": "regenerates 1% max HP per second while standing on a pad.",
+   "unique": false
+  },
+  "passive": "Verdant Resonance: regenerates 1% max HP per second while standing on a pad."
+ },
+ {
+  "id": "sold_rare_tree_7",
+  "file": "soldiers/soldier_rare_tree_7.png",
+  "name": "Rootbound Cleric",
+  "rarity": "rare",
+  "element": "tree",
+  "cls": "healer",
+  "slot": 7,
+  "weapon_variant": 2,
+  "shield_variant": 1,
+  "stats": {
+   "hp": 119,
+   "dmg": 4.5,
+   "heal": 11.9,
+   "attack_speed": 0.88,
+   "range": 5.0,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "passive",
+   "name": "Verdant Resonance",
+   "desc": "regenerates 1% max HP per second while standing on a pad.",
+   "unique": false
+  },
+  "passive": "Verdant Resonance: regenerates 1% max HP per second while standing on a pad."
+ },
+ {
+  "id": "sold_rare_rock_1",
+  "file": "soldiers/soldier_rare_rock_1.png",
+  "name": "Granite Crossbowman",
+  "rarity": "rare",
+  "element": "rock",
+  "cls": "ranged",
+  "slot": 1,
+  "weapon_variant": 2,
+  "shield_variant": 2,
+  "stats": {
+   "hp": 112,
+   "dmg": 16.0,
+   "heal": 0.0,
+   "attack_speed": 1.21,
+   "range": 6.0,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "passive",
+   "name": "Bedrock Resonance",
+   "desc": "takes 10% less damage and slows struck enemies.",
+   "unique": false
+  },
+  "passive": "Bedrock Resonance: takes 10% less damage and slows struck enemies."
+ },
+ {
+  "id": "sold_rare_rock_2",
+  "file": "soldiers/soldier_rare_rock_2.png",
+  "name": "Obsidian Cleric",
+  "rarity": "rare",
+  "element": "rock",
+  "cls": "healer",
+  "slot": 2,
+  "weapon_variant": 1,
+  "shield_variant": 0,
+  "stats": {
+   "hp": 119,
+   "dmg": 4.5,
+   "heal": 11.9,
+   "attack_speed": 0.92,
+   "range": 5.0,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "passive",
+   "name": "Bedrock Resonance",
+   "desc": "takes 10% less damage and slows struck enemies.",
+   "unique": false
+  },
+  "passive": "Bedrock Resonance: takes 10% less damage and slows struck enemies."
+ },
+ {
+  "id": "sold_rare_rock_3",
+  "file": "soldiers/soldier_rare_rock_3.png",
+  "name": "Flintbound Knight",
+  "rarity": "rare",
+  "element": "rock",
+  "cls": "melee",
+  "slot": 3,
+  "weapon_variant": 1,
+  "shield_variant": 1,
+  "stats": {
+   "hp": 194,
+   "dmg": 19.4,
+   "heal": 0.0,
+   "attack_speed": 0.99,
+   "range": 1.5,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "passive",
+   "name": "Bedrock Resonance",
+   "desc": "takes 10% less damage and slows struck enemies.",
+   "unique": false
+  },
+  "passive": "Bedrock Resonance: takes 10% less damage and slows struck enemies."
+ },
+ {
+  "id": "sold_rare_rock_4",
+  "file": "soldiers/soldier_rare_rock_4.png",
+  "name": "Quarried Crossbowman",
+  "rarity": "rare",
+  "element": "rock",
+  "cls": "ranged",
+  "slot": 4,
+  "weapon_variant": 2,
+  "shield_variant": 1,
+  "stats": {
+   "hp": 105,
+   "dmg": 15.0,
+   "heal": 0.0,
+   "attack_speed": 1.22,
+   "range": 6.0,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "passive",
+   "name": "Bedrock Resonance",
+   "desc": "takes 10% less damage and slows struck enemies.",
+   "unique": false
+  },
+  "passive": "Bedrock Resonance: takes 10% less damage and slows struck enemies."
+ },
+ {
+  "id": "sold_rare_rock_5",
+  "file": "soldiers/soldier_rare_rock_5.png",
+  "name": "Basalt Crossbowman",
+  "rarity": "rare",
+  "element": "rock",
+  "cls": "ranged",
+  "slot": 5,
+  "weapon_variant": 1,
+  "shield_variant": 2,
+  "stats": {
+   "hp": 117,
+   "dmg": 16.6,
+   "heal": 0.0,
+   "attack_speed": 1.21,
+   "range": 6.0,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "passive",
+   "name": "Bedrock Resonance",
+   "desc": "takes 10% less damage and slows struck enemies.",
+   "unique": false
+  },
+  "passive": "Bedrock Resonance: takes 10% less damage and slows struck enemies."
+ },
+ {
+  "id": "sold_rare_rock_6",
+  "file": "soldiers/soldier_rare_rock_6.png",
+  "name": "Cairn Crossbowman",
+  "rarity": "rare",
+  "element": "rock",
+  "cls": "ranged",
+  "slot": 6,
+  "weapon_variant": 2,
+  "shield_variant": 2,
+  "stats": {
+   "hp": 110,
+   "dmg": 15.8,
+   "heal": 0.0,
+   "attack_speed": 1.22,
+   "range": 6.0,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "passive",
+   "name": "Bedrock Resonance",
+   "desc": "takes 10% less damage and slows struck enemies.",
+   "unique": false
+  },
+  "passive": "Bedrock Resonance: takes 10% less damage and slows struck enemies."
+ },
+ {
+  "id": "sold_rare_rock_7",
+  "file": "soldiers/soldier_rare_rock_7.png",
+  "name": "Slate Knight",
+  "rarity": "rare",
+  "element": "rock",
+  "cls": "melee",
+  "slot": 7,
+  "weapon_variant": 2,
+  "shield_variant": 0,
+  "stats": {
+   "hp": 180,
+   "dmg": 18.0,
+   "heal": 0.0,
+   "attack_speed": 0.95,
+   "range": 1.5,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "passive",
+   "name": "Bedrock Resonance",
+   "desc": "takes 10% less damage and slows struck enemies.",
+   "unique": false
+  },
+  "passive": "Bedrock Resonance: takes 10% less damage and slows struck enemies."
+ },
+ {
+  "id": "sold_epic_light_1",
+  "file": "soldiers/soldier_epic_light_1.png",
+  "name": "Dawnlit Confessor",
+  "rarity": "epic",
+  "element": "light",
+  "cls": "healer",
+  "slot": 1,
+  "weapon_variant": 2,
+  "shield_variant": 1,
+  "stats": {
+   "hp": 167,
+   "dmg": 6.3,
+   "heal": 16.7,
+   "attack_speed": 0.87,
+   "range": 5.0,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "signature",
+   "name": "Radiant Mending Wave",
+   "desc": "Every 6s heals every deployed soldier and the Citadel.",
+   "unique": false
+  },
+  "passive": "Dawn Resonance: +8% attack speed for each other Light soldier deployed."
+ },
+ {
+  "id": "sold_epic_light_2",
+  "file": "soldiers/soldier_epic_light_2.png",
+  "name": "Gilded Champion",
+  "rarity": "epic",
+  "element": "light",
+  "cls": "melee",
+  "slot": 2,
+  "weapon_variant": 1,
+  "shield_variant": 2,
+  "stats": {
+   "hp": 251,
+   "dmg": 25.1,
+   "heal": 0.0,
+   "attack_speed": 1.03,
+   "range": 1.5,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "signature",
+   "name": "Radiant Cleave",
+   "desc": "Every 6s sweeps a 120-degree arc for 220% damage.",
+   "unique": false
+  },
+  "passive": "Dawn Resonance: +8% attack speed for each other Light soldier deployed."
+ },
+ {
+  "id": "sold_epic_light_3",
+  "file": "soldiers/soldier_epic_light_3.png",
+  "name": "Halcyon Confessor",
+  "rarity": "epic",
+  "element": "light",
+  "cls": "healer",
+  "slot": 3,
+  "weapon_variant": 2,
+  "shield_variant": 2,
+  "stats": {
+   "hp": 169,
+   "dmg": 6.3,
+   "heal": 16.9,
+   "attack_speed": 0.87,
+   "range": 5.0,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "signature",
+   "name": "Radiant Mending Wave",
+   "desc": "Every 6s heals every deployed soldier and the Citadel.",
+   "unique": false
+  },
+  "passive": "Dawn Resonance: +8% attack speed for each other Light soldier deployed."
+ },
+ {
+  "id": "sold_epic_light_4",
+  "file": "soldiers/soldier_epic_light_4.png",
+  "name": "Seraphic Magus",
+  "rarity": "epic",
+  "element": "light",
+  "cls": "mage",
+  "slot": 4,
+  "weapon_variant": 0,
+  "shield_variant": 1,
+  "stats": {
+   "hp": 135,
+   "dmg": 31.4,
+   "heal": 0.0,
+   "attack_speed": 0.73,
+   "range": 5.5,
+   "aoe_radius": 2.5
+  },
+  "skill": {
+   "kind": "signature",
+   "name": "Radiant Arcane Burst",
+   "desc": "Every 6s detonates an AoE blast at the densest enemy cluster.",
+   "unique": false
+  },
+  "passive": "Dawn Resonance: +8% attack speed for each other Light soldier deployed."
+ },
+ {
+  "id": "sold_epic_light_5",
+  "file": "soldiers/soldier_epic_light_5.png",
+  "name": "Radiant Marksman",
+  "rarity": "epic",
+  "element": "light",
+  "cls": "ranged",
+  "slot": 5,
+  "weapon_variant": 0,
+  "shield_variant": 2,
+  "stats": {
+   "hp": 143,
+   "dmg": 20.4,
+   "heal": 0.0,
+   "attack_speed": 1.23,
+   "range": 6.0,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "signature",
+   "name": "Radiant Volley",
+   "desc": "Every 6s looses 5 piercing shots at the nearest enemies.",
+   "unique": false
+  },
+  "passive": "Dawn Resonance: +8% attack speed for each other Light soldier deployed."
+ },
+ {
+  "id": "sold_epic_light_6",
+  "file": "soldiers/soldier_epic_light_6.png",
+  "name": "Sunsworn Marksman",
+  "rarity": "epic",
+  "element": "light",
+  "cls": "ranged",
+  "slot": 6,
+  "weapon_variant": 2,
+  "shield_variant": 2,
+  "stats": {
+   "hp": 143,
+   "dmg": 20.4,
+   "heal": 0.0,
+   "attack_speed": 1.15,
+   "range": 6.0,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "signature",
+   "name": "Radiant Volley",
+   "desc": "Every 6s looses 5 piercing shots at the nearest enemies.",
+   "unique": false
+  },
+  "passive": "Dawn Resonance: +8% attack speed for each other Light soldier deployed."
+ },
+ {
+  "id": "sold_epic_light_7",
+  "file": "soldiers/soldier_epic_light_7.png",
+  "name": "Candled Marksman",
+  "rarity": "epic",
+  "element": "light",
+  "cls": "ranged",
+  "slot": 7,
+  "weapon_variant": 1,
+  "shield_variant": 1,
+  "stats": {
+   "hp": 147,
+   "dmg": 21.0,
+   "heal": 0.0,
+   "attack_speed": 1.25,
+   "range": 6.0,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "signature",
+   "name": "Radiant Volley",
+   "desc": "Every 6s looses 5 piercing shots at the nearest enemies.",
+   "unique": false
+  },
+  "passive": "Dawn Resonance: +8% attack speed for each other Light soldier deployed."
+ },
+ {
+  "id": "sold_epic_fire_1",
+  "file": "soldiers/soldier_epic_fire_1.png",
+  "name": "Ember Marksman",
+  "rarity": "epic",
+  "element": "fire",
+  "cls": "ranged",
+  "slot": 1,
+  "weapon_variant": 3,
+  "shield_variant": 1,
+  "stats": {
+   "hp": 142,
+   "dmg": 20.2,
+   "heal": 0.0,
+   "attack_speed": 1.19,
+   "range": 6.0,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "signature",
+   "name": "Searing Volley",
+   "desc": "Every 6s looses 5 piercing shots at the nearest enemies.",
+   "unique": false
+  },
+  "passive": "Ember Resonance: attacks ignite targets, burning for 3s."
+ },
+ {
+  "id": "sold_epic_fire_2",
+  "file": "soldiers/soldier_epic_fire_2.png",
+  "name": "Cinder Confessor",
+  "rarity": "epic",
+  "element": "fire",
+  "cls": "healer",
+  "slot": 2,
+  "weapon_variant": 0,
+  "shield_variant": 1,
+  "stats": {
+   "hp": 177,
+   "dmg": 6.6,
+   "heal": 17.7,
+   "attack_speed": 0.87,
+   "range": 5.0,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "signature",
+   "name": "Searing Mending Wave",
+   "desc": "Every 6s heals every deployed soldier and the Citadel.",
+   "unique": false
+  },
+  "passive": "Ember Resonance: attacks ignite targets, burning for 3s."
+ },
+ {
+  "id": "sold_epic_fire_3",
+  "file": "soldiers/soldier_epic_fire_3.png",
+  "name": "Scorched Champion",
+  "rarity": "epic",
+  "element": "fire",
+  "cls": "melee",
+  "slot": 3,
+  "weapon_variant": 2,
+  "shield_variant": 1,
+  "stats": {
+   "hp": 266,
+   "dmg": 26.6,
+   "heal": 0.0,
+   "attack_speed": 1.04,
+   "range": 1.5,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "signature",
+   "name": "Searing Cleave",
+   "desc": "Every 6s sweeps a 120-degree arc for 220% damage.",
+   "unique": false
+  },
+  "passive": "Ember Resonance: attacks ignite targets, burning for 3s."
+ },
+ {
+  "id": "sold_epic_fire_4",
+  "file": "soldiers/soldier_epic_fire_4.png",
+  "name": "Pyre Champion",
+  "rarity": "epic",
+  "element": "fire",
+  "cls": "melee",
+  "slot": 4,
+  "weapon_variant": 0,
+  "shield_variant": 2,
+  "stats": {
+   "hp": 253,
+   "dmg": 25.3,
+   "heal": 0.0,
+   "attack_speed": 0.96,
+   "range": 1.5,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "signature",
+   "name": "Searing Cleave",
+   "desc": "Every 6s sweeps a 120-degree arc for 220% damage.",
+   "unique": false
+  },
+  "passive": "Ember Resonance: attacks ignite targets, burning for 3s."
+ },
+ {
+  "id": "sold_epic_fire_5",
+  "file": "soldiers/soldier_epic_fire_5.png",
+  "name": "Molten Champion",
+  "rarity": "epic",
+  "element": "fire",
+  "cls": "melee",
+  "slot": 5,
+  "weapon_variant": 0,
+  "shield_variant": 2,
+  "stats": {
+   "hp": 263,
+   "dmg": 26.3,
+   "heal": 0.0,
+   "attack_speed": 1.02,
+   "range": 1.5,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "signature",
+   "name": "Searing Cleave",
+   "desc": "Every 6s sweeps a 120-degree arc for 220% damage.",
+   "unique": false
+  },
+  "passive": "Ember Resonance: attacks ignite targets, burning for 3s."
+ },
+ {
+  "id": "sold_epic_fire_6",
+  "file": "soldiers/soldier_epic_fire_6.png",
+  "name": "Blazing Magus",
+  "rarity": "epic",
+  "element": "fire",
+  "cls": "mage",
+  "slot": 6,
+  "weapon_variant": 1,
+  "shield_variant": 1,
+  "stats": {
+   "hp": 120,
+   "dmg": 28.0,
+   "heal": 0.0,
+   "attack_speed": 0.71,
+   "range": 5.5,
+   "aoe_radius": 2.5
+  },
+  "skill": {
+   "kind": "signature",
+   "name": "Searing Arcane Burst",
+   "desc": "Every 6s detonates an AoE blast at the densest enemy cluster.",
+   "unique": false
+  },
+  "passive": "Ember Resonance: attacks ignite targets, burning for 3s."
+ },
+ {
+  "id": "sold_epic_fire_7",
+  "file": "soldiers/soldier_epic_fire_7.png",
+  "name": "Smoldering Champion",
+  "rarity": "epic",
+  "element": "fire",
+  "cls": "melee",
+  "slot": 7,
+  "weapon_variant": 3,
+  "shield_variant": 1,
+  "stats": {
+   "hp": 240,
+   "dmg": 24.0,
+   "heal": 0.0,
+   "attack_speed": 1.04,
+   "range": 1.5,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "signature",
+   "name": "Searing Cleave",
+   "desc": "Every 6s sweeps a 120-degree arc for 220% damage.",
+   "unique": false
+  },
+  "passive": "Ember Resonance: attacks ignite targets, burning for 3s."
+ },
+ {
+  "id": "sold_epic_dark_1",
+  "file": "soldiers/soldier_epic_dark_1.png",
+  "name": "Umbral Marksman",
+  "rarity": "epic",
+  "element": "dark",
+  "cls": "ranged",
+  "slot": 1,
+  "weapon_variant": 1,
+  "shield_variant": 2,
+  "stats": {
+   "hp": 145,
+   "dmg": 20.7,
+   "heal": 0.0,
+   "attack_speed": 1.2,
+   "range": 6.0,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "signature",
+   "name": "Umbral Volley",
+   "desc": "Every 6s looses 5 piercing shots at the nearest enemies.",
+   "unique": false
+  },
+  "passive": "Umbral Resonance: heals this unit for 4% of damage dealt."
+ },
+ {
+  "id": "sold_epic_dark_2",
+  "file": "soldiers/soldier_epic_dark_2.png",
+  "name": "Gravebound Marksman",
+  "rarity": "epic",
+  "element": "dark",
+  "cls": "ranged",
+  "slot": 2,
+  "weapon_variant": 0,
+  "shield_variant": 2,
+  "stats": {
+   "hp": 137,
+   "dmg": 19.6,
+   "heal": 0.0,
+   "attack_speed": 1.22,
+   "range": 6.0,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "signature",
+   "name": "Umbral Volley",
+   "desc": "Every 6s looses 5 piercing shots at the nearest enemies.",
+   "unique": false
+  },
+  "passive": "Umbral Resonance: heals this unit for 4% of damage dealt."
+ },
+ {
+  "id": "sold_epic_dark_3",
+  "file": "soldiers/soldier_epic_dark_3.png",
+  "name": "Eclipsed Confessor",
+  "rarity": "epic",
+  "element": "dark",
+  "cls": "healer",
+  "slot": 3,
+  "weapon_variant": 1,
+  "shield_variant": 0,
+  "stats": {
+   "hp": 180,
+   "dmg": 6.7,
+   "heal": 18.0,
+   "attack_speed": 0.87,
+   "range": 5.0,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "signature",
+   "name": "Umbral Mending Wave",
+   "desc": "Every 6s heals every deployed soldier and the Citadel.",
+   "unique": false
+  },
+  "passive": "Umbral Resonance: heals this unit for 4% of damage dealt."
+ },
+ {
+  "id": "sold_epic_dark_4",
+  "file": "soldiers/soldier_epic_dark_4.png",
+  "name": "Duskwoven Confessor",
+  "rarity": "epic",
+  "element": "dark",
+  "cls": "healer",
+  "slot": 4,
+  "weapon_variant": 1,
+  "shield_variant": 1,
+  "stats": {
+   "hp": 171,
+   "dmg": 6.4,
+   "heal": 17.1,
+   "attack_speed": 0.86,
+   "range": 5.0,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "signature",
+   "name": "Umbral Mending Wave",
+   "desc": "Every 6s heals every deployed soldier and the Citadel.",
+   "unique": false
+  },
+  "passive": "Umbral Resonance: heals this unit for 4% of damage dealt."
+ },
+ {
+  "id": "sold_epic_dark_5",
+  "file": "soldiers/soldier_epic_dark_5.png",
+  "name": "Hollow Champion",
+  "rarity": "epic",
+  "element": "dark",
+  "cls": "melee",
+  "slot": 5,
+  "weapon_variant": 0,
+  "shield_variant": 1,
+  "stats": {
+   "hp": 269,
+   "dmg": 26.9,
+   "heal": 0.0,
+   "attack_speed": 1.01,
+   "range": 1.5,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "signature",
+   "name": "Umbral Cleave",
+   "desc": "Every 6s sweeps a 120-degree arc for 220% damage.",
+   "unique": false
+  },
+  "passive": "Umbral Resonance: heals this unit for 4% of damage dealt."
+ },
+ {
+  "id": "sold_epic_dark_6",
+  "file": "soldiers/soldier_epic_dark_6.png",
+  "name": "Nightbound Champion",
+  "rarity": "epic",
+  "element": "dark",
+  "cls": "melee",
+  "slot": 6,
+  "weapon_variant": 3,
+  "shield_variant": 0,
+  "stats": {
+   "hp": 264,
+   "dmg": 26.4,
+   "heal": 0.0,
+   "attack_speed": 1.04,
+   "range": 1.5,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "signature",
+   "name": "Umbral Cleave",
+   "desc": "Every 6s sweeps a 120-degree arc for 220% damage.",
+   "unique": false
+  },
+  "passive": "Umbral Resonance: heals this unit for 4% of damage dealt."
+ },
+ {
+  "id": "sold_epic_dark_7",
+  "file": "soldiers/soldier_epic_dark_7.png",
+  "name": "Wraithtouched Champion",
+  "rarity": "epic",
+  "element": "dark",
+  "cls": "melee",
+  "slot": 7,
+  "weapon_variant": 2,
+  "shield_variant": 1,
+  "stats": {
+   "hp": 236,
+   "dmg": 23.6,
+   "heal": 0.0,
+   "attack_speed": 1.0,
+   "range": 1.5,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "signature",
+   "name": "Umbral Cleave",
+   "desc": "Every 6s sweeps a 120-degree arc for 220% damage.",
+   "unique": false
+  },
+  "passive": "Umbral Resonance: heals this unit for 4% of damage dealt."
+ },
+ {
+  "id": "sold_epic_tree_1",
+  "file": "soldiers/soldier_epic_tree_1.png",
+  "name": "Mossbound Champion",
+  "rarity": "epic",
+  "element": "tree",
+  "cls": "melee",
+  "slot": 1,
+  "weapon_variant": 3,
+  "shield_variant": 0,
+  "stats": {
+   "hp": 240,
+   "dmg": 24.0,
+   "heal": 0.0,
+   "attack_speed": 1.05,
+   "range": 1.5,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "signature",
+   "name": "Thorned Cleave",
+   "desc": "Every 6s sweeps a 120-degree arc for 220% damage.",
+   "unique": false
+  },
+  "passive": "Verdant Resonance: regenerates 1% max HP per second while standing on a pad."
+ },
+ {
+  "id": "sold_epic_tree_2",
+  "file": "soldiers/soldier_epic_tree_2.png",
+  "name": "Thornwoven Magus",
+  "rarity": "epic",
+  "element": "tree",
+  "cls": "mage",
+  "slot": 2,
+  "weapon_variant": 1,
+  "shield_variant": 0,
+  "stats": {
+   "hp": 119,
+   "dmg": 27.7,
+   "heal": 0.0,
+   "attack_speed": 0.73,
+   "range": 5.5,
+   "aoe_radius": 2.5
+  },
+  "skill": {
+   "kind": "signature",
+   "name": "Thorned Arcane Burst",
+   "desc": "Every 6s detonates an AoE blast at the densest enemy cluster.",
+   "unique": false
+  },
+  "passive": "Verdant Resonance: regenerates 1% max HP per second while standing on a pad."
+ },
+ {
+  "id": "sold_epic_tree_3",
+  "file": "soldiers/soldier_epic_tree_3.png",
+  "name": "Verdant Marksman",
+  "rarity": "epic",
+  "element": "tree",
+  "cls": "ranged",
+  "slot": 3,
+  "weapon_variant": 2,
+  "shield_variant": 0,
+  "stats": {
+   "hp": 148,
+   "dmg": 21.1,
+   "heal": 0.0,
+   "attack_speed": 1.25,
+   "range": 6.0,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "signature",
+   "name": "Thorned Volley",
+   "desc": "Every 6s looses 5 piercing shots at the nearest enemies.",
+   "unique": false
+  },
+  "passive": "Verdant Resonance: regenerates 1% max HP per second while standing on a pad."
+ },
+ {
+  "id": "sold_epic_tree_4",
+  "file": "soldiers/soldier_epic_tree_4.png",
+  "name": "Briar Confessor",
+  "rarity": "epic",
+  "element": "tree",
+  "cls": "healer",
+  "slot": 4,
+  "weapon_variant": 0,
+  "shield_variant": 0,
+  "stats": {
+   "hp": 175,
+   "dmg": 6.6,
+   "heal": 17.5,
+   "attack_speed": 0.89,
+   "range": 5.0,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "signature",
+   "name": "Thorned Mending Wave",
+   "desc": "Every 6s heals every deployed soldier and the Citadel.",
+   "unique": false
+  },
+  "passive": "Verdant Resonance: regenerates 1% max HP per second while standing on a pad."
+ },
+ {
+  "id": "sold_epic_tree_5",
+  "file": "soldiers/soldier_epic_tree_5.png",
+  "name": "Elderwood Champion",
+  "rarity": "epic",
+  "element": "tree",
+  "cls": "melee",
+  "slot": 5,
+  "weapon_variant": 1,
+  "shield_variant": 2,
+  "stats": {
+   "hp": 245,
+   "dmg": 24.5,
+   "heal": 0.0,
+   "attack_speed": 1.01,
+   "range": 1.5,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "signature",
+   "name": "Thorned Cleave",
+   "desc": "Every 6s sweeps a 120-degree arc for 220% damage.",
+   "unique": false
+  },
+  "passive": "Verdant Resonance: regenerates 1% max HP per second while standing on a pad."
+ },
+ {
+  "id": "sold_epic_tree_6",
+  "file": "soldiers/soldier_epic_tree_6.png",
+  "name": "Sapling Champion",
+  "rarity": "epic",
+  "element": "tree",
+  "cls": "melee",
+  "slot": 6,
+  "weapon_variant": 0,
+  "shield_variant": 1,
+  "stats": {
+   "hp": 262,
+   "dmg": 26.2,
+   "heal": 0.0,
+   "attack_speed": 1.04,
+   "range": 1.5,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "signature",
+   "name": "Thorned Cleave",
+   "desc": "Every 6s sweeps a 120-degree arc for 220% damage.",
+   "unique": false
+  },
+  "passive": "Verdant Resonance: regenerates 1% max HP per second while standing on a pad."
+ },
+ {
+  "id": "sold_epic_tree_7",
+  "file": "soldiers/soldier_epic_tree_7.png",
+  "name": "Rootbound Champion",
+  "rarity": "epic",
+  "element": "tree",
+  "cls": "melee",
+  "slot": 7,
+  "weapon_variant": 2,
+  "shield_variant": 0,
+  "stats": {
+   "hp": 249,
+   "dmg": 24.9,
+   "heal": 0.0,
+   "attack_speed": 0.95,
+   "range": 1.5,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "signature",
+   "name": "Thorned Cleave",
+   "desc": "Every 6s sweeps a 120-degree arc for 220% damage.",
+   "unique": false
+  },
+  "passive": "Verdant Resonance: regenerates 1% max HP per second while standing on a pad."
+ },
+ {
+  "id": "sold_epic_rock_1",
+  "file": "soldiers/soldier_epic_rock_1.png",
+  "name": "Granite Confessor",
+  "rarity": "epic",
+  "element": "rock",
+  "cls": "healer",
+  "slot": 1,
+  "weapon_variant": 3,
+  "shield_variant": 0,
+  "stats": {
+   "hp": 158,
+   "dmg": 5.9,
+   "heal": 15.8,
+   "attack_speed": 0.89,
+   "range": 5.0,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "signature",
+   "name": "Granite Mending Wave",
+   "desc": "Every 6s heals every deployed soldier and the Citadel.",
+   "unique": false
+  },
+  "passive": "Bedrock Resonance: takes 10% less damage and slows struck enemies."
+ },
+ {
+  "id": "sold_epic_rock_2",
+  "file": "soldiers/soldier_epic_rock_2.png",
+  "name": "Obsidian Marksman",
+  "rarity": "epic",
+  "element": "rock",
+  "cls": "ranged",
+  "slot": 2,
+  "weapon_variant": 3,
+  "shield_variant": 2,
+  "stats": {
+   "hp": 141,
+   "dmg": 20.1,
+   "heal": 0.0,
+   "attack_speed": 1.15,
+   "range": 6.0,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "signature",
+   "name": "Granite Volley",
+   "desc": "Every 6s looses 5 piercing shots at the nearest enemies.",
+   "unique": false
+  },
+  "passive": "Bedrock Resonance: takes 10% less damage and slows struck enemies."
+ },
+ {
+  "id": "sold_epic_rock_3",
+  "file": "soldiers/soldier_epic_rock_3.png",
+  "name": "Flintbound Champion",
+  "rarity": "epic",
+  "element": "rock",
+  "cls": "melee",
+  "slot": 3,
+  "weapon_variant": 2,
+  "shield_variant": 0,
+  "stats": {
+   "hp": 260,
+   "dmg": 26.0,
+   "heal": 0.0,
+   "attack_speed": 0.99,
+   "range": 1.5,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "signature",
+   "name": "Granite Cleave",
+   "desc": "Every 6s sweeps a 120-degree arc for 220% damage.",
+   "unique": false
+  },
+  "passive": "Bedrock Resonance: takes 10% less damage and slows struck enemies."
+ },
+ {
+  "id": "sold_epic_rock_4",
+  "file": "soldiers/soldier_epic_rock_4.png",
+  "name": "Quarried Marksman",
+  "rarity": "epic",
+  "element": "rock",
+  "cls": "ranged",
+  "slot": 4,
+  "weapon_variant": 2,
+  "shield_variant": 0,
+  "stats": {
+   "hp": 148,
+   "dmg": 21.1,
+   "heal": 0.0,
+   "attack_speed": 1.18,
+   "range": 6.0,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "signature",
+   "name": "Granite Volley",
+   "desc": "Every 6s looses 5 piercing shots at the nearest enemies.",
+   "unique": false
+  },
+  "passive": "Bedrock Resonance: takes 10% less damage and slows struck enemies."
+ },
+ {
+  "id": "sold_epic_rock_5",
+  "file": "soldiers/soldier_epic_rock_5.png",
+  "name": "Basalt Confessor",
+  "rarity": "epic",
+  "element": "rock",
+  "cls": "healer",
+  "slot": 5,
+  "weapon_variant": 3,
+  "shield_variant": 1,
+  "stats": {
+   "hp": 178,
+   "dmg": 6.7,
+   "heal": 17.8,
+   "attack_speed": 0.92,
+   "range": 5.0,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "signature",
+   "name": "Granite Mending Wave",
+   "desc": "Every 6s heals every deployed soldier and the Citadel.",
+   "unique": false
+  },
+  "passive": "Bedrock Resonance: takes 10% less damage and slows struck enemies."
+ },
+ {
+  "id": "sold_epic_rock_6",
+  "file": "soldiers/soldier_epic_rock_6.png",
+  "name": "Cairn Marksman",
+  "rarity": "epic",
+  "element": "rock",
+  "cls": "ranged",
+  "slot": 6,
+  "weapon_variant": 1,
+  "shield_variant": 2,
+  "stats": {
+   "hp": 156,
+   "dmg": 22.2,
+   "heal": 0.0,
+   "attack_speed": 1.25,
+   "range": 6.0,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "signature",
+   "name": "Granite Volley",
+   "desc": "Every 6s looses 5 piercing shots at the nearest enemies.",
+   "unique": false
+  },
+  "passive": "Bedrock Resonance: takes 10% less damage and slows struck enemies."
+ },
+ {
+  "id": "sold_epic_rock_7",
+  "file": "soldiers/soldier_epic_rock_7.png",
+  "name": "Slate Champion",
+  "rarity": "epic",
+  "element": "rock",
+  "cls": "melee",
+  "slot": 7,
+  "weapon_variant": 1,
+  "shield_variant": 1,
+  "stats": {
+   "hp": 254,
+   "dmg": 25.4,
+   "heal": 0.0,
+   "attack_speed": 1.0,
+   "range": 1.5,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "signature",
+   "name": "Granite Cleave",
+   "desc": "Every 6s sweeps a 120-degree arc for 220% damage.",
+   "unique": false
+  },
+  "passive": "Bedrock Resonance: takes 10% less damage and slows struck enemies."
+ },
+ {
+  "id": "sold_legendary_light_1",
+  "file": "soldiers/soldier_legendary_light_1.png",
+  "name": "Dawnlit Saint",
+  "rarity": "legendary",
+  "element": "light",
+  "cls": "healer",
+  "slot": 1,
+  "weapon_variant": 2,
+  "shield_variant": 0,
+  "stats": {
+   "hp": 228,
+   "dmg": 8.6,
+   "heal": 22.8,
+   "attack_speed": 0.92,
+   "range": 5.0,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "signature",
+   "name": "Radiant Mending Wave",
+   "desc": "Every 5s heals every deployed soldier and the Citadel.",
+   "unique": false
+  },
+  "passive": "Dawn Resonance: +8% attack speed for each other Light soldier deployed."
+ },
+ {
+  "id": "sold_legendary_light_2",
+  "file": "soldiers/soldier_legendary_light_2.png",
+  "name": "Gilded Deadeye",
+  "rarity": "legendary",
+  "element": "light",
+  "cls": "ranged",
+  "slot": 2,
+  "weapon_variant": 0,
+  "shield_variant": 1,
+  "stats": {
+   "hp": 203,
+   "dmg": 29.1,
+   "heal": 0.0,
+   "attack_speed": 1.24,
+   "range": 6.0,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "signature",
+   "name": "Radiant Volley",
+   "desc": "Every 5s looses 5 piercing shots at the nearest enemies.",
+   "unique": false
+  },
+  "passive": "Dawn Resonance: +8% attack speed for each other Light soldier deployed."
+ },
+ {
+  "id": "sold_legendary_light_3",
+  "file": "soldiers/soldier_legendary_light_3.png",
+  "name": "Halcyon Archmage",
+  "rarity": "legendary",
+  "element": "light",
+  "cls": "mage",
+  "slot": 3,
+  "weapon_variant": 0,
+  "shield_variant": 1,
+  "stats": {
+   "hp": 171,
+   "dmg": 40.0,
+   "heal": 0.0,
+   "attack_speed": 0.7,
+   "range": 5.5,
+   "aoe_radius": 2.5
+  },
+  "skill": {
+   "kind": "signature",
+   "name": "Radiant Arcane Burst",
+   "desc": "Every 5s detonates an AoE blast at the densest enemy cluster.",
+   "unique": false
+  },
+  "passive": "Dawn Resonance: +8% attack speed for each other Light soldier deployed."
+ },
+ {
+  "id": "sold_legendary_light_4",
+  "file": "soldiers/soldier_legendary_light_4.png",
+  "name": "Seraphic Saint",
+  "rarity": "legendary",
+  "element": "light",
+  "cls": "healer",
+  "slot": 4,
+  "weapon_variant": 2,
+  "shield_variant": 2,
+  "stats": {
+   "hp": 235,
+   "dmg": 8.8,
+   "heal": 23.5,
+   "attack_speed": 0.88,
+   "range": 5.0,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "signature",
+   "name": "Radiant Mending Wave",
+   "desc": "Every 5s heals every deployed soldier and the Citadel.",
+   "unique": false
+  },
+  "passive": "Dawn Resonance: +8% attack speed for each other Light soldier deployed."
+ },
+ {
+  "id": "sold_legendary_light_5",
+  "file": "soldiers/soldier_legendary_light_5.png",
+  "name": "Radiant Warlord",
+  "rarity": "legendary",
+  "element": "light",
+  "cls": "melee",
+  "slot": 5,
+  "weapon_variant": 0,
+  "shield_variant": 2,
+  "stats": {
+   "hp": 328,
+   "dmg": 32.8,
+   "heal": 0.0,
+   "attack_speed": 1.02,
+   "range": 1.5,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "signature",
+   "name": "Radiant Cleave",
+   "desc": "Every 5s sweeps a 120-degree arc for 220% damage.",
+   "unique": false
+  },
+  "passive": "Dawn Resonance: +8% attack speed for each other Light soldier deployed."
+ },
+ {
+  "id": "sold_legendary_light_6",
+  "file": "soldiers/soldier_legendary_light_6.png",
+  "name": "Sunsworn Warlord",
+  "rarity": "legendary",
+  "element": "light",
+  "cls": "melee",
+  "slot": 6,
+  "weapon_variant": 1,
+  "shield_variant": 0,
+  "stats": {
+   "hp": 341,
+   "dmg": 34.1,
+   "heal": 0.0,
+   "attack_speed": 1.01,
+   "range": 1.5,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "signature",
+   "name": "Radiant Cleave",
+   "desc": "Every 5s sweeps a 120-degree arc for 220% damage.",
+   "unique": false
+  },
+  "passive": "Dawn Resonance: +8% attack speed for each other Light soldier deployed."
+ },
+ {
+  "id": "sold_legendary_light_7",
+  "file": "soldiers/soldier_legendary_light_7.png",
+  "name": "Candled Saint",
+  "rarity": "legendary",
+  "element": "light",
+  "cls": "healer",
+  "slot": 7,
+  "weapon_variant": 0,
+  "shield_variant": 0,
+  "stats": {
+   "hp": 234,
+   "dmg": 8.8,
+   "heal": 23.4,
+   "attack_speed": 0.9,
+   "range": 5.0,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "signature",
+   "name": "Radiant Mending Wave",
+   "desc": "Every 5s heals every deployed soldier and the Citadel.",
+   "unique": false
+  },
+  "passive": "Dawn Resonance: +8% attack speed for each other Light soldier deployed."
+ },
+ {
+  "id": "sold_legendary_fire_1",
+  "file": "soldiers/soldier_legendary_fire_1.png",
+  "name": "Ember Saint",
+  "rarity": "legendary",
+  "element": "fire",
+  "cls": "healer",
+  "slot": 1,
+  "weapon_variant": 3,
+  "shield_variant": 1,
+  "stats": {
+   "hp": 216,
+   "dmg": 8.1,
+   "heal": 21.6,
+   "attack_speed": 0.9,
+   "range": 5.0,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "signature",
+   "name": "Searing Mending Wave",
+   "desc": "Every 5s heals every deployed soldier and the Citadel.",
+   "unique": false
+  },
+  "passive": "Ember Resonance: attacks ignite targets, burning for 3s."
+ },
+ {
+  "id": "sold_legendary_fire_2",
+  "file": "soldiers/soldier_legendary_fire_2.png",
+  "name": "Cinder Warlord",
+  "rarity": "legendary",
+  "element": "fire",
+  "cls": "melee",
+  "slot": 2,
+  "weapon_variant": 2,
+  "shield_variant": 2,
+  "stats": {
+   "hp": 316,
+   "dmg": 31.6,
+   "heal": 0.0,
+   "attack_speed": 1.01,
+   "range": 1.5,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "signature",
+   "name": "Searing Cleave",
+   "desc": "Every 5s sweeps a 120-degree arc for 220% damage.",
+   "unique": false
+  },
+  "passive": "Ember Resonance: attacks ignite targets, burning for 3s."
+ },
+ {
+  "id": "sold_legendary_fire_3",
+  "file": "soldiers/soldier_legendary_fire_3.png",
+  "name": "Scorched Deadeye",
+  "rarity": "legendary",
+  "element": "fire",
+  "cls": "ranged",
+  "slot": 3,
+  "weapon_variant": 1,
+  "shield_variant": 1,
+  "stats": {
+   "hp": 198,
+   "dmg": 28.4,
+   "heal": 0.0,
+   "attack_speed": 1.18,
+   "range": 6.0,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "signature",
+   "name": "Searing Volley",
+   "desc": "Every 5s looses 5 piercing shots at the nearest enemies.",
+   "unique": false
+  },
+  "passive": "Ember Resonance: attacks ignite targets, burning for 3s."
+ },
+ {
+  "id": "sold_legendary_fire_4",
+  "file": "soldiers/soldier_legendary_fire_4.png",
+  "name": "Pyre Saint",
+  "rarity": "legendary",
+  "element": "fire",
+  "cls": "healer",
+  "slot": 4,
+  "weapon_variant": 2,
+  "shield_variant": 2,
+  "stats": {
+   "hp": 227,
+   "dmg": 8.5,
+   "heal": 22.7,
+   "attack_speed": 0.91,
+   "range": 5.0,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "signature",
+   "name": "Searing Mending Wave",
+   "desc": "Every 5s heals every deployed soldier and the Citadel.",
+   "unique": false
+  },
+  "passive": "Ember Resonance: attacks ignite targets, burning for 3s."
+ },
+ {
+  "id": "sold_legendary_fire_5",
+  "file": "soldiers/soldier_legendary_fire_5.png",
+  "name": "Molten Deadeye",
+  "rarity": "legendary",
+  "element": "fire",
+  "cls": "ranged",
+  "slot": 5,
+  "weapon_variant": 3,
+  "shield_variant": 1,
+  "stats": {
+   "hp": 202,
+   "dmg": 28.9,
+   "heal": 0.0,
+   "attack_speed": 1.14,
+   "range": 6.0,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "signature",
+   "name": "Searing Volley",
+   "desc": "Every 5s looses 5 piercing shots at the nearest enemies.",
+   "unique": false
+  },
+  "passive": "Ember Resonance: attacks ignite targets, burning for 3s."
+ },
+ {
+  "id": "sold_legendary_fire_6",
+  "file": "soldiers/soldier_legendary_fire_6.png",
+  "name": "Blazing Saint",
+  "rarity": "legendary",
+  "element": "fire",
+  "cls": "healer",
+  "slot": 6,
+  "weapon_variant": 2,
+  "shield_variant": 2,
+  "stats": {
+   "hp": 208,
+   "dmg": 7.8,
+   "heal": 20.8,
+   "attack_speed": 0.93,
+   "range": 5.0,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "signature",
+   "name": "Searing Mending Wave",
+   "desc": "Every 5s heals every deployed soldier and the Citadel.",
+   "unique": false
+  },
+  "passive": "Ember Resonance: attacks ignite targets, burning for 3s."
+ },
+ {
+  "id": "sold_legendary_fire_7",
+  "file": "soldiers/soldier_legendary_fire_7.png",
+  "name": "Smoldering Warlord",
+  "rarity": "legendary",
+  "element": "fire",
+  "cls": "melee",
+  "slot": 7,
+  "weapon_variant": 1,
+  "shield_variant": 2,
+  "stats": {
+   "hp": 344,
+   "dmg": 34.4,
+   "heal": 0.0,
+   "attack_speed": 0.96,
+   "range": 1.5,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "signature",
+   "name": "Searing Cleave",
+   "desc": "Every 5s sweeps a 120-degree arc for 220% damage.",
+   "unique": false
+  },
+  "passive": "Ember Resonance: attacks ignite targets, burning for 3s."
+ },
+ {
+  "id": "sold_legendary_dark_1",
+  "file": "soldiers/soldier_legendary_dark_1.png",
+  "name": "Umbral Saint",
+  "rarity": "legendary",
+  "element": "dark",
+  "cls": "healer",
+  "slot": 1,
+  "weapon_variant": 3,
+  "shield_variant": 1,
+  "stats": {
+   "hp": 222,
+   "dmg": 8.3,
+   "heal": 22.2,
+   "attack_speed": 0.87,
+   "range": 5.0,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "signature",
+   "name": "Umbral Mending Wave",
+   "desc": "Every 5s heals every deployed soldier and the Citadel.",
+   "unique": false
+  },
+  "passive": "Umbral Resonance: heals this unit for 4% of damage dealt."
+ },
+ {
+  "id": "sold_legendary_dark_2",
+  "file": "soldiers/soldier_legendary_dark_2.png",
+  "name": "Gravebound Deadeye",
+  "rarity": "legendary",
+  "element": "dark",
+  "cls": "ranged",
+  "slot": 2,
+  "weapon_variant": 2,
+  "shield_variant": 0,
+  "stats": {
+   "hp": 194,
+   "dmg": 27.8,
+   "heal": 0.0,
+   "attack_speed": 1.18,
+   "range": 6.0,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "signature",
+   "name": "Umbral Volley",
+   "desc": "Every 5s looses 5 piercing shots at the nearest enemies.",
+   "unique": false
+  },
+  "passive": "Umbral Resonance: heals this unit for 4% of damage dealt."
+ },
+ {
+  "id": "sold_legendary_dark_3",
+  "file": "soldiers/soldier_legendary_dark_3.png",
+  "name": "Eclipsed Warlord",
+  "rarity": "legendary",
+  "element": "dark",
+  "cls": "melee",
+  "slot": 3,
+  "weapon_variant": 1,
+  "shield_variant": 1,
+  "stats": {
+   "hp": 359,
+   "dmg": 35.9,
+   "heal": 0.0,
+   "attack_speed": 0.96,
+   "range": 1.5,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "signature",
+   "name": "Umbral Cleave",
+   "desc": "Every 5s sweeps a 120-degree arc for 220% damage.",
+   "unique": false
+  },
+  "passive": "Umbral Resonance: heals this unit for 4% of damage dealt."
+ },
+ {
+  "id": "sold_legendary_dark_4",
+  "file": "soldiers/soldier_legendary_dark_4.png",
+  "name": "Duskwoven Saint",
+  "rarity": "legendary",
+  "element": "dark",
+  "cls": "healer",
+  "slot": 4,
+  "weapon_variant": 2,
+  "shield_variant": 0,
+  "stats": {
+   "hp": 237,
+   "dmg": 8.9,
+   "heal": 23.7,
+   "attack_speed": 0.86,
+   "range": 5.0,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "signature",
+   "name": "Umbral Mending Wave",
+   "desc": "Every 5s heals every deployed soldier and the Citadel.",
+   "unique": false
+  },
+  "passive": "Umbral Resonance: heals this unit for 4% of damage dealt."
+ },
+ {
+  "id": "sold_legendary_dark_5",
+  "file": "soldiers/soldier_legendary_dark_5.png",
+  "name": "Hollow Saint",
+  "rarity": "legendary",
+  "element": "dark",
+  "cls": "healer",
+  "slot": 5,
+  "weapon_variant": 2,
+  "shield_variant": 1,
+  "stats": {
+   "hp": 229,
+   "dmg": 8.6,
+   "heal": 22.9,
+   "attack_speed": 0.89,
+   "range": 5.0,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "signature",
+   "name": "Umbral Mending Wave",
+   "desc": "Every 5s heals every deployed soldier and the Citadel.",
+   "unique": false
+  },
+  "passive": "Umbral Resonance: heals this unit for 4% of damage dealt."
+ },
+ {
+  "id": "sold_legendary_dark_6",
+  "file": "soldiers/soldier_legendary_dark_6.png",
+  "name": "Nightbound Saint",
+  "rarity": "legendary",
+  "element": "dark",
+  "cls": "healer",
+  "slot": 6,
+  "weapon_variant": 0,
+  "shield_variant": 1,
+  "stats": {
+   "hp": 213,
+   "dmg": 8.0,
+   "heal": 21.3,
+   "attack_speed": 0.87,
+   "range": 5.0,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "signature",
+   "name": "Umbral Mending Wave",
+   "desc": "Every 5s heals every deployed soldier and the Citadel.",
+   "unique": false
+  },
+  "passive": "Umbral Resonance: heals this unit for 4% of damage dealt."
+ },
+ {
+  "id": "sold_legendary_dark_7",
+  "file": "soldiers/soldier_legendary_dark_7.png",
+  "name": "Wraithtouched Warlord",
+  "rarity": "legendary",
+  "element": "dark",
+  "cls": "melee",
+  "slot": 7,
+  "weapon_variant": 2,
+  "shield_variant": 2,
+  "stats": {
+   "hp": 342,
+   "dmg": 34.2,
+   "heal": 0.0,
+   "attack_speed": 0.96,
+   "range": 1.5,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "signature",
+   "name": "Umbral Cleave",
+   "desc": "Every 5s sweeps a 120-degree arc for 220% damage.",
+   "unique": false
+  },
+  "passive": "Umbral Resonance: heals this unit for 4% of damage dealt."
+ },
+ {
+  "id": "sold_legendary_tree_1",
+  "file": "soldiers/soldier_legendary_tree_1.png",
+  "name": "Mossbound Deadeye",
+  "rarity": "legendary",
+  "element": "tree",
+  "cls": "ranged",
+  "slot": 1,
+  "weapon_variant": 1,
+  "shield_variant": 0,
+  "stats": {
+   "hp": 188,
+   "dmg": 26.9,
+   "heal": 0.0,
+   "attack_speed": 1.22,
+   "range": 6.0,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "signature",
+   "name": "Thorned Volley",
+   "desc": "Every 5s looses 5 piercing shots at the nearest enemies.",
+   "unique": false
+  },
+  "passive": "Verdant Resonance: regenerates 1% max HP per second while standing on a pad."
+ },
+ {
+  "id": "sold_legendary_tree_2",
+  "file": "soldiers/soldier_legendary_tree_2.png",
+  "name": "Thornwoven Archmage",
+  "rarity": "legendary",
+  "element": "tree",
+  "cls": "mage",
+  "slot": 2,
+  "weapon_variant": 2,
+  "shield_variant": 0,
+  "stats": {
+   "hp": 170,
+   "dmg": 39.7,
+   "heal": 0.0,
+   "attack_speed": 0.69,
+   "range": 5.5,
+   "aoe_radius": 2.5
+  },
+  "skill": {
+   "kind": "signature",
+   "name": "Thorned Arcane Burst",
+   "desc": "Every 5s detonates an AoE blast at the densest enemy cluster.",
+   "unique": false
+  },
+  "passive": "Verdant Resonance: regenerates 1% max HP per second while standing on a pad."
+ },
+ {
+  "id": "sold_legendary_tree_3",
+  "file": "soldiers/soldier_legendary_tree_3.png",
+  "name": "Verdant Deadeye",
+  "rarity": "legendary",
+  "element": "tree",
+  "cls": "ranged",
+  "slot": 3,
+  "weapon_variant": 2,
+  "shield_variant": 1,
+  "stats": {
+   "hp": 190,
+   "dmg": 27.1,
+   "heal": 0.0,
+   "attack_speed": 1.23,
+   "range": 6.0,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "signature",
+   "name": "Thorned Volley",
+   "desc": "Every 5s looses 5 piercing shots at the nearest enemies.",
+   "unique": false
+  },
+  "passive": "Verdant Resonance: regenerates 1% max HP per second while standing on a pad."
+ },
+ {
+  "id": "sold_legendary_tree_4",
+  "file": "soldiers/soldier_legendary_tree_4.png",
+  "name": "Briar Saint",
+  "rarity": "legendary",
+  "element": "tree",
+  "cls": "healer",
+  "slot": 4,
+  "weapon_variant": 1,
+  "shield_variant": 2,
+  "stats": {
+   "hp": 236,
+   "dmg": 8.8,
+   "heal": 23.6,
+   "attack_speed": 0.86,
+   "range": 5.0,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "signature",
+   "name": "Thorned Mending Wave",
+   "desc": "Every 5s heals every deployed soldier and the Citadel.",
+   "unique": false
+  },
+  "passive": "Verdant Resonance: regenerates 1% max HP per second while standing on a pad."
+ },
+ {
+  "id": "sold_legendary_tree_5",
+  "file": "soldiers/soldier_legendary_tree_5.png",
+  "name": "Elderwood Deadeye",
+  "rarity": "legendary",
+  "element": "tree",
+  "cls": "ranged",
+  "slot": 5,
+  "weapon_variant": 1,
+  "shield_variant": 0,
+  "stats": {
+   "hp": 199,
+   "dmg": 28.4,
+   "heal": 0.0,
+   "attack_speed": 1.15,
+   "range": 6.0,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "signature",
+   "name": "Thorned Volley",
+   "desc": "Every 5s looses 5 piercing shots at the nearest enemies.",
+   "unique": false
+  },
+  "passive": "Verdant Resonance: regenerates 1% max HP per second while standing on a pad."
+ },
+ {
+  "id": "sold_legendary_tree_6",
+  "file": "soldiers/soldier_legendary_tree_6.png",
+  "name": "Sapling Archmage",
+  "rarity": "legendary",
+  "element": "tree",
+  "cls": "mage",
+  "slot": 6,
+  "weapon_variant": 2,
+  "shield_variant": 0,
+  "stats": {
+   "hp": 165,
+   "dmg": 38.6,
+   "heal": 0.0,
+   "attack_speed": 0.67,
+   "range": 5.5,
+   "aoe_radius": 2.5
+  },
+  "skill": {
+   "kind": "signature",
+   "name": "Thorned Arcane Burst",
+   "desc": "Every 5s detonates an AoE blast at the densest enemy cluster.",
+   "unique": false
+  },
+  "passive": "Verdant Resonance: regenerates 1% max HP per second while standing on a pad."
+ },
+ {
+  "id": "sold_legendary_tree_7",
+  "file": "soldiers/soldier_legendary_tree_7.png",
+  "name": "Rootbound Warlord",
+  "rarity": "legendary",
+  "element": "tree",
+  "cls": "melee",
+  "slot": 7,
+  "weapon_variant": 3,
+  "shield_variant": 2,
+  "stats": {
+   "hp": 347,
+   "dmg": 34.7,
+   "heal": 0.0,
+   "attack_speed": 0.99,
+   "range": 1.5,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "signature",
+   "name": "Thorned Cleave",
+   "desc": "Every 5s sweeps a 120-degree arc for 220% damage.",
+   "unique": false
+  },
+  "passive": "Verdant Resonance: regenerates 1% max HP per second while standing on a pad."
+ },
+ {
+  "id": "sold_legendary_rock_1",
+  "file": "soldiers/soldier_legendary_rock_1.png",
+  "name": "Granite Deadeye",
+  "rarity": "legendary",
+  "element": "rock",
+  "cls": "ranged",
+  "slot": 1,
+  "weapon_variant": 0,
+  "shield_variant": 1,
+  "stats": {
+   "hp": 183,
+   "dmg": 26.1,
+   "heal": 0.0,
+   "attack_speed": 1.25,
+   "range": 6.0,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "signature",
+   "name": "Granite Volley",
+   "desc": "Every 5s looses 5 piercing shots at the nearest enemies.",
+   "unique": false
+  },
+  "passive": "Bedrock Resonance: takes 10% less damage and slows struck enemies."
+ },
+ {
+  "id": "sold_legendary_rock_2",
+  "file": "soldiers/soldier_legendary_rock_2.png",
+  "name": "Obsidian Saint",
+  "rarity": "legendary",
+  "element": "rock",
+  "cls": "healer",
+  "slot": 2,
+  "weapon_variant": 3,
+  "shield_variant": 2,
+  "stats": {
+   "hp": 211,
+   "dmg": 7.9,
+   "heal": 21.1,
+   "attack_speed": 0.93,
+   "range": 5.0,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "signature",
+   "name": "Granite Mending Wave",
+   "desc": "Every 5s heals every deployed soldier and the Citadel.",
+   "unique": false
+  },
+  "passive": "Bedrock Resonance: takes 10% less damage and slows struck enemies."
+ },
+ {
+  "id": "sold_legendary_rock_3",
+  "file": "soldiers/soldier_legendary_rock_3.png",
+  "name": "Flintbound Warlord",
+  "rarity": "legendary",
+  "element": "rock",
+  "cls": "melee",
+  "slot": 3,
+  "weapon_variant": 0,
+  "shield_variant": 0,
+  "stats": {
+   "hp": 327,
+   "dmg": 32.7,
+   "heal": 0.0,
+   "attack_speed": 0.98,
+   "range": 1.5,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "signature",
+   "name": "Granite Cleave",
+   "desc": "Every 5s sweeps a 120-degree arc for 220% damage.",
+   "unique": false
+  },
+  "passive": "Bedrock Resonance: takes 10% less damage and slows struck enemies."
+ },
+ {
+  "id": "sold_legendary_rock_4",
+  "file": "soldiers/soldier_legendary_rock_4.png",
+  "name": "Quarried Warlord",
+  "rarity": "legendary",
+  "element": "rock",
+  "cls": "melee",
+  "slot": 4,
+  "weapon_variant": 0,
+  "shield_variant": 1,
+  "stats": {
+   "hp": 344,
+   "dmg": 34.4,
+   "heal": 0.0,
+   "attack_speed": 1.05,
+   "range": 1.5,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "signature",
+   "name": "Granite Cleave",
+   "desc": "Every 5s sweeps a 120-degree arc for 220% damage.",
+   "unique": false
+  },
+  "passive": "Bedrock Resonance: takes 10% less damage and slows struck enemies."
+ },
+ {
+  "id": "sold_legendary_rock_5",
+  "file": "soldiers/soldier_legendary_rock_5.png",
+  "name": "Basalt Deadeye",
+  "rarity": "legendary",
+  "element": "rock",
+  "cls": "ranged",
+  "slot": 5,
+  "weapon_variant": 1,
+  "shield_variant": 2,
+  "stats": {
+   "hp": 205,
+   "dmg": 29.3,
+   "heal": 0.0,
+   "attack_speed": 1.26,
+   "range": 6.0,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "signature",
+   "name": "Granite Volley",
+   "desc": "Every 5s looses 5 piercing shots at the nearest enemies.",
+   "unique": false
+  },
+  "passive": "Bedrock Resonance: takes 10% less damage and slows struck enemies."
+ },
+ {
+  "id": "sold_legendary_rock_6",
+  "file": "soldiers/soldier_legendary_rock_6.png",
+  "name": "Cairn Warlord",
+  "rarity": "legendary",
+  "element": "rock",
+  "cls": "melee",
+  "slot": 6,
+  "weapon_variant": 0,
+  "shield_variant": 2,
+  "stats": {
+   "hp": 336,
+   "dmg": 33.6,
+   "heal": 0.0,
+   "attack_speed": 1.01,
+   "range": 1.5,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "signature",
+   "name": "Granite Cleave",
+   "desc": "Every 5s sweeps a 120-degree arc for 220% damage.",
+   "unique": false
+  },
+  "passive": "Bedrock Resonance: takes 10% less damage and slows struck enemies."
+ },
+ {
+  "id": "sold_legendary_rock_7",
+  "file": "soldiers/soldier_legendary_rock_7.png",
+  "name": "Slate Warlord",
+  "rarity": "legendary",
+  "element": "rock",
+  "cls": "melee",
+  "slot": 7,
+  "weapon_variant": 0,
+  "shield_variant": 2,
+  "stats": {
+   "hp": 323,
+   "dmg": 32.3,
+   "heal": 0.0,
+   "attack_speed": 1.0,
+   "range": 1.5,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "signature",
+   "name": "Granite Cleave",
+   "desc": "Every 5s sweeps a 120-degree arc for 220% damage.",
+   "unique": false
+  },
+  "passive": "Bedrock Resonance: takes 10% less damage and slows struck enemies."
+ },
+ {
+  "id": "sold_mythical_light_1",
+  "file": "soldiers/soldier_mythical_light_1.png",
+  "name": "Dawnlit Hierophant",
+  "rarity": "mythical",
+  "element": "light",
+  "cls": "healer",
+  "slot": 1,
+  "weapon_variant": 3,
+  "shield_variant": 1,
+  "stats": {
+   "hp": 283,
+   "dmg": 10.6,
+   "heal": 28.3,
+   "attack_speed": 0.9,
+   "range": 5.0,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "mythic_signature",
+   "name": "Judgment Pillars",
+   "desc": "Calls blinding pillars of light; blinded enemies miss and wander aimlessly.",
+   "unique": true
+  },
+  "passive": "Dawn Resonance: +8% attack speed for each other Light soldier deployed."
+ },
+ {
+  "id": "sold_mythical_light_2",
+  "file": "soldiers/soldier_mythical_light_2.png",
+  "name": "Gilded Colossus",
+  "rarity": "mythical",
+  "element": "light",
+  "cls": "melee",
+  "slot": 2,
+  "weapon_variant": 3,
+  "shield_variant": 2,
+  "stats": {
+   "hp": 434,
+   "dmg": 43.4,
+   "heal": 0.0,
+   "attack_speed": 1.02,
+   "range": 1.5,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "mythic_signature",
+   "name": "Dawn Bastion",
+   "desc": "Raises a dome of light that blocks projectiles and heals units beneath it.",
+   "unique": true
+  },
+  "passive": "Dawn Resonance: +8% attack speed for each other Light soldier deployed."
+ },
+ {
+  "id": "sold_mythical_light_3",
+  "file": "soldiers/soldier_mythical_light_3.png",
+  "name": "Halcyon Stormbow",
+  "rarity": "mythical",
+  "element": "light",
+  "cls": "ranged",
+  "slot": 3,
+  "weapon_variant": 2,
+  "shield_variant": 0,
+  "stats": {
+   "hp": 273,
+   "dmg": 39.0,
+   "heal": 0.0,
+   "attack_speed": 1.19,
+   "range": 6.0,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "mythic_signature",
+   "name": "Halo Lance Volley",
+   "desc": "Fires piercing lances in a fan that strip enemy buffs on hit.",
+   "unique": true
+  },
+  "passive": "Dawn Resonance: +8% attack speed for each other Light soldier deployed."
+ },
+ {
+  "id": "sold_mythical_light_4",
+  "file": "soldiers/soldier_mythical_light_4.png",
+  "name": "Seraphic Stormbow",
+  "rarity": "mythical",
+  "element": "light",
+  "cls": "ranged",
+  "slot": 4,
+  "weapon_variant": 1,
+  "shield_variant": 0,
+  "stats": {
+   "hp": 274,
+   "dmg": 39.1,
+   "heal": 0.0,
+   "attack_speed": 1.21,
+   "range": 6.0,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "mythic_signature",
+   "name": "Radiant Mend",
+   "desc": "Heals all soldiers and cleanses debuffs; overheal becomes a shield.",
+   "unique": true
+  },
+  "passive": "Dawn Resonance: +8% attack speed for each other Light soldier deployed."
+ },
+ {
+  "id": "sold_mythical_light_5",
+  "file": "soldiers/soldier_mythical_light_5.png",
+  "name": "Radiant Stormbow",
+  "rarity": "mythical",
+  "element": "light",
+  "cls": "ranged",
+  "slot": 5,
+  "weapon_variant": 3,
+  "shield_variant": 1,
+  "stats": {
+   "hp": 268,
+   "dmg": 38.3,
+   "heal": 0.0,
+   "attack_speed": 1.22,
+   "range": 6.0,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "mythic_signature",
+   "name": "Sunbrand Sigil",
+   "desc": "Lays a sigil that executes any enemy under 25% HP inside it.",
+   "unique": true
+  },
+  "passive": "Dawn Resonance: +8% attack speed for each other Light soldier deployed."
+ },
+ {
+  "id": "sold_mythical_light_6",
+  "file": "soldiers/soldier_mythical_light_6.png",
+  "name": "Sunsworn Colossus",
+  "rarity": "mythical",
+  "element": "light",
+  "cls": "melee",
+  "slot": 6,
+  "weapon_variant": 0,
+  "shield_variant": 1,
+  "stats": {
+   "hp": 448,
+   "dmg": 44.8,
+   "heal": 0.0,
+   "attack_speed": 1.03,
+   "range": 1.5,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "mythic_signature",
+   "name": "Prism Beam",
+   "desc": "A rotating beam that splits into three each time it strikes an enemy.",
+   "unique": true
+  },
+  "passive": "Dawn Resonance: +8% attack speed for each other Light soldier deployed."
+ },
+ {
+  "id": "sold_mythical_light_7",
+  "file": "soldiers/soldier_mythical_light_7.png",
+  "name": "Candled Colossus",
+  "rarity": "mythical",
+  "element": "light",
+  "cls": "melee",
+  "slot": 7,
+  "weapon_variant": 3,
+  "shield_variant": 1,
+  "stats": {
+   "hp": 457,
+   "dmg": 45.7,
+   "heal": 0.0,
+   "attack_speed": 0.98,
+   "range": 1.5,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "mythic_signature",
+   "name": "Sanctum Pulse",
+   "desc": "A pulse that knocks enemies back and purges Siege Decree buffs for 8s.",
+   "unique": true
+  },
+  "passive": "Dawn Resonance: +8% attack speed for each other Light soldier deployed."
+ },
+ {
+  "id": "sold_mythical_fire_1",
+  "file": "soldiers/soldier_mythical_fire_1.png",
+  "name": "Ember Hierophant",
+  "rarity": "mythical",
+  "element": "fire",
+  "cls": "healer",
+  "slot": 1,
+  "weapon_variant": 3,
+  "shield_variant": 1,
+  "stats": {
+   "hp": 290,
+   "dmg": 10.9,
+   "heal": 29.0,
+   "attack_speed": 0.94,
+   "range": 5.0,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "mythic_signature",
+   "name": "Delayed Meteor Rings",
+   "desc": "Marks concentric rings; meteors crash into each ring in sequence after a delay.",
+   "unique": true
+  },
+  "passive": "Ember Resonance: attacks ignite targets, burning for 3s."
+ },
+ {
+  "id": "sold_mythical_fire_2",
+  "file": "soldiers/soldier_mythical_fire_2.png",
+  "name": "Cinder Hierophant",
+  "rarity": "mythical",
+  "element": "fire",
+  "cls": "healer",
+  "slot": 2,
+  "weapon_variant": 0,
+  "shield_variant": 0,
+  "stats": {
+   "hp": 305,
+   "dmg": 11.5,
+   "heal": 30.5,
+   "attack_speed": 0.88,
+   "range": 5.0,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "mythic_signature",
+   "name": "Phoenix Rebirth",
+   "desc": "Detonates in a fire nova, then returns from the ashes once per wave.",
+   "unique": true
+  },
+  "passive": "Ember Resonance: attacks ignite targets, burning for 3s."
+ },
+ {
+  "id": "sold_mythical_fire_3",
+  "file": "soldiers/soldier_mythical_fire_3.png",
+  "name": "Scorched Stormbow",
+  "rarity": "mythical",
+  "element": "fire",
+  "cls": "ranged",
+  "slot": 3,
+  "weapon_variant": 2,
+  "shield_variant": 1,
+  "stats": {
+   "hp": 262,
+   "dmg": 37.4,
+   "heal": 0.0,
+   "attack_speed": 1.16,
+   "range": 6.0,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "mythic_signature",
+   "name": "Ember Cyclone",
+   "desc": "A roaming fire tornado follows the attack circle and ignites everything it touches.",
+   "unique": true
+  },
+  "passive": "Ember Resonance: attacks ignite targets, burning for 3s."
+ },
+ {
+  "id": "sold_mythical_fire_4",
+  "file": "soldiers/soldier_mythical_fire_4.png",
+  "name": "Pyre Stormbow",
+  "rarity": "mythical",
+  "element": "fire",
+  "cls": "ranged",
+  "slot": 4,
+  "weapon_variant": 1,
+  "shield_variant": 2,
+  "stats": {
+   "hp": 281,
+   "dmg": 40.1,
+   "heal": 0.0,
+   "attack_speed": 1.18,
+   "range": 6.0,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "mythic_signature",
+   "name": "Cinder Chains",
+   "desc": "Burning chains lash between enemies, spreading burn damage.",
+   "unique": true
+  },
+  "passive": "Ember Resonance: attacks ignite targets, burning for 3s."
+ },
+ {
+  "id": "sold_mythical_fire_5",
+  "file": "soldiers/soldier_mythical_fire_5.png",
+  "name": "Molten Hierophant",
+  "rarity": "mythical",
+  "element": "fire",
+  "cls": "healer",
+  "slot": 5,
+  "weapon_variant": 1,
+  "shield_variant": 0,
+  "stats": {
+   "hp": 315,
+   "dmg": 11.8,
+   "heal": 31.5,
+   "attack_speed": 0.94,
+   "range": 5.0,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "mythic_signature",
+   "name": "Magma Fissure",
+   "desc": "Splits the ground in a line, leaving lava that burns for 5s.",
+   "unique": true
+  },
+  "passive": "Ember Resonance: attacks ignite targets, burning for 3s."
+ },
+ {
+  "id": "sold_mythical_fire_6",
+  "file": "soldiers/soldier_mythical_fire_6.png",
+  "name": "Blazing Hierophant",
+  "rarity": "mythical",
+  "element": "fire",
+  "cls": "healer",
+  "slot": 6,
+  "weapon_variant": 0,
+  "shield_variant": 2,
+  "stats": {
+   "hp": 297,
+   "dmg": 11.2,
+   "heal": 29.7,
+   "attack_speed": 0.91,
+   "range": 5.0,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "mythic_signature",
+   "name": "Solar Flare Nova",
+   "desc": "Charges for 2s, then detonates a screen-wide flare that kills enemies below 15% HP.",
+   "unique": true
+  },
+  "passive": "Ember Resonance: attacks ignite targets, burning for 3s."
+ },
+ {
+  "id": "sold_mythical_fire_7",
+  "file": "soldiers/soldier_mythical_fire_7.png",
+  "name": "Smoldering Colossus",
+  "rarity": "mythical",
+  "element": "fire",
+  "cls": "melee",
+  "slot": 7,
+  "weapon_variant": 3,
+  "shield_variant": 2,
+  "stats": {
+   "hp": 476,
+   "dmg": 47.6,
+   "heal": 0.0,
+   "attack_speed": 0.97,
+   "range": 1.5,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "mythic_signature",
+   "name": "Pyre Oath",
+   "desc": "Enemies that die while burning explode, chaining damage to their neighbours.",
+   "unique": true
+  },
+  "passive": "Ember Resonance: attacks ignite targets, burning for 3s."
+ },
+ {
+  "id": "sold_mythical_dark_1",
+  "file": "soldiers/soldier_mythical_dark_1.png",
+  "name": "Umbral Stormbow",
+  "rarity": "mythical",
+  "element": "dark",
+  "cls": "ranged",
+  "slot": 1,
+  "weapon_variant": 0,
+  "shield_variant": 1,
+  "stats": {
+   "hp": 277,
+   "dmg": 39.5,
+   "heal": 0.0,
+   "attack_speed": 1.24,
+   "range": 6.0,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "mythic_signature",
+   "name": "Eclipse Vortex",
+   "desc": "Opens a vortex that pulls enemies to its center and shreds them.",
+   "unique": true
+  },
+  "passive": "Umbral Resonance: heals this unit for 4% of damage dealt."
+ },
+ {
+  "id": "sold_mythical_dark_2",
+  "file": "soldiers/soldier_mythical_dark_2.png",
+  "name": "Gravebound Colossus",
+  "rarity": "mythical",
+  "element": "dark",
+  "cls": "melee",
+  "slot": 2,
+  "weapon_variant": 0,
+  "shield_variant": 0,
+  "stats": {
+   "hp": 464,
+   "dmg": 46.4,
+   "heal": 0.0,
+   "attack_speed": 1.05,
+   "range": 1.5,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "mythic_signature",
+   "name": "Soul Siphon",
+   "desc": "Drains life from enemies in the zone and pours it into Citadel HP.",
+   "unique": true
+  },
+  "passive": "Umbral Resonance: heals this unit for 4% of damage dealt."
+ },
+ {
+  "id": "sold_mythical_dark_3",
+  "file": "soldiers/soldier_mythical_dark_3.png",
+  "name": "Eclipsed Colossus",
+  "rarity": "mythical",
+  "element": "dark",
+  "cls": "melee",
+  "slot": 3,
+  "weapon_variant": 2,
+  "shield_variant": 2,
+  "stats": {
+   "hp": 447,
+   "dmg": 44.7,
+   "heal": 0.0,
+   "attack_speed": 0.99,
+   "range": 1.5,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "mythic_signature",
+   "name": "Shadow Legion",
+   "desc": "Summons shadow copies of every deployed soldier for 8s.",
+   "unique": true
+  },
+  "passive": "Umbral Resonance: heals this unit for 4% of damage dealt."
+ },
+ {
+  "id": "sold_mythical_dark_4",
+  "file": "soldiers/soldier_mythical_dark_4.png",
+  "name": "Duskwoven Colossus",
+  "rarity": "mythical",
+  "element": "dark",
+  "cls": "melee",
+  "slot": 4,
+  "weapon_variant": 3,
+  "shield_variant": 0,
+  "stats": {
+   "hp": 429,
+   "dmg": 42.9,
+   "heal": 0.0,
+   "attack_speed": 1.0,
+   "range": 1.5,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "mythic_signature",
+   "name": "Gravewind Curse",
+   "desc": "Curses enemies: -20% max HP and increased damage taken.",
+   "unique": true
+  },
+  "passive": "Umbral Resonance: heals this unit for 4% of damage dealt."
+ },
+ {
+  "id": "sold_mythical_dark_5",
+  "file": "soldiers/soldier_mythical_dark_5.png",
+  "name": "Hollow Colossus",
+  "rarity": "mythical",
+  "element": "dark",
+  "cls": "melee",
+  "slot": 5,
+  "weapon_variant": 2,
+  "shield_variant": 0,
+  "stats": {
+   "hp": 427,
+   "dmg": 42.7,
+   "heal": 0.0,
+   "attack_speed": 1.0,
+   "range": 1.5,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "mythic_signature",
+   "name": "Void Rift Execution",
+   "desc": "Tears a rift that strikes one elite or boss for a percentage of max HP.",
+   "unique": true
+  },
+  "passive": "Umbral Resonance: heals this unit for 4% of damage dealt."
+ },
+ {
+  "id": "sold_mythical_dark_6",
+  "file": "soldiers/soldier_mythical_dark_6.png",
+  "name": "Nightbound Hierophant",
+  "rarity": "mythical",
+  "element": "dark",
+  "cls": "healer",
+  "slot": 6,
+  "weapon_variant": 3,
+  "shield_variant": 0,
+  "stats": {
+   "hp": 293,
+   "dmg": 11.0,
+   "heal": 29.3,
+   "attack_speed": 0.9,
+   "range": 5.0,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "mythic_signature",
+   "name": "Night Terror",
+   "desc": "Fear grips enemies; they flee from the Citadel for 4s.",
+   "unique": true
+  },
+  "passive": "Umbral Resonance: heals this unit for 4% of damage dealt."
+ },
+ {
+  "id": "sold_mythical_dark_7",
+  "file": "soldiers/soldier_mythical_dark_7.png",
+  "name": "Wraithtouched Stormbow",
+  "rarity": "mythical",
+  "element": "dark",
+  "cls": "ranged",
+  "slot": 7,
+  "weapon_variant": 3,
+  "shield_variant": 2,
+  "stats": {
+   "hp": 257,
+   "dmg": 36.7,
+   "heal": 0.0,
+   "attack_speed": 1.18,
+   "range": 6.0,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "mythic_signature",
+   "name": "Umbral Chains",
+   "desc": "Chains bind 5 enemies and share all damage dealt between them.",
+   "unique": true
+  },
+  "passive": "Umbral Resonance: heals this unit for 4% of damage dealt."
+ },
+ {
+  "id": "sold_mythical_tree_1",
+  "file": "soldiers/soldier_mythical_tree_1.png",
+  "name": "Mossbound Stormbow",
+  "rarity": "mythical",
+  "element": "tree",
+  "cls": "ranged",
+  "slot": 1,
+  "weapon_variant": 1,
+  "shield_variant": 2,
+  "stats": {
+   "hp": 274,
+   "dmg": 39.1,
+   "heal": 0.0,
+   "attack_speed": 1.2,
+   "range": 6.0,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "mythic_signature",
+   "name": "Rootbind Cataclysm",
+   "desc": "Roots erupt across a huge AoE zone, rooting and stunning every enemy inside for 3s.",
+   "unique": true
+  },
+  "passive": "Verdant Resonance: regenerates 1% max HP per second while standing on a pad."
+ },
+ {
+  "id": "sold_mythical_tree_2",
+  "file": "soldiers/soldier_mythical_tree_2.png",
+  "name": "Thornwoven Colossus",
+  "rarity": "mythical",
+  "element": "tree",
+  "cls": "melee",
+  "slot": 2,
+  "weapon_variant": 1,
+  "shield_variant": 0,
+  "stats": {
+   "hp": 487,
+   "dmg": 48.7,
+   "heal": 0.0,
+   "attack_speed": 0.98,
+   "range": 1.5,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "mythic_signature",
+   "name": "Verdant Maw",
+   "desc": "Opens a thorn pit that drags enemies inward and chews them for damage over time.",
+   "unique": true
+  },
+  "passive": "Verdant Resonance: regenerates 1% max HP per second while standing on a pad."
+ },
+ {
+  "id": "sold_mythical_tree_3",
+  "file": "soldiers/soldier_mythical_tree_3.png",
+  "name": "Verdant Hierophant",
+  "rarity": "mythical",
+  "element": "tree",
+  "cls": "healer",
+  "slot": 3,
+  "weapon_variant": 1,
+  "shield_variant": 2,
+  "stats": {
+   "hp": 317,
+   "dmg": 11.9,
+   "heal": 31.7,
+   "attack_speed": 0.86,
+   "range": 5.0,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "mythic_signature",
+   "name": "World-Tree Canopy",
+   "desc": "Grows a canopy that heals all deployed soldiers and shields the Citadel for 6s.",
+   "unique": true
+  },
+  "passive": "Verdant Resonance: regenerates 1% max HP per second while standing on a pad."
+ },
+ {
+  "id": "sold_mythical_tree_4",
+  "file": "soldiers/soldier_mythical_tree_4.png",
+  "name": "Briar Hierophant",
+  "rarity": "mythical",
+  "element": "tree",
+  "cls": "healer",
+  "slot": 4,
+  "weapon_variant": 1,
+  "shield_variant": 1,
+  "stats": {
+   "hp": 283,
+   "dmg": 10.6,
+   "heal": 28.3,
+   "attack_speed": 0.93,
+   "range": 5.0,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "mythic_signature",
+   "name": "Sporebloom Plague",
+   "desc": "Bursts spores; poison leaps from each kill to the 3 nearest enemies.",
+   "unique": true
+  },
+  "passive": "Verdant Resonance: regenerates 1% max HP per second while standing on a pad."
+ },
+ {
+  "id": "sold_mythical_tree_5",
+  "file": "soldiers/soldier_mythical_tree_5.png",
+  "name": "Elderwood Stormbow",
+  "rarity": "mythical",
+  "element": "tree",
+  "cls": "ranged",
+  "slot": 5,
+  "weapon_variant": 1,
+  "shield_variant": 2,
+  "stats": {
+   "hp": 256,
+   "dmg": 36.6,
+   "heal": 0.0,
+   "attack_speed": 1.26,
+   "range": 6.0,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "mythic_signature",
+   "name": "Heartwood Rebirth",
+   "desc": "Revives the last fallen soldier at full HP and restores Citadel HP.",
+   "unique": true
+  },
+  "passive": "Verdant Resonance: regenerates 1% max HP per second while standing on a pad."
+ },
+ {
+  "id": "sold_mythical_tree_6",
+  "file": "soldiers/soldier_mythical_tree_6.png",
+  "name": "Sapling Colossus",
+  "rarity": "mythical",
+  "element": "tree",
+  "cls": "melee",
+  "slot": 6,
+  "weapon_variant": 0,
+  "shield_variant": 2,
+  "stats": {
+   "hp": 482,
+   "dmg": 48.2,
+   "heal": 0.0,
+   "attack_speed": 1.01,
+   "range": 1.5,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "mythic_signature",
+   "name": "Thornstorm Barrage",
+   "desc": "Rains homing thorn volleys on every enemy inside the attack circle.",
+   "unique": true
+  },
+  "passive": "Verdant Resonance: regenerates 1% max HP per second while standing on a pad."
+ },
+ {
+  "id": "sold_mythical_tree_7",
+  "file": "soldiers/soldier_mythical_tree_7.png",
+  "name": "Rootbound Stormbow",
+  "rarity": "mythical",
+  "element": "tree",
+  "cls": "ranged",
+  "slot": 7,
+  "weapon_variant": 1,
+  "shield_variant": 2,
+  "stats": {
+   "hp": 249,
+   "dmg": 35.5,
+   "heal": 0.0,
+   "attack_speed": 1.21,
+   "range": 6.0,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "mythic_signature",
+   "name": "Wild Hunt Stampede",
+   "desc": "Summons spectral beasts that charge across the field, trampling enemies.",
+   "unique": true
+  },
+  "passive": "Verdant Resonance: regenerates 1% max HP per second while standing on a pad."
+ },
+ {
+  "id": "sold_mythical_rock_1",
+  "file": "soldiers/soldier_mythical_rock_1.png",
+  "name": "Granite Stormbow",
+  "rarity": "mythical",
+  "element": "rock",
+  "cls": "ranged",
+  "slot": 1,
+  "weapon_variant": 2,
+  "shield_variant": 2,
+  "stats": {
+   "hp": 261,
+   "dmg": 37.3,
+   "heal": 0.0,
+   "attack_speed": 1.21,
+   "range": 6.0,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "mythic_signature",
+   "name": "Petrifying Spikes",
+   "desc": "Stone spikes erupt, petrifying enemies for 2s before shattering them.",
+   "unique": true
+  },
+  "passive": "Bedrock Resonance: takes 10% less damage and slows struck enemies."
+ },
+ {
+  "id": "sold_mythical_rock_2",
+  "file": "soldiers/soldier_mythical_rock_2.png",
+  "name": "Obsidian Sovereign",
+  "rarity": "mythical",
+  "element": "rock",
+  "cls": "mage",
+  "slot": 2,
+  "weapon_variant": 2,
+  "shield_variant": 0,
+  "stats": {
+   "hp": 239,
+   "dmg": 55.8,
+   "heal": 0.0,
+   "attack_speed": 0.73,
+   "range": 5.5,
+   "aoe_radius": 2.5
+  },
+  "skill": {
+   "kind": "mythic_signature",
+   "name": "Rockfall Barrage",
+   "desc": "Boulders crash across the zone, crushing and slowing enemies.",
+   "unique": true
+  },
+  "passive": "Bedrock Resonance: takes 10% less damage and slows struck enemies."
+ },
+ {
+  "id": "sold_mythical_rock_3",
+  "file": "soldiers/soldier_mythical_rock_3.png",
+  "name": "Flintbound Colossus",
+  "rarity": "mythical",
+  "element": "rock",
+  "cls": "melee",
+  "slot": 3,
+  "weapon_variant": 1,
+  "shield_variant": 0,
+  "stats": {
+   "hp": 474,
+   "dmg": 47.4,
+   "heal": 0.0,
+   "attack_speed": 1.02,
+   "range": 1.5,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "mythic_signature",
+   "name": "Quake Shackle",
+   "desc": "A tremor roots enemies and cracks armor, removing ranged resistance.",
+   "unique": true
+  },
+  "passive": "Bedrock Resonance: takes 10% less damage and slows struck enemies."
+ },
+ {
+  "id": "sold_mythical_rock_4",
+  "file": "soldiers/soldier_mythical_rock_4.png",
+  "name": "Quarried Hierophant",
+  "rarity": "mythical",
+  "element": "rock",
+  "cls": "healer",
+  "slot": 4,
+  "weapon_variant": 2,
+  "shield_variant": 2,
+  "stats": {
+   "hp": 312,
+   "dmg": 11.7,
+   "heal": 31.2,
+   "attack_speed": 0.94,
+   "range": 5.0,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "mythic_signature",
+   "name": "Obsidian Bulwark",
+   "desc": "Raises obsidian walls on the Citadel flanks that absorb damage.",
+   "unique": true
+  },
+  "passive": "Bedrock Resonance: takes 10% less damage and slows struck enemies."
+ },
+ {
+  "id": "sold_mythical_rock_5",
+  "file": "soldiers/soldier_mythical_rock_5.png",
+  "name": "Basalt Hierophant",
+  "rarity": "mythical",
+  "element": "rock",
+  "cls": "healer",
+  "slot": 5,
+  "weapon_variant": 0,
+  "shield_variant": 2,
+  "stats": {
+   "hp": 311,
+   "dmg": 11.7,
+   "heal": 31.1,
+   "attack_speed": 0.94,
+   "range": 5.0,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "mythic_signature",
+   "name": "Granite Colossus Fist",
+   "desc": "A giant fist slams down a line, launching everything in its path.",
+   "unique": true
+  },
+  "passive": "Bedrock Resonance: takes 10% less damage and slows struck enemies."
+ },
+ {
+  "id": "sold_mythical_rock_6",
+  "file": "soldiers/soldier_mythical_rock_6.png",
+  "name": "Cairn Hierophant",
+  "rarity": "mythical",
+  "element": "rock",
+  "cls": "healer",
+  "slot": 6,
+  "weapon_variant": 1,
+  "shield_variant": 0,
+  "stats": {
+   "hp": 284,
+   "dmg": 10.6,
+   "heal": 28.4,
+   "attack_speed": 0.87,
+   "range": 5.0,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "mythic_signature",
+   "name": "Fault-Line Rift",
+   "desc": "Cracks the arena in two; enemies crossing the rift are heavily slowed.",
+   "unique": true
+  },
+  "passive": "Bedrock Resonance: takes 10% less damage and slows struck enemies."
+ },
+ {
+  "id": "sold_mythical_rock_7",
+  "file": "soldiers/soldier_mythical_rock_7.png",
+  "name": "Slate Colossus",
+  "rarity": "mythical",
+  "element": "rock",
+  "cls": "melee",
+  "slot": 7,
+  "weapon_variant": 3,
+  "shield_variant": 2,
+  "stats": {
+   "hp": 456,
+   "dmg": 45.6,
+   "heal": 0.0,
+   "attack_speed": 1.02,
+   "range": 1.5,
+   "aoe_radius": 0
+  },
+  "skill": {
+   "kind": "mythic_signature",
+   "name": "Geode Shatter",
+   "desc": "Geodes burst into shrapnel and crystal shards over a wide area.",
+   "unique": true
+  },
+  "passive": "Bedrock Resonance: takes 10% less damage and slows struck enemies."
+ }
+]

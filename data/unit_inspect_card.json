@@ -1,0 +1,56 @@
+{
+ "rows": [
+  {
+   "label": "CLASS",
+   "field": "cls"
+  },
+  {
+   "label": "RARITY",
+   "field": "rarity"
+  },
+  {
+   "label": "ELEMENT",
+   "field": "element"
+  },
+  {
+   "label": "LEVEL",
+   "field": "level",
+   "note": "runtime value, decoupled from rarity"
+  },
+  {
+   "label": "HP",
+   "field": "stats.hp",
+   "icon": "ui/ui_stat_hp.png"
+  },
+  {
+   "label": "DMG",
+   "field": "stats.dmg",
+   "icon": "ui/ui_stat_dmg.png"
+  },
+  {
+   "label": "HEAL",
+   "field": "stats.heal",
+   "icon": "ui/ui_stat_heal.png"
+  },
+  {
+   "label": "SPD",
+   "field": "stats.attack_speed",
+   "icon": "ui/ui_stat_speed.png"
+  },
+  {
+   "label": "RANGE",
+   "field": "stats.range",
+   "icon": "ui/ui_stat_range.png"
+  },
+  {
+   "label": "SKILL",
+   "field": "skill.name"
+  },
+  {
+   "label": "SKILL TEXT",
+   "field": "skill.desc",
+   "wrap": true
+  }
+ ],
+ "note": "HEAL and DMG are always separate labelled rows; never concatenate them into one string."
+}

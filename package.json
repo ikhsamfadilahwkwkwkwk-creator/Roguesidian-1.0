@@ -1,0 +1,19 @@
+{
+  "name": "obsidian-citadel",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Dark-fantasy horde-survival castle defense (HTML5 Canvas, Capacitor Android).",
+  "scripts": {
+    "verify": "node scripts/verify-assets.mjs",
+    "build": "node scripts/build-web.mjs",
+    "serve": "npx --yes serve . -l 8080",
+    "cap:add": "npx cap add android",
+    "cap:sync": "npm run build && npx cap sync android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.1.0",
+    "@capacitor/cli": "^6.1.0",
+    "@capacitor/core": "^6.1.0"
+  }
+}

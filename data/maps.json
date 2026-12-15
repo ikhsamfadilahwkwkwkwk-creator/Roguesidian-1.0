@@ -1,0 +1,410 @@
+[
+ {
+  "id": "chapel_crypt",
+  "name": "Chapel Crypt",
+  "mechanic": "Unburned corpses revive once unless finished by fire or purged inside a lit zone.",
+  "unique_enemy": "Censer Reviver",
+  "unique_effect": "Re-kindles fallen corpses and shrinks nearby candle rings.",
+  "boss": {
+   "id": "boss_chapel_crypt",
+   "name": "Ossuary Prelate",
+   "file": "bosses/boss_chapel_crypt.png"
+  },
+  "enemies": [
+   {
+    "id": "chapel_crypt_grunt",
+    "name": "Crypt Shambler",
+    "map": "chapel_crypt",
+    "archetype": "grunt",
+    "file": "enemies/chapel_crypt_grunt.png",
+    "unique": false
+   },
+   {
+    "id": "chapel_crypt_swarmer",
+    "name": "Bone Rat",
+    "map": "chapel_crypt",
+    "archetype": "swarmer",
+    "file": "enemies/chapel_crypt_swarmer.png",
+    "unique": false
+   },
+   {
+    "id": "chapel_crypt_brute",
+    "name": "Charnel Brute",
+    "map": "chapel_crypt",
+    "archetype": "brute",
+    "file": "enemies/chapel_crypt_brute.png",
+    "unique": false
+   },
+   {
+    "id": "chapel_crypt_caster",
+    "name": "Wax Cantor",
+    "map": "chapel_crypt",
+    "archetype": "caster",
+    "file": "enemies/chapel_crypt_caster.png",
+    "unique": false
+   },
+   {
+    "id": "chapel_crypt_elite",
+    "name": "Ossuary Knight",
+    "map": "chapel_crypt",
+    "archetype": "elite",
+    "file": "enemies/chapel_crypt_elite.png",
+    "unique": false
+   },
+   {
+    "id": "chapel_crypt_unique",
+    "name": "Censer Reviver",
+    "map": "chapel_crypt",
+    "archetype": "unique",
+    "file": "enemies/chapel_crypt_unique.png",
+    "unique": true
+   }
+  ],
+  "floor_tiles": [
+   "tiles/chapel_crypt_floor_1.png",
+   "tiles/chapel_crypt_floor_2.png",
+   "tiles/chapel_crypt_floor_3.png",
+   "tiles/chapel_crypt_floor_4.png"
+  ]
+ },
+ {
+  "id": "bell_belfry",
+  "name": "Bell Belfry",
+  "mechanic": "Periodic bell tolls grant enemies a burst of movement speed.",
+  "unique_enemy": "Rime Bell-Bearer",
+  "unique_effect": "Rings a portable chime that triggers local speed surges around nearby allies.",
+  "boss": {
+   "id": "boss_bell_belfry",
+   "name": "Toll-Warden",
+   "file": "bosses/boss_bell_belfry.png"
+  },
+  "enemies": [
+   {
+    "id": "bell_belfry_grunt",
+    "name": "Frost Ringer",
+    "map": "bell_belfry",
+    "archetype": "grunt",
+    "file": "enemies/bell_belfry_grunt.png",
+    "unique": false
+   },
+   {
+    "id": "bell_belfry_swarmer",
+    "name": "Rime Bat",
+    "map": "bell_belfry",
+    "archetype": "swarmer",
+    "file": "enemies/bell_belfry_swarmer.png",
+    "unique": false
+   },
+   {
+    "id": "bell_belfry_brute",
+    "name": "Clapper Brute",
+    "map": "bell_belfry",
+    "archetype": "brute",
+    "file": "enemies/bell_belfry_brute.png",
+    "unique": false
+   },
+   {
+    "id": "bell_belfry_caster",
+    "name": "Choir Wisp",
+    "map": "bell_belfry",
+    "archetype": "caster",
+    "file": "enemies/bell_belfry_caster.png",
+    "unique": false
+   },
+   {
+    "id": "bell_belfry_elite",
+    "name": "Belfry Sentinel",
+    "map": "bell_belfry",
+    "archetype": "elite",
+    "file": "enemies/bell_belfry_elite.png",
+    "unique": false
+   },
+   {
+    "id": "bell_belfry_unique",
+    "name": "Rime Bell-Bearer",
+    "map": "bell_belfry",
+    "archetype": "unique",
+    "file": "enemies/bell_belfry_unique.png",
+    "unique": true
+   }
+  ],
+  "floor_tiles": [
+   "tiles/bell_belfry_floor_1.png",
+   "tiles/bell_belfry_floor_2.png",
+   "tiles/bell_belfry_floor_3.png",
+   "tiles/bell_belfry_floor_4.png"
+  ]
+ },
+ {
+  "id": "sunken_ossuary",
+  "name": "Sunken Ossuary",
+  "mechanic": "Shallow water slows attack-circle drag speed whenever outside dry stone islands.",
+  "unique_enemy": "Tide Dredger",
+  "unique_effect": "Splashes flooded puddles that expand slow-drag water across dry stone.",
+  "boss": {
+   "id": "boss_sunken_ossuary",
+   "name": "Drowned Colossus",
+   "file": "bosses/boss_sunken_ossuary.png"
+  },
+  "enemies": [
+   {
+    "id": "sunken_ossuary_grunt",
+    "name": "Drowned Pilgrim",
+    "map": "sunken_ossuary",
+    "archetype": "grunt",
+    "file": "enemies/sunken_ossuary_grunt.png",
+    "unique": false
+   },
+   {
+    "id": "sunken_ossuary_swarmer",
+    "name": "Brine Crab",
+    "map": "sunken_ossuary",
+    "archetype": "swarmer",
+    "file": "enemies/sunken_ossuary_swarmer.png",
+    "unique": false
+   },
+   {
+    "id": "sunken_ossuary_brute",
+    "name": "Barnacle Brute",
+    "map": "sunken_ossuary",
+    "archetype": "brute",
+    "file": "enemies/sunken_ossuary_brute.png",
+    "unique": false
+   },
+   {
+    "id": "sunken_ossuary_caster",
+    "name": "Kelp Priest",
+    "map": "sunken_ossuary",
+    "archetype": "caster",
+    "file": "enemies/sunken_ossuary_caster.png",
+    "unique": false
+   },
+   {
+    "id": "sunken_ossuary_elite",
+    "name": "Tidebone Knight",
+    "map": "sunken_ossuary",
+    "archetype": "elite",
+    "file": "enemies/sunken_ossuary_elite.png",
+    "unique": false
+   },
+   {
+    "id": "sunken_ossuary_unique",
+    "name": "Tide Dredger",
+    "map": "sunken_ossuary",
+    "archetype": "unique",
+    "file": "enemies/sunken_ossuary_unique.png",
+    "unique": true
+   }
+  ],
+  "floor_tiles": [
+   "tiles/sunken_ossuary_floor_1.png",
+   "tiles/sunken_ossuary_floor_2.png",
+   "tiles/sunken_ossuary_floor_3.png",
+   "tiles/sunken_ossuary_floor_4.png"
+  ]
+ },
+ {
+  "id": "ashen_nave",
+  "name": "Ashen Nave",
+  "mechanic": "Thick ash cloaks outer enemies in near-invisibility until they close in or enter light rings.",
+  "unique_enemy": "Cinder Veil-Weaver",
+  "unique_effect": "Puffs ash clouds that re-cloak advancing squads.",
+  "boss": {
+   "id": "boss_ashen_nave",
+   "name": "Cinder Archon",
+   "file": "bosses/boss_ashen_nave.png"
+  },
+  "enemies": [
+   {
+    "id": "ashen_nave_grunt",
+    "name": "Ash Penitent",
+    "map": "ashen_nave",
+    "archetype": "grunt",
+    "file": "enemies/ashen_nave_grunt.png",
+    "unique": false
+   },
+   {
+    "id": "ashen_nave_swarmer",
+    "name": "Cinder Moth",
+    "map": "ashen_nave",
+    "archetype": "swarmer",
+    "file": "enemies/ashen_nave_swarmer.png",
+    "unique": false
+   },
+   {
+    "id": "ashen_nave_brute",
+    "name": "Slag Brute",
+    "map": "ashen_nave",
+    "archetype": "brute",
+    "file": "enemies/ashen_nave_brute.png",
+    "unique": false
+   },
+   {
+    "id": "ashen_nave_caster",
+    "name": "Smoke Cantor",
+    "map": "ashen_nave",
+    "archetype": "caster",
+    "file": "enemies/ashen_nave_caster.png",
+    "unique": false
+   },
+   {
+    "id": "ashen_nave_elite",
+    "name": "Nave Cinderguard",
+    "map": "ashen_nave",
+    "archetype": "elite",
+    "file": "enemies/ashen_nave_elite.png",
+    "unique": false
+   },
+   {
+    "id": "ashen_nave_unique",
+    "name": "Cinder Veil-Weaver",
+    "map": "ashen_nave",
+    "archetype": "unique",
+    "file": "enemies/ashen_nave_unique.png",
+    "unique": true
+   }
+  ],
+  "floor_tiles": [
+   "tiles/ashen_nave_floor_1.png",
+   "tiles/ashen_nave_floor_2.png",
+   "tiles/ashen_nave_floor_3.png",
+   "tiles/ashen_nave_floor_4.png"
+  ]
+ },
+ {
+  "id": "iron_reliquary",
+  "name": "Iron Reliquary",
+  "mechanic": "Armored elites take sharply reduced ranged damage until cracked inside the attack circle.",
+  "unique_enemy": "Relic Shieldbearer",
+  "unique_effect": "Projects a front iron bastion wall that fortifies adjacent enemies against ranged fire.",
+  "boss": {
+   "id": "boss_iron_reliquary",
+   "name": "Iron Penitent",
+   "file": "bosses/boss_iron_reliquary.png"
+  },
+  "enemies": [
+   {
+    "id": "iron_reliquary_grunt",
+    "name": "Rivet Acolyte",
+    "map": "iron_reliquary",
+    "archetype": "grunt",
+    "file": "enemies/iron_reliquary_grunt.png",
+    "unique": false
+   },
+   {
+    "id": "iron_reliquary_swarmer",
+    "name": "Clock Beetle",
+    "map": "iron_reliquary",
+    "archetype": "swarmer",
+    "file": "enemies/iron_reliquary_swarmer.png",
+    "unique": false
+   },
+   {
+    "id": "iron_reliquary_brute",
+    "name": "Anvil Brute",
+    "map": "iron_reliquary",
+    "archetype": "brute",
+    "file": "enemies/iron_reliquary_brute.png",
+    "unique": false
+   },
+   {
+    "id": "iron_reliquary_caster",
+    "name": "Lens Seer",
+    "map": "iron_reliquary",
+    "archetype": "caster",
+    "file": "enemies/iron_reliquary_caster.png",
+    "unique": false
+   },
+   {
+    "id": "iron_reliquary_elite",
+    "name": "Reliquary Guard",
+    "map": "iron_reliquary",
+    "archetype": "elite",
+    "file": "enemies/iron_reliquary_elite.png",
+    "unique": false
+   },
+   {
+    "id": "iron_reliquary_unique",
+    "name": "Relic Shieldbearer",
+    "map": "iron_reliquary",
+    "archetype": "unique",
+    "file": "enemies/iron_reliquary_unique.png",
+    "unique": true
+   }
+  ],
+  "floor_tiles": [
+   "tiles/iron_reliquary_floor_1.png",
+   "tiles/iron_reliquary_floor_2.png",
+   "tiles/iron_reliquary_floor_3.png",
+   "tiles/iron_reliquary_floor_4.png"
+  ]
+ },
+ {
+  "id": "gilded_throne_vault",
+  "name": "Gilded Throne Vault",
+  "mechanic": "Mimics siphon gold from the player on every hit against the Citadel.",
+  "unique_enemy": "Tax-Collector Mimic",
+  "unique_effect": "Lunges in armored bursts to steal stacked gold coins and flees if left uncracked.",
+  "boss": {
+   "id": "boss_gilded_throne_vault",
+   "name": "Gilded Tyrant",
+   "file": "bosses/boss_gilded_throne_vault.png"
+  },
+  "enemies": [
+   {
+    "id": "gilded_throne_vault_grunt",
+    "name": "Coin Footman",
+    "map": "gilded_throne_vault",
+    "archetype": "grunt",
+    "file": "enemies/gilded_throne_vault_grunt.png",
+    "unique": false
+   },
+   {
+    "id": "gilded_throne_vault_swarmer",
+    "name": "Gold Scarab",
+    "map": "gilded_throne_vault",
+    "archetype": "swarmer",
+    "file": "enemies/gilded_throne_vault_swarmer.png",
+    "unique": false
+   },
+   {
+    "id": "gilded_throne_vault_brute",
+    "name": "Ingot Brute",
+    "map": "gilded_throne_vault",
+    "archetype": "brute",
+    "file": "enemies/gilded_throne_vault_brute.png",
+    "unique": false
+   },
+   {
+    "id": "gilded_throne_vault_caster",
+    "name": "Tithe Cantor",
+    "map": "gilded_throne_vault",
+    "archetype": "caster",
+    "file": "enemies/gilded_throne_vault_caster.png",
+    "unique": false
+   },
+   {
+    "id": "gilded_throne_vault_elite",
+    "name": "Vault Praetorian",
+    "map": "gilded_throne_vault",
+    "archetype": "elite",
+    "file": "enemies/gilded_throne_vault_elite.png",
+    "unique": false
+   },
+   {
+    "id": "gilded_throne_vault_unique",
+    "name": "Tax-Collector Mimic",
+    "map": "gilded_throne_vault",
+    "archetype": "unique",
+    "file": "enemies/gilded_throne_vault_unique.png",
+    "unique": true
+   }
+  ],
+  "floor_tiles": [
+   "tiles/gilded_throne_vault_floor_1.png",
+   "tiles/gilded_throne_vault_floor_2.png",
+   "tiles/gilded_throne_vault_floor_3.png",
+   "tiles/gilded_throne_vault_floor_4.png"
+  ]
+ }
+]

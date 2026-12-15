@@ -1,0 +1,3246 @@
+{
+ "tower": {
+  "nodes": [
+   {
+    "id": "tower_citadel_hp_1",
+    "tree": "tower",
+    "branch": "main",
+    "name": "Citadel Max HP I",
+    "icon": "node_tower_hp",
+    "tier": 1,
+    "grid": {
+     "x": 1,
+     "y": 0
+    },
+    "requires": [],
+    "cost": 50
+   },
+   {
+    "id": "tower_citadel_hp_2",
+    "tree": "tower",
+    "branch": "main",
+    "name": "Citadel Max HP II",
+    "icon": "node_tower_hp",
+    "tier": 2,
+    "grid": {
+     "x": 2,
+     "y": 0
+    },
+    "requires": [
+     "tower_citadel_hp_1"
+    ],
+    "cost": 55
+   },
+   {
+    "id": "tower_citadel_hp_3",
+    "tree": "tower",
+    "branch": "main",
+    "name": "Citadel Max HP III",
+    "icon": "node_tower_hp",
+    "tier": 3,
+    "grid": {
+     "x": 3,
+     "y": 0
+    },
+    "requires": [
+     "tower_citadel_hp_2"
+    ],
+    "cost": 55
+   },
+   {
+    "id": "tower_citadel_hp_4",
+    "tree": "tower",
+    "branch": "main",
+    "name": "Citadel Max HP IV",
+    "icon": "node_tower_hp",
+    "tier": 4,
+    "grid": {
+     "x": 4,
+     "y": 0
+    },
+    "requires": [
+     "tower_citadel_hp_3"
+    ],
+    "cost": 60
+   },
+   {
+    "id": "tower_citadel_hp_5",
+    "tree": "tower",
+    "branch": "main",
+    "name": "Citadel Max HP V",
+    "icon": "node_tower_hp",
+    "tier": 5,
+    "grid": {
+     "x": 5,
+     "y": 0
+    },
+    "requires": [
+     "tower_citadel_hp_4"
+    ],
+    "cost": 60
+   },
+   {
+    "id": "tower_citadel_armor_1",
+    "tree": "tower",
+    "branch": "main",
+    "name": "Citadel Armor I",
+    "icon": "node_tower_armor",
+    "tier": 1,
+    "grid": {
+     "x": -1,
+     "y": 2
+    },
+    "requires": [
+     "tower_citadel_hp_1"
+    ],
+    "cost": 65
+   },
+   {
+    "id": "tower_citadel_armor_2",
+    "tree": "tower",
+    "branch": "main",
+    "name": "Citadel Armor II",
+    "icon": "node_tower_armor",
+    "tier": 2,
+    "grid": {
+     "x": -2,
+     "y": 2
+    },
+    "requires": [
+     "tower_citadel_armor_1"
+    ],
+    "cost": 70
+   },
+   {
+    "id": "tower_citadel_armor_3",
+    "tree": "tower",
+    "branch": "main",
+    "name": "Citadel Armor III",
+    "icon": "node_tower_armor",
+    "tier": 3,
+    "grid": {
+     "x": -3,
+     "y": 2
+    },
+    "requires": [
+     "tower_citadel_armor_2"
+    ],
+    "cost": 75
+   },
+   {
+    "id": "tower_citadel_armor_4",
+    "tree": "tower",
+    "branch": "main",
+    "name": "Citadel Armor IV",
+    "icon": "node_tower_armor",
+    "tier": 4,
+    "grid": {
+     "x": -4,
+     "y": 2
+    },
+    "requires": [
+     "tower_citadel_armor_3"
+    ],
+    "cost": 80
+   },
+   {
+    "id": "tower_citadel_armor_5",
+    "tree": "tower",
+    "branch": "main",
+    "name": "Citadel Armor V",
+    "icon": "node_tower_armor",
+    "tier": 5,
+    "grid": {
+     "x": -5,
+     "y": 2
+    },
+    "requires": [
+     "tower_citadel_armor_4"
+    ],
+    "cost": 85
+   },
+   {
+    "id": "tower_bolt_damage_1",
+    "tree": "tower",
+    "branch": "main",
+    "name": "Bolt Damage I",
+    "icon": "node_tower_bolt_damage",
+    "tier": 1,
+    "grid": {
+     "x": 1,
+     "y": 4
+    },
+    "requires": [
+     "tower_citadel_armor_1"
+    ],
+    "cost": 90
+   },
+   {
+    "id": "tower_bolt_damage_2",
+    "tree": "tower",
+    "branch": "main",
+    "name": "Bolt Damage II",
+    "icon": "node_tower_bolt_damage",
+    "tier": 2,
+    "grid": {
+     "x": 2,
+     "y": 4
+    },
+    "requires": [
+     "tower_bolt_damage_1"
+    ],
+    "cost": 95
+   },
+   {
+    "id": "tower_bolt_damage_3",
+    "tree": "tower",
+    "branch": "main",
+    "name": "Bolt Damage III",
+    "icon": "node_tower_bolt_damage",
+    "tier": 3,
+    "grid": {
+     "x": 3,
+     "y": 4
+    },
+    "requires": [
+     "tower_bolt_damage_2"
+    ],
+    "cost": 100
+   },
+   {
+    "id": "tower_bolt_damage_4",
+    "tree": "tower",
+    "branch": "main",
+    "name": "Bolt Damage IV",
+    "icon": "node_tower_bolt_damage",
+    "tier": 4,
+    "grid": {
+     "x": 4,
+     "y": 4
+    },
+    "requires": [
+     "tower_bolt_damage_3"
+    ],
+    "cost": 105
+   },
+   {
+    "id": "tower_bolt_damage_5",
+    "tree": "tower",
+    "branch": "main",
+    "name": "Bolt Damage V",
+    "icon": "node_tower_bolt_damage",
+    "tier": 5,
+    "grid": {
+     "x": 5,
+     "y": 4
+    },
+    "requires": [
+     "tower_bolt_damage_4"
+    ],
+    "cost": 115
+   },
+   {
+    "id": "tower_parapet_aura_1",
+    "tree": "tower",
+    "branch": "main",
+    "name": "Parapet Aura Slots I",
+    "icon": "node_tower_parapet_slots",
+    "tier": 1,
+    "grid": {
+     "x": -1,
+     "y": 6
+    },
+    "requires": [
+     "tower_bolt_damage_1"
+    ],
+    "cost": 120
+   },
+   {
+    "id": "tower_parapet_aura_2",
+    "tree": "tower",
+    "branch": "main",
+    "name": "Parapet Aura Slots II",
+    "icon": "node_tower_parapet_slots",
+    "tier": 2,
+    "grid": {
+     "x": -2,
+     "y": 6
+    },
+    "requires": [
+     "tower_parapet_aura_1"
+    ],
+    "cost": 130
+   },
+   {
+    "id": "tower_parapet_aura_3",
+    "tree": "tower",
+    "branch": "main",
+    "name": "Parapet Aura Slots III",
+    "icon": "node_tower_parapet_slots",
+    "tier": 3,
+    "grid": {
+     "x": -3,
+     "y": 6
+    },
+    "requires": [
+     "tower_parapet_aura_2"
+    ],
+    "cost": 140
+   },
+   {
+    "id": "tower_parapet_aura_4",
+    "tree": "tower",
+    "branch": "main",
+    "name": "Parapet Aura Slots IV",
+    "icon": "node_tower_parapet_slots",
+    "tier": 4,
+    "grid": {
+     "x": -4,
+     "y": 6
+    },
+    "requires": [
+     "tower_parapet_aura_3"
+    ],
+    "cost": 150
+   },
+   {
+    "id": "tower_parapet_aura_5",
+    "tree": "tower",
+    "branch": "main",
+    "name": "Parapet Aura Slots V",
+    "icon": "node_tower_parapet_slots",
+    "tier": 5,
+    "grid": {
+     "x": -5,
+     "y": 6
+    },
+    "requires": [
+     "tower_parapet_aura_4"
+    ],
+    "cost": 160
+   },
+   {
+    "id": "tower_repair_regen_1",
+    "tree": "tower",
+    "branch": "main",
+    "name": "Repair & Regen I",
+    "icon": "node_tower_repair",
+    "tier": 1,
+    "grid": {
+     "x": 1,
+     "y": 8
+    },
+    "requires": [
+     "tower_parapet_aura_1"
+    ],
+    "cost": 175
+   },
+   {
+    "id": "tower_repair_regen_2",
+    "tree": "tower",
+    "branch": "main",
+    "name": "Repair & Regen II",
+    "icon": "node_tower_repair",
+    "tier": 2,
+    "grid": {
+     "x": 2,
+     "y": 8
+    },
+    "requires": [
+     "tower_repair_regen_1"
+    ],
+    "cost": 185
+   },
+   {
+    "id": "tower_repair_regen_3",
+    "tree": "tower",
+    "branch": "main",
+    "name": "Repair & Regen III",
+    "icon": "node_tower_repair",
+    "tier": 3,
+    "grid": {
+     "x": 3,
+     "y": 8
+    },
+    "requires": [
+     "tower_repair_regen_2"
+    ],
+    "cost": 200
+   },
+   {
+    "id": "tower_repair_regen_4",
+    "tree": "tower",
+    "branch": "main",
+    "name": "Repair & Regen IV",
+    "icon": "node_tower_repair",
+    "tier": 4,
+    "grid": {
+     "x": 4,
+     "y": 8
+    },
+    "requires": [
+     "tower_repair_regen_3"
+    ],
+    "cost": 215
+   },
+   {
+    "id": "tower_repair_regen_5",
+    "tree": "tower",
+    "branch": "main",
+    "name": "Repair & Regen V",
+    "icon": "node_tower_repair",
+    "tier": 5,
+    "grid": {
+     "x": 5,
+     "y": 8
+    },
+    "requires": [
+     "tower_repair_regen_4"
+    ],
+    "cost": 235
+   },
+   {
+    "id": "tower_burst_tower_charge_1",
+    "tree": "tower",
+    "branch": "main",
+    "name": "Burst Tower Charge I",
+    "icon": "node_tower_burst_charge",
+    "tier": 1,
+    "grid": {
+     "x": -1,
+     "y": 10
+    },
+    "requires": [
+     "tower_repair_regen_1"
+    ],
+    "cost": 250
+   },
+   {
+    "id": "tower_burst_tower_charge_2",
+    "tree": "tower",
+    "branch": "main",
+    "name": "Burst Tower Charge II",
+    "icon": "node_tower_burst_charge",
+    "tier": 2,
+    "grid": {
+     "x": -2,
+     "y": 10
+    },
+    "requires": [
+     "tower_burst_tower_charge_1"
+    ],
+    "cost": 270
+   },
+   {
+    "id": "tower_burst_tower_charge_3",
+    "tree": "tower",
+    "branch": "main",
+    "name": "Burst Tower Charge III",
+    "icon": "node_tower_burst_charge",
+    "tier": 3,
+    "grid": {
+     "x": -3,
+     "y": 10
+    },
+    "requires": [
+     "tower_burst_tower_charge_2"
+    ],
+    "cost": 290
+   },
+   {
+    "id": "tower_burst_tower_charge_4",
+    "tree": "tower",
+    "branch": "main",
+    "name": "Burst Tower Charge IV",
+    "icon": "node_tower_burst_charge",
+    "tier": 4,
+    "grid": {
+     "x": -4,
+     "y": 10
+    },
+    "requires": [
+     "tower_burst_tower_charge_3"
+    ],
+    "cost": 315
+   },
+   {
+    "id": "tower_burst_tower_charge_5",
+    "tree": "tower",
+    "branch": "main",
+    "name": "Burst Tower Charge V",
+    "icon": "node_tower_burst_charge",
+    "tier": 5,
+    "grid": {
+     "x": -5,
+     "y": 10
+    },
+    "requires": [
+     "tower_burst_tower_charge_4"
+    ],
+    "cost": 340
+   },
+   {
+    "id": "tower_burst_tower_potency_1",
+    "tree": "tower",
+    "branch": "main",
+    "name": "Burst Tower Potency I",
+    "icon": "node_tower_burst_potency",
+    "tier": 1,
+    "grid": {
+     "x": 1,
+     "y": 12
+    },
+    "requires": [
+     "tower_burst_tower_charge_1"
+    ],
+    "cost": 365
+   },
+   {
+    "id": "tower_burst_tower_potency_2",
+    "tree": "tower",
+    "branch": "main",
+    "name": "Burst Tower Potency II",
+    "icon": "node_tower_burst_potency",
+    "tier": 2,
+    "grid": {
+     "x": 2,
+     "y": 12
+    },
+    "requires": [
+     "tower_burst_tower_potency_1"
+    ],
+    "cost": 395
+   },
+   {
+    "id": "tower_burst_tower_potency_3",
+    "tree": "tower",
+    "branch": "main",
+    "name": "Burst Tower Potency III",
+    "icon": "node_tower_burst_potency",
+    "tier": 3,
+    "grid": {
+     "x": 3,
+     "y": 12
+    },
+    "requires": [
+     "tower_burst_tower_potency_2"
+    ],
+    "cost": 430
+   },
+   {
+    "id": "tower_burst_tower_potency_4",
+    "tree": "tower",
+    "branch": "main",
+    "name": "Burst Tower Potency IV",
+    "icon": "node_tower_burst_potency",
+    "tier": 4,
+    "grid": {
+     "x": 4,
+     "y": 12
+    },
+    "requires": [
+     "tower_burst_tower_potency_3"
+    ],
+    "cost": 465
+   },
+   {
+    "id": "tower_burst_tower_potency_5",
+    "tree": "tower",
+    "branch": "main",
+    "name": "Burst Tower Potency V",
+    "icon": "node_tower_burst_potency",
+    "tier": 5,
+    "grid": {
+     "x": 5,
+     "y": 12
+    },
+    "requires": [
+     "tower_burst_tower_potency_4"
+    ],
+    "cost": 500
+   },
+   {
+    "id": "tower_bolt_rate_1",
+    "tree": "tower",
+    "branch": "main",
+    "name": "Bolt Fire Rate I",
+    "icon": "node_tower_bolt_rate",
+    "tier": 1,
+    "grid": {
+     "x": -1,
+     "y": 14
+    },
+    "requires": [
+     "tower_burst_tower_potency_1"
+    ],
+    "cost": 540
+   },
+   {
+    "id": "tower_bolt_rate_2",
+    "tree": "tower",
+    "branch": "main",
+    "name": "Bolt Fire Rate II",
+    "icon": "node_tower_bolt_rate",
+    "tier": 2,
+    "grid": {
+     "x": -2,
+     "y": 14
+    },
+    "requires": [
+     "tower_bolt_rate_1"
+    ],
+    "cost": 585
+   },
+   {
+    "id": "tower_bolt_rate_3",
+    "tree": "tower",
+    "branch": "main",
+    "name": "Bolt Fire Rate III",
+    "icon": "node_tower_bolt_rate",
+    "tier": 3,
+    "grid": {
+     "x": -3,
+     "y": 14
+    },
+    "requires": [
+     "tower_bolt_rate_2"
+    ],
+    "cost": 635
+   },
+   {
+    "id": "tower_bolt_rate_4",
+    "tree": "tower",
+    "branch": "main",
+    "name": "Bolt Fire Rate IV",
+    "icon": "node_tower_bolt_rate",
+    "tier": 4,
+    "grid": {
+     "x": -4,
+     "y": 14
+    },
+    "requires": [
+     "tower_bolt_rate_3"
+    ],
+    "cost": 685
+   },
+   {
+    "id": "tower_bolt_rate_5",
+    "tree": "tower",
+    "branch": "main",
+    "name": "Bolt Fire Rate V",
+    "icon": "node_tower_bolt_rate",
+    "tier": 5,
+    "grid": {
+     "x": -5,
+     "y": 14
+    },
+    "requires": [
+     "tower_bolt_rate_4"
+    ],
+    "cost": 745
+   },
+   {
+    "id": "tower_gate_strength_1",
+    "tree": "tower",
+    "branch": "main",
+    "name": "Portcullis Strength I",
+    "icon": "node_tower_gate",
+    "tier": 1,
+    "grid": {
+     "x": 1,
+     "y": 16
+    },
+    "requires": [
+     "tower_bolt_rate_1"
+    ],
+    "cost": 805
+   },
+   {
+    "id": "tower_gate_strength_2",
+    "tree": "tower",
+    "branch": "main",
+    "name": "Portcullis Strength II",
+    "icon": "node_tower_gate",
+    "tier": 2,
+    "grid": {
+     "x": 2,
+     "y": 16
+    },
+    "requires": [
+     "tower_gate_strength_1"
+    ],
+    "cost": 870
+   },
+   {
+    "id": "tower_gate_strength_3",
+    "tree": "tower",
+    "branch": "main",
+    "name": "Portcullis Strength III",
+    "icon": "node_tower_gate",
+    "tier": 3,
+    "grid": {
+     "x": 3,
+     "y": 16
+    },
+    "requires": [
+     "tower_gate_strength_2"
+    ],
+    "cost": 945
+   },
+   {
+    "id": "tower_gate_strength_4",
+    "tree": "tower",
+    "branch": "main",
+    "name": "Portcullis Strength IV",
+    "icon": "node_tower_gate",
+    "tier": 4,
+    "grid": {
+     "x": 4,
+     "y": 16
+    },
+    "requires": [
+     "tower_gate_strength_3"
+    ],
+    "cost": 1020
+   },
+   {
+    "id": "tower_gate_strength_5",
+    "tree": "tower",
+    "branch": "main",
+    "name": "Portcullis Strength V",
+    "icon": "node_tower_gate",
+    "tier": 5,
+    "grid": {
+     "x": 5,
+     "y": 16
+    },
+    "requires": [
+     "tower_gate_strength_4"
+    ],
+    "cost": 1105
+   },
+   {
+    "id": "tower_aura_radius_1",
+    "tree": "tower",
+    "branch": "main",
+    "name": "Aura Radius I",
+    "icon": "node_tower_aura",
+    "tier": 1,
+    "grid": {
+     "x": -1,
+     "y": 18
+    },
+    "requires": [
+     "tower_gate_strength_1"
+    ],
+    "cost": 1200
+   },
+   {
+    "id": "tower_aura_radius_2",
+    "tree": "tower",
+    "branch": "main",
+    "name": "Aura Radius II",
+    "icon": "node_tower_aura",
+    "tier": 2,
+    "grid": {
+     "x": -2,
+     "y": 18
+    },
+    "requires": [
+     "tower_aura_radius_1"
+    ],
+    "cost": 1300
+   },
+   {
+    "id": "tower_aura_radius_3",
+    "tree": "tower",
+    "branch": "main",
+    "name": "Aura Radius III",
+    "icon": "node_tower_aura",
+    "tier": 3,
+    "grid": {
+     "x": -3,
+     "y": 18
+    },
+    "requires": [
+     "tower_aura_radius_2"
+    ],
+    "cost": 1410
+   },
+   {
+    "id": "tower_aura_radius_4",
+    "tree": "tower",
+    "branch": "main",
+    "name": "Aura Radius IV",
+    "icon": "node_tower_aura",
+    "tier": 4,
+    "grid": {
+     "x": -4,
+     "y": 18
+    },
+    "requires": [
+     "tower_aura_radius_3"
+    ],
+    "cost": 1525
+   },
+   {
+    "id": "tower_aura_radius_5",
+    "tree": "tower",
+    "branch": "main",
+    "name": "Aura Radius V",
+    "icon": "node_tower_aura",
+    "tier": 5,
+    "grid": {
+     "x": -5,
+     "y": 18
+    },
+    "requires": [
+     "tower_aura_radius_4"
+    ],
+    "cost": 1655
+   }
+  ],
+  "spine": {
+   "x": 0,
+   "y0": 0,
+   "y1": 18
+  }
+ },
+ "circle": {
+  "nodes": [
+   {
+    "id": "circle_reticle_radius_1",
+    "tree": "circle",
+    "branch": "main",
+    "name": "Reticle Radius I",
+    "icon": "node_circle_radius",
+    "tier": 1,
+    "grid": {
+     "x": 1,
+     "y": 0
+    },
+    "requires": [],
+    "cost": 50
+   },
+   {
+    "id": "circle_reticle_radius_2",
+    "tree": "circle",
+    "branch": "main",
+    "name": "Reticle Radius II",
+    "icon": "node_circle_radius",
+    "tier": 2,
+    "grid": {
+     "x": 2,
+     "y": 0
+    },
+    "requires": [
+     "circle_reticle_radius_1"
+    ],
+    "cost": 55
+   },
+   {
+    "id": "circle_reticle_radius_3",
+    "tree": "circle",
+    "branch": "main",
+    "name": "Reticle Radius III",
+    "icon": "node_circle_radius",
+    "tier": 3,
+    "grid": {
+     "x": 3,
+     "y": 0
+    },
+    "requires": [
+     "circle_reticle_radius_2"
+    ],
+    "cost": 55
+   },
+   {
+    "id": "circle_reticle_radius_4",
+    "tree": "circle",
+    "branch": "main",
+    "name": "Reticle Radius IV",
+    "icon": "node_circle_radius",
+    "tier": 4,
+    "grid": {
+     "x": 4,
+     "y": 0
+    },
+    "requires": [
+     "circle_reticle_radius_3"
+    ],
+    "cost": 60
+   },
+   {
+    "id": "circle_reticle_radius_5",
+    "tree": "circle",
+    "branch": "main",
+    "name": "Reticle Radius V",
+    "icon": "node_circle_radius",
+    "tier": 5,
+    "grid": {
+     "x": 5,
+     "y": 0
+    },
+    "requires": [
+     "circle_reticle_radius_4"
+    ],
+    "cost": 60
+   },
+   {
+    "id": "circle_strike_damage_1",
+    "tree": "circle",
+    "branch": "main",
+    "name": "Strike Damage I",
+    "icon": "node_circle_damage",
+    "tier": 1,
+    "grid": {
+     "x": -1,
+     "y": 2
+    },
+    "requires": [
+     "circle_reticle_radius_1"
+    ],
+    "cost": 65
+   },
+   {
+    "id": "circle_strike_damage_2",
+    "tree": "circle",
+    "branch": "main",
+    "name": "Strike Damage II",
+    "icon": "node_circle_damage",
+    "tier": 2,
+    "grid": {
+     "x": -2,
+     "y": 2
+    },
+    "requires": [
+     "circle_strike_damage_1"
+    ],
+    "cost": 70
+   },
+   {
+    "id": "circle_strike_damage_3",
+    "tree": "circle",
+    "branch": "main",
+    "name": "Strike Damage III",
+    "icon": "node_circle_damage",
+    "tier": 3,
+    "grid": {
+     "x": -3,
+     "y": 2
+    },
+    "requires": [
+     "circle_strike_damage_2"
+    ],
+    "cost": 75
+   },
+   {
+    "id": "circle_strike_damage_4",
+    "tree": "circle",
+    "branch": "main",
+    "name": "Strike Damage IV",
+    "icon": "node_circle_damage",
+    "tier": 4,
+    "grid": {
+     "x": -4,
+     "y": 2
+    },
+    "requires": [
+     "circle_strike_damage_3"
+    ],
+    "cost": 80
+   },
+   {
+    "id": "circle_strike_damage_5",
+    "tree": "circle",
+    "branch": "main",
+    "name": "Strike Damage V",
+    "icon": "node_circle_damage",
+    "tier": 5,
+    "grid": {
+     "x": -5,
+     "y": 2
+    },
+    "requires": [
+     "circle_strike_damage_4"
+    ],
+    "cost": 85
+   },
+   {
+    "id": "circle_cooldown_1",
+    "tree": "circle",
+    "branch": "main",
+    "name": "Strike Cooldown I",
+    "icon": "node_circle_cooldown",
+    "tier": 1,
+    "grid": {
+     "x": 1,
+     "y": 4
+    },
+    "requires": [
+     "circle_strike_damage_1"
+    ],
+    "cost": 90
+   },
+   {
+    "id": "circle_cooldown_2",
+    "tree": "circle",
+    "branch": "main",
+    "name": "Strike Cooldown II",
+    "icon": "node_circle_cooldown",
+    "tier": 2,
+    "grid": {
+     "x": 2,
+     "y": 4
+    },
+    "requires": [
+     "circle_cooldown_1"
+    ],
+    "cost": 95
+   },
+   {
+    "id": "circle_cooldown_3",
+    "tree": "circle",
+    "branch": "main",
+    "name": "Strike Cooldown III",
+    "icon": "node_circle_cooldown",
+    "tier": 3,
+    "grid": {
+     "x": 3,
+     "y": 4
+    },
+    "requires": [
+     "circle_cooldown_2"
+    ],
+    "cost": 100
+   },
+   {
+    "id": "circle_cooldown_4",
+    "tree": "circle",
+    "branch": "main",
+    "name": "Strike Cooldown IV",
+    "icon": "node_circle_cooldown",
+    "tier": 4,
+    "grid": {
+     "x": 4,
+     "y": 4
+    },
+    "requires": [
+     "circle_cooldown_3"
+    ],
+    "cost": 105
+   },
+   {
+    "id": "circle_cooldown_5",
+    "tree": "circle",
+    "branch": "main",
+    "name": "Strike Cooldown V",
+    "icon": "node_circle_cooldown",
+    "tier": 5,
+    "grid": {
+     "x": 5,
+     "y": 4
+    },
+    "requires": [
+     "circle_cooldown_4"
+    ],
+    "cost": 115
+   },
+   {
+    "id": "circle_crit_threshold_1",
+    "tree": "circle",
+    "branch": "main",
+    "name": "Crit Chance I",
+    "icon": "node_circle_crit",
+    "tier": 1,
+    "grid": {
+     "x": -1,
+     "y": 6
+    },
+    "requires": [
+     "circle_cooldown_1"
+    ],
+    "cost": 120
+   },
+   {
+    "id": "circle_crit_threshold_2",
+    "tree": "circle",
+    "branch": "main",
+    "name": "Crit Chance II",
+    "icon": "node_circle_crit",
+    "tier": 2,
+    "grid": {
+     "x": -2,
+     "y": 6
+    },
+    "requires": [
+     "circle_crit_threshold_1"
+    ],
+    "cost": 130
+   },
+   {
+    "id": "circle_crit_threshold_3",
+    "tree": "circle",
+    "branch": "main",
+    "name": "Crit Chance III",
+    "icon": "node_circle_crit",
+    "tier": 3,
+    "grid": {
+     "x": -3,
+     "y": 6
+    },
+    "requires": [
+     "circle_crit_threshold_2"
+    ],
+    "cost": 140
+   },
+   {
+    "id": "circle_crit_threshold_4",
+    "tree": "circle",
+    "branch": "main",
+    "name": "Crit Chance IV",
+    "icon": "node_circle_crit",
+    "tier": 4,
+    "grid": {
+     "x": -4,
+     "y": 6
+    },
+    "requires": [
+     "circle_crit_threshold_3"
+    ],
+    "cost": 150
+   },
+   {
+    "id": "circle_crit_threshold_5",
+    "tree": "circle",
+    "branch": "main",
+    "name": "Crit Chance V",
+    "icon": "node_circle_crit",
+    "tier": 5,
+    "grid": {
+     "x": -5,
+     "y": 6
+    },
+    "requires": [
+     "circle_crit_threshold_4"
+    ],
+    "cost": 160
+   },
+   {
+    "id": "circle_execute_threshold_1",
+    "tree": "circle",
+    "branch": "main",
+    "name": "Execute Threshold I",
+    "icon": "node_circle_execute",
+    "tier": 1,
+    "grid": {
+     "x": 1,
+     "y": 8
+    },
+    "requires": [
+     "circle_crit_threshold_1"
+    ],
+    "cost": 175
+   },
+   {
+    "id": "circle_execute_threshold_2",
+    "tree": "circle",
+    "branch": "main",
+    "name": "Execute Threshold II",
+    "icon": "node_circle_execute",
+    "tier": 2,
+    "grid": {
+     "x": 2,
+     "y": 8
+    },
+    "requires": [
+     "circle_execute_threshold_1"
+    ],
+    "cost": 185
+   },
+   {
+    "id": "circle_execute_threshold_3",
+    "tree": "circle",
+    "branch": "main",
+    "name": "Execute Threshold III",
+    "icon": "node_circle_execute",
+    "tier": 3,
+    "grid": {
+     "x": 3,
+     "y": 8
+    },
+    "requires": [
+     "circle_execute_threshold_2"
+    ],
+    "cost": 200
+   },
+   {
+    "id": "circle_execute_threshold_4",
+    "tree": "circle",
+    "branch": "main",
+    "name": "Execute Threshold IV",
+    "icon": "node_circle_execute",
+    "tier": 4,
+    "grid": {
+     "x": 4,
+     "y": 8
+    },
+    "requires": [
+     "circle_execute_threshold_3"
+    ],
+    "cost": 215
+   },
+   {
+    "id": "circle_execute_threshold_5",
+    "tree": "circle",
+    "branch": "main",
+    "name": "Execute Threshold V",
+    "icon": "node_circle_execute",
+    "tier": 5,
+    "grid": {
+     "x": 5,
+     "y": 8
+    },
+    "requires": [
+     "circle_execute_threshold_4"
+    ],
+    "cost": 235
+   },
+   {
+    "id": "circle_status_proc_1",
+    "tree": "circle",
+    "branch": "main",
+    "name": "Status Proc Chance I",
+    "icon": "node_circle_status",
+    "tier": 1,
+    "grid": {
+     "x": -1,
+     "y": 10
+    },
+    "requires": [
+     "circle_execute_threshold_1"
+    ],
+    "cost": 250
+   },
+   {
+    "id": "circle_status_proc_2",
+    "tree": "circle",
+    "branch": "main",
+    "name": "Status Proc Chance II",
+    "icon": "node_circle_status",
+    "tier": 2,
+    "grid": {
+     "x": -2,
+     "y": 10
+    },
+    "requires": [
+     "circle_status_proc_1"
+    ],
+    "cost": 270
+   },
+   {
+    "id": "circle_status_proc_3",
+    "tree": "circle",
+    "branch": "main",
+    "name": "Status Proc Chance III",
+    "icon": "node_circle_status",
+    "tier": 3,
+    "grid": {
+     "x": -3,
+     "y": 10
+    },
+    "requires": [
+     "circle_status_proc_2"
+    ],
+    "cost": 290
+   },
+   {
+    "id": "circle_status_proc_4",
+    "tree": "circle",
+    "branch": "main",
+    "name": "Status Proc Chance IV",
+    "icon": "node_circle_status",
+    "tier": 4,
+    "grid": {
+     "x": -4,
+     "y": 10
+    },
+    "requires": [
+     "circle_status_proc_3"
+    ],
+    "cost": 315
+   },
+   {
+    "id": "circle_status_proc_5",
+    "tree": "circle",
+    "branch": "main",
+    "name": "Status Proc Chance V",
+    "icon": "node_circle_status",
+    "tier": 5,
+    "grid": {
+     "x": -5,
+     "y": 10
+    },
+    "requires": [
+     "circle_status_proc_4"
+    ],
+    "cost": 340
+   },
+   {
+    "id": "circle_burst_circle_radius_1",
+    "tree": "circle",
+    "branch": "main",
+    "name": "Burst Circle Radius I",
+    "icon": "node_circle_burst_radius",
+    "tier": 1,
+    "grid": {
+     "x": 1,
+     "y": 12
+    },
+    "requires": [
+     "circle_status_proc_1"
+    ],
+    "cost": 365
+   },
+   {
+    "id": "circle_burst_circle_radius_2",
+    "tree": "circle",
+    "branch": "main",
+    "name": "Burst Circle Radius II",
+    "icon": "node_circle_burst_radius",
+    "tier": 2,
+    "grid": {
+     "x": 2,
+     "y": 12
+    },
+    "requires": [
+     "circle_burst_circle_radius_1"
+    ],
+    "cost": 395
+   },
+   {
+    "id": "circle_burst_circle_radius_3",
+    "tree": "circle",
+    "branch": "main",
+    "name": "Burst Circle Radius III",
+    "icon": "node_circle_burst_radius",
+    "tier": 3,
+    "grid": {
+     "x": 3,
+     "y": 12
+    },
+    "requires": [
+     "circle_burst_circle_radius_2"
+    ],
+    "cost": 430
+   },
+   {
+    "id": "circle_burst_circle_radius_4",
+    "tree": "circle",
+    "branch": "main",
+    "name": "Burst Circle Radius IV",
+    "icon": "node_circle_burst_radius",
+    "tier": 4,
+    "grid": {
+     "x": 4,
+     "y": 12
+    },
+    "requires": [
+     "circle_burst_circle_radius_3"
+    ],
+    "cost": 465
+   },
+   {
+    "id": "circle_burst_circle_radius_5",
+    "tree": "circle",
+    "branch": "main",
+    "name": "Burst Circle Radius V",
+    "icon": "node_circle_burst_radius",
+    "tier": 5,
+    "grid": {
+     "x": 5,
+     "y": 12
+    },
+    "requires": [
+     "circle_burst_circle_radius_4"
+    ],
+    "cost": 500
+   },
+   {
+    "id": "circle_burst_circle_power_1",
+    "tree": "circle",
+    "branch": "main",
+    "name": "Burst Circle Power I",
+    "icon": "node_circle_burst_power",
+    "tier": 1,
+    "grid": {
+     "x": -1,
+     "y": 14
+    },
+    "requires": [
+     "circle_burst_circle_radius_1"
+    ],
+    "cost": 540
+   },
+   {
+    "id": "circle_burst_circle_power_2",
+    "tree": "circle",
+    "branch": "main",
+    "name": "Burst Circle Power II",
+    "icon": "node_circle_burst_power",
+    "tier": 2,
+    "grid": {
+     "x": -2,
+     "y": 14
+    },
+    "requires": [
+     "circle_burst_circle_power_1"
+    ],
+    "cost": 585
+   },
+   {
+    "id": "circle_burst_circle_power_3",
+    "tree": "circle",
+    "branch": "main",
+    "name": "Burst Circle Power III",
+    "icon": "node_circle_burst_power",
+    "tier": 3,
+    "grid": {
+     "x": -3,
+     "y": 14
+    },
+    "requires": [
+     "circle_burst_circle_power_2"
+    ],
+    "cost": 635
+   },
+   {
+    "id": "circle_burst_circle_power_4",
+    "tree": "circle",
+    "branch": "main",
+    "name": "Burst Circle Power IV",
+    "icon": "node_circle_burst_power",
+    "tier": 4,
+    "grid": {
+     "x": -4,
+     "y": 14
+    },
+    "requires": [
+     "circle_burst_circle_power_3"
+    ],
+    "cost": 685
+   },
+   {
+    "id": "circle_burst_circle_power_5",
+    "tree": "circle",
+    "branch": "main",
+    "name": "Burst Circle Power V",
+    "icon": "node_circle_burst_power",
+    "tier": 5,
+    "grid": {
+     "x": -5,
+     "y": 14
+    },
+    "requires": [
+     "circle_burst_circle_power_4"
+    ],
+    "cost": 745
+   },
+   {
+    "id": "circle_drag_speed_1",
+    "tree": "circle",
+    "branch": "main",
+    "name": "Drag Speed I",
+    "icon": "node_circle_drag_speed",
+    "tier": 1,
+    "grid": {
+     "x": 1,
+     "y": 16
+    },
+    "requires": [
+     "circle_burst_circle_power_1"
+    ],
+    "cost": 805
+   },
+   {
+    "id": "circle_drag_speed_2",
+    "tree": "circle",
+    "branch": "main",
+    "name": "Drag Speed II",
+    "icon": "node_circle_drag_speed",
+    "tier": 2,
+    "grid": {
+     "x": 2,
+     "y": 16
+    },
+    "requires": [
+     "circle_drag_speed_1"
+    ],
+    "cost": 870
+   },
+   {
+    "id": "circle_drag_speed_3",
+    "tree": "circle",
+    "branch": "main",
+    "name": "Drag Speed III",
+    "icon": "node_circle_drag_speed",
+    "tier": 3,
+    "grid": {
+     "x": 3,
+     "y": 16
+    },
+    "requires": [
+     "circle_drag_speed_2"
+    ],
+    "cost": 945
+   },
+   {
+    "id": "circle_drag_speed_4",
+    "tree": "circle",
+    "branch": "main",
+    "name": "Drag Speed IV",
+    "icon": "node_circle_drag_speed",
+    "tier": 4,
+    "grid": {
+     "x": 4,
+     "y": 16
+    },
+    "requires": [
+     "circle_drag_speed_3"
+    ],
+    "cost": 1020
+   },
+   {
+    "id": "circle_drag_speed_5",
+    "tree": "circle",
+    "branch": "main",
+    "name": "Drag Speed V",
+    "icon": "node_circle_drag_speed",
+    "tier": 5,
+    "grid": {
+     "x": 5,
+     "y": 16
+    },
+    "requires": [
+     "circle_drag_speed_4"
+    ],
+    "cost": 1105
+   },
+   {
+    "id": "circle_pierce_1",
+    "tree": "circle",
+    "branch": "main",
+    "name": "Strike Pierce I",
+    "icon": "node_circle_pierce",
+    "tier": 1,
+    "grid": {
+     "x": -1,
+     "y": 18
+    },
+    "requires": [
+     "circle_drag_speed_1"
+    ],
+    "cost": 1200
+   },
+   {
+    "id": "circle_pierce_2",
+    "tree": "circle",
+    "branch": "main",
+    "name": "Strike Pierce II",
+    "icon": "node_circle_pierce",
+    "tier": 2,
+    "grid": {
+     "x": -2,
+     "y": 18
+    },
+    "requires": [
+     "circle_pierce_1"
+    ],
+    "cost": 1300
+   },
+   {
+    "id": "circle_pierce_3",
+    "tree": "circle",
+    "branch": "main",
+    "name": "Strike Pierce III",
+    "icon": "node_circle_pierce",
+    "tier": 3,
+    "grid": {
+     "x": -3,
+     "y": 18
+    },
+    "requires": [
+     "circle_pierce_2"
+    ],
+    "cost": 1410
+   },
+   {
+    "id": "circle_pierce_4",
+    "tree": "circle",
+    "branch": "main",
+    "name": "Strike Pierce IV",
+    "icon": "node_circle_pierce",
+    "tier": 4,
+    "grid": {
+     "x": -4,
+     "y": 18
+    },
+    "requires": [
+     "circle_pierce_3"
+    ],
+    "cost": 1525
+   },
+   {
+    "id": "circle_pierce_5",
+    "tree": "circle",
+    "branch": "main",
+    "name": "Strike Pierce V",
+    "icon": "node_circle_pierce",
+    "tier": 5,
+    "grid": {
+     "x": -5,
+     "y": 18
+    },
+    "requires": [
+     "circle_pierce_4"
+    ],
+    "cost": 1655
+   }
+  ],
+  "spine": {
+   "x": 0,
+   "y0": 0,
+   "y1": 18
+  }
+ },
+ "soldier": {
+  "nodes": [
+   {
+    "id": "soldier_melee_scaling_1",
+    "tree": "soldier",
+    "branch": "main",
+    "name": "Melee Scaling I",
+    "icon": "node_soldier_melee",
+    "tier": 1,
+    "grid": {
+     "x": 1,
+     "y": 0
+    },
+    "requires": [],
+    "cost": 50
+   },
+   {
+    "id": "soldier_melee_scaling_2",
+    "tree": "soldier",
+    "branch": "main",
+    "name": "Melee Scaling II",
+    "icon": "node_soldier_melee",
+    "tier": 2,
+    "grid": {
+     "x": 2,
+     "y": 0
+    },
+    "requires": [
+     "soldier_melee_scaling_1"
+    ],
+    "cost": 55
+   },
+   {
+    "id": "soldier_melee_scaling_3",
+    "tree": "soldier",
+    "branch": "main",
+    "name": "Melee Scaling III",
+    "icon": "node_soldier_melee",
+    "tier": 3,
+    "grid": {
+     "x": 3,
+     "y": 0
+    },
+    "requires": [
+     "soldier_melee_scaling_2"
+    ],
+    "cost": 55
+   },
+   {
+    "id": "soldier_melee_scaling_4",
+    "tree": "soldier",
+    "branch": "main",
+    "name": "Melee Scaling IV",
+    "icon": "node_soldier_melee",
+    "tier": 4,
+    "grid": {
+     "x": 4,
+     "y": 0
+    },
+    "requires": [
+     "soldier_melee_scaling_3"
+    ],
+    "cost": 60
+   },
+   {
+    "id": "soldier_melee_scaling_5",
+    "tree": "soldier",
+    "branch": "main",
+    "name": "Melee Scaling V",
+    "icon": "node_soldier_melee",
+    "tier": 5,
+    "grid": {
+     "x": 5,
+     "y": 0
+    },
+    "requires": [
+     "soldier_melee_scaling_4"
+    ],
+    "cost": 60
+   },
+   {
+    "id": "soldier_ranged_scaling_1",
+    "tree": "soldier",
+    "branch": "main",
+    "name": "Ranged Scaling I",
+    "icon": "node_soldier_ranged",
+    "tier": 1,
+    "grid": {
+     "x": -1,
+     "y": 2
+    },
+    "requires": [
+     "soldier_melee_scaling_1"
+    ],
+    "cost": 65
+   },
+   {
+    "id": "soldier_ranged_scaling_2",
+    "tree": "soldier",
+    "branch": "main",
+    "name": "Ranged Scaling II",
+    "icon": "node_soldier_ranged",
+    "tier": 2,
+    "grid": {
+     "x": -2,
+     "y": 2
+    },
+    "requires": [
+     "soldier_ranged_scaling_1"
+    ],
+    "cost": 70
+   },
+   {
+    "id": "soldier_ranged_scaling_3",
+    "tree": "soldier",
+    "branch": "main",
+    "name": "Ranged Scaling III",
+    "icon": "node_soldier_ranged",
+    "tier": 3,
+    "grid": {
+     "x": -3,
+     "y": 2
+    },
+    "requires": [
+     "soldier_ranged_scaling_2"
+    ],
+    "cost": 75
+   },
+   {
+    "id": "soldier_ranged_scaling_4",
+    "tree": "soldier",
+    "branch": "main",
+    "name": "Ranged Scaling IV",
+    "icon": "node_soldier_ranged",
+    "tier": 4,
+    "grid": {
+     "x": -4,
+     "y": 2
+    },
+    "requires": [
+     "soldier_ranged_scaling_3"
+    ],
+    "cost": 80
+   },
+   {
+    "id": "soldier_ranged_scaling_5",
+    "tree": "soldier",
+    "branch": "main",
+    "name": "Ranged Scaling V",
+    "icon": "node_soldier_ranged",
+    "tier": 5,
+    "grid": {
+     "x": -5,
+     "y": 2
+    },
+    "requires": [
+     "soldier_ranged_scaling_4"
+    ],
+    "cost": 85
+   },
+   {
+    "id": "soldier_healer_scaling_1",
+    "tree": "soldier",
+    "branch": "main",
+    "name": "Healer Scaling I",
+    "icon": "node_soldier_healer",
+    "tier": 1,
+    "grid": {
+     "x": 1,
+     "y": 4
+    },
+    "requires": [
+     "soldier_ranged_scaling_1"
+    ],
+    "cost": 90
+   },
+   {
+    "id": "soldier_healer_scaling_2",
+    "tree": "soldier",
+    "branch": "main",
+    "name": "Healer Scaling II",
+    "icon": "node_soldier_healer",
+    "tier": 2,
+    "grid": {
+     "x": 2,
+     "y": 4
+    },
+    "requires": [
+     "soldier_healer_scaling_1"
+    ],
+    "cost": 95
+   },
+   {
+    "id": "soldier_healer_scaling_3",
+    "tree": "soldier",
+    "branch": "main",
+    "name": "Healer Scaling III",
+    "icon": "node_soldier_healer",
+    "tier": 3,
+    "grid": {
+     "x": 3,
+     "y": 4
+    },
+    "requires": [
+     "soldier_healer_scaling_2"
+    ],
+    "cost": 100
+   },
+   {
+    "id": "soldier_healer_scaling_4",
+    "tree": "soldier",
+    "branch": "main",
+    "name": "Healer Scaling IV",
+    "icon": "node_soldier_healer",
+    "tier": 4,
+    "grid": {
+     "x": 4,
+     "y": 4
+    },
+    "requires": [
+     "soldier_healer_scaling_3"
+    ],
+    "cost": 105
+   },
+   {
+    "id": "soldier_healer_scaling_5",
+    "tree": "soldier",
+    "branch": "main",
+    "name": "Healer Scaling V",
+    "icon": "node_soldier_healer",
+    "tier": 5,
+    "grid": {
+     "x": 5,
+     "y": 4
+    },
+    "requires": [
+     "soldier_healer_scaling_4"
+    ],
+    "cost": 115
+   },
+   {
+    "id": "soldier_mage_aoe_1",
+    "tree": "soldier",
+    "branch": "main",
+    "name": "Mage AoE Scaling I",
+    "icon": "node_soldier_mage",
+    "tier": 1,
+    "grid": {
+     "x": -1,
+     "y": 6
+    },
+    "requires": [
+     "soldier_healer_scaling_1"
+    ],
+    "cost": 120
+   },
+   {
+    "id": "soldier_mage_aoe_2",
+    "tree": "soldier",
+    "branch": "main",
+    "name": "Mage AoE Scaling II",
+    "icon": "node_soldier_mage",
+    "tier": 2,
+    "grid": {
+     "x": -2,
+     "y": 6
+    },
+    "requires": [
+     "soldier_mage_aoe_1"
+    ],
+    "cost": 130
+   },
+   {
+    "id": "soldier_mage_aoe_3",
+    "tree": "soldier",
+    "branch": "main",
+    "name": "Mage AoE Scaling III",
+    "icon": "node_soldier_mage",
+    "tier": 3,
+    "grid": {
+     "x": -3,
+     "y": 6
+    },
+    "requires": [
+     "soldier_mage_aoe_2"
+    ],
+    "cost": 140
+   },
+   {
+    "id": "soldier_mage_aoe_4",
+    "tree": "soldier",
+    "branch": "main",
+    "name": "Mage AoE Scaling IV",
+    "icon": "node_soldier_mage",
+    "tier": 4,
+    "grid": {
+     "x": -4,
+     "y": 6
+    },
+    "requires": [
+     "soldier_mage_aoe_3"
+    ],
+    "cost": 150
+   },
+   {
+    "id": "soldier_mage_aoe_5",
+    "tree": "soldier",
+    "branch": "main",
+    "name": "Mage AoE Scaling V",
+    "icon": "node_soldier_mage",
+    "tier": 5,
+    "grid": {
+     "x": -5,
+     "y": 6
+    },
+    "requires": [
+     "soldier_mage_aoe_4"
+    ],
+    "cost": 160
+   },
+   {
+    "id": "soldier_elemental_resonance_1",
+    "tree": "soldier",
+    "branch": "main",
+    "name": "Elemental Resonance I",
+    "icon": "node_soldier_resonance",
+    "tier": 1,
+    "grid": {
+     "x": 1,
+     "y": 8
+    },
+    "requires": [
+     "soldier_mage_aoe_1"
+    ],
+    "cost": 175
+   },
+   {
+    "id": "soldier_elemental_resonance_2",
+    "tree": "soldier",
+    "branch": "main",
+    "name": "Elemental Resonance II",
+    "icon": "node_soldier_resonance",
+    "tier": 2,
+    "grid": {
+     "x": 2,
+     "y": 8
+    },
+    "requires": [
+     "soldier_elemental_resonance_1"
+    ],
+    "cost": 185
+   },
+   {
+    "id": "soldier_elemental_resonance_3",
+    "tree": "soldier",
+    "branch": "main",
+    "name": "Elemental Resonance III",
+    "icon": "node_soldier_resonance",
+    "tier": 3,
+    "grid": {
+     "x": 3,
+     "y": 8
+    },
+    "requires": [
+     "soldier_elemental_resonance_2"
+    ],
+    "cost": 200
+   },
+   {
+    "id": "soldier_elemental_resonance_4",
+    "tree": "soldier",
+    "branch": "main",
+    "name": "Elemental Resonance IV",
+    "icon": "node_soldier_resonance",
+    "tier": 4,
+    "grid": {
+     "x": 4,
+     "y": 8
+    },
+    "requires": [
+     "soldier_elemental_resonance_3"
+    ],
+    "cost": 215
+   },
+   {
+    "id": "soldier_elemental_resonance_5",
+    "tree": "soldier",
+    "branch": "main",
+    "name": "Elemental Resonance V",
+    "icon": "node_soldier_resonance",
+    "tier": 5,
+    "grid": {
+     "x": 5,
+     "y": 8
+    },
+    "requires": [
+     "soldier_elemental_resonance_4"
+    ],
+    "cost": 235
+   },
+   {
+    "id": "soldier_attack_speed_1",
+    "tree": "soldier",
+    "branch": "main",
+    "name": "Attack Speed I",
+    "icon": "node_soldier_speed",
+    "tier": 1,
+    "grid": {
+     "x": -1,
+     "y": 10
+    },
+    "requires": [
+     "soldier_elemental_resonance_1"
+    ],
+    "cost": 250
+   },
+   {
+    "id": "soldier_attack_speed_2",
+    "tree": "soldier",
+    "branch": "main",
+    "name": "Attack Speed II",
+    "icon": "node_soldier_speed",
+    "tier": 2,
+    "grid": {
+     "x": -2,
+     "y": 10
+    },
+    "requires": [
+     "soldier_attack_speed_1"
+    ],
+    "cost": 270
+   },
+   {
+    "id": "soldier_attack_speed_3",
+    "tree": "soldier",
+    "branch": "main",
+    "name": "Attack Speed III",
+    "icon": "node_soldier_speed",
+    "tier": 3,
+    "grid": {
+     "x": -3,
+     "y": 10
+    },
+    "requires": [
+     "soldier_attack_speed_2"
+    ],
+    "cost": 290
+   },
+   {
+    "id": "soldier_attack_speed_4",
+    "tree": "soldier",
+    "branch": "main",
+    "name": "Attack Speed IV",
+    "icon": "node_soldier_speed",
+    "tier": 4,
+    "grid": {
+     "x": -4,
+     "y": 10
+    },
+    "requires": [
+     "soldier_attack_speed_3"
+    ],
+    "cost": 315
+   },
+   {
+    "id": "soldier_attack_speed_5",
+    "tree": "soldier",
+    "branch": "main",
+    "name": "Attack Speed V",
+    "icon": "node_soldier_speed",
+    "tier": 5,
+    "grid": {
+     "x": -5,
+     "y": 10
+    },
+    "requires": [
+     "soldier_attack_speed_4"
+    ],
+    "cost": 340
+   },
+   {
+    "id": "soldier_drop_level_floor_1",
+    "tree": "soldier",
+    "branch": "main",
+    "name": "Drop Level Floor I",
+    "icon": "node_soldier_drop_level",
+    "tier": 1,
+    "grid": {
+     "x": 1,
+     "y": 12
+    },
+    "requires": [
+     "soldier_attack_speed_1"
+    ],
+    "cost": 365
+   },
+   {
+    "id": "soldier_drop_level_floor_2",
+    "tree": "soldier",
+    "branch": "main",
+    "name": "Drop Level Floor II",
+    "icon": "node_soldier_drop_level",
+    "tier": 2,
+    "grid": {
+     "x": 2,
+     "y": 12
+    },
+    "requires": [
+     "soldier_drop_level_floor_1"
+    ],
+    "cost": 395
+   },
+   {
+    "id": "soldier_drop_level_floor_3",
+    "tree": "soldier",
+    "branch": "main",
+    "name": "Drop Level Floor III",
+    "icon": "node_soldier_drop_level",
+    "tier": 3,
+    "grid": {
+     "x": 3,
+     "y": 12
+    },
+    "requires": [
+     "soldier_drop_level_floor_2"
+    ],
+    "cost": 430
+   },
+   {
+    "id": "soldier_drop_level_floor_4",
+    "tree": "soldier",
+    "branch": "main",
+    "name": "Drop Level Floor IV",
+    "icon": "node_soldier_drop_level",
+    "tier": 4,
+    "grid": {
+     "x": 4,
+     "y": 12
+    },
+    "requires": [
+     "soldier_drop_level_floor_3"
+    ],
+    "cost": 465
+   },
+   {
+    "id": "soldier_drop_level_floor_5",
+    "tree": "soldier",
+    "branch": "main",
+    "name": "Drop Level Floor V",
+    "icon": "node_soldier_drop_level",
+    "tier": 5,
+    "grid": {
+     "x": 5,
+     "y": 12
+    },
+    "requires": [
+     "soldier_drop_level_floor_4"
+    ],
+    "cost": 500
+   },
+   {
+    "id": "soldier_mythic_core_chance_1",
+    "tree": "soldier",
+    "branch": "main",
+    "name": "Mythic Core Drop Chance I",
+    "icon": "node_soldier_mythic_core",
+    "tier": 1,
+    "grid": {
+     "x": -1,
+     "y": 14
+    },
+    "requires": [
+     "soldier_drop_level_floor_1"
+    ],
+    "cost": 540
+   },
+   {
+    "id": "soldier_mythic_core_chance_2",
+    "tree": "soldier",
+    "branch": "main",
+    "name": "Mythic Core Drop Chance II",
+    "icon": "node_soldier_mythic_core",
+    "tier": 2,
+    "grid": {
+     "x": -2,
+     "y": 14
+    },
+    "requires": [
+     "soldier_mythic_core_chance_1"
+    ],
+    "cost": 585
+   },
+   {
+    "id": "soldier_mythic_core_chance_3",
+    "tree": "soldier",
+    "branch": "main",
+    "name": "Mythic Core Drop Chance III",
+    "icon": "node_soldier_mythic_core",
+    "tier": 3,
+    "grid": {
+     "x": -3,
+     "y": 14
+    },
+    "requires": [
+     "soldier_mythic_core_chance_2"
+    ],
+    "cost": 635
+   },
+   {
+    "id": "soldier_mythic_core_chance_4",
+    "tree": "soldier",
+    "branch": "main",
+    "name": "Mythic Core Drop Chance IV",
+    "icon": "node_soldier_mythic_core",
+    "tier": 4,
+    "grid": {
+     "x": -4,
+     "y": 14
+    },
+    "requires": [
+     "soldier_mythic_core_chance_3"
+    ],
+    "cost": 685
+   },
+   {
+    "id": "soldier_mythic_core_chance_5",
+    "tree": "soldier",
+    "branch": "main",
+    "name": "Mythic Core Drop Chance V",
+    "icon": "node_soldier_mythic_core",
+    "tier": 5,
+    "grid": {
+     "x": -5,
+     "y": 14
+    },
+    "requires": [
+     "soldier_mythic_core_chance_4"
+    ],
+    "cost": 745
+   },
+   {
+    "id": "soldier_soldier_hp_1",
+    "tree": "soldier",
+    "branch": "main",
+    "name": "Soldier HP I",
+    "icon": "node_soldier_hp",
+    "tier": 1,
+    "grid": {
+     "x": 1,
+     "y": 16
+    },
+    "requires": [
+     "soldier_mythic_core_chance_1"
+    ],
+    "cost": 805
+   },
+   {
+    "id": "soldier_soldier_hp_2",
+    "tree": "soldier",
+    "branch": "main",
+    "name": "Soldier HP II",
+    "icon": "node_soldier_hp",
+    "tier": 2,
+    "grid": {
+     "x": 2,
+     "y": 16
+    },
+    "requires": [
+     "soldier_soldier_hp_1"
+    ],
+    "cost": 870
+   },
+   {
+    "id": "soldier_soldier_hp_3",
+    "tree": "soldier",
+    "branch": "main",
+    "name": "Soldier HP III",
+    "icon": "node_soldier_hp",
+    "tier": 3,
+    "grid": {
+     "x": 3,
+     "y": 16
+    },
+    "requires": [
+     "soldier_soldier_hp_2"
+    ],
+    "cost": 945
+   },
+   {
+    "id": "soldier_soldier_hp_4",
+    "tree": "soldier",
+    "branch": "main",
+    "name": "Soldier HP IV",
+    "icon": "node_soldier_hp",
+    "tier": 4,
+    "grid": {
+     "x": 4,
+     "y": 16
+    },
+    "requires": [
+     "soldier_soldier_hp_3"
+    ],
+    "cost": 1020
+   },
+   {
+    "id": "soldier_soldier_hp_5",
+    "tree": "soldier",
+    "branch": "main",
+    "name": "Soldier HP V",
+    "icon": "node_soldier_hp",
+    "tier": 5,
+    "grid": {
+     "x": 5,
+     "y": 16
+    },
+    "requires": [
+     "soldier_soldier_hp_4"
+    ],
+    "cost": 1105
+   },
+   {
+    "id": "soldier_skill_cooldown_1",
+    "tree": "soldier",
+    "branch": "main",
+    "name": "Skill Cooldown I",
+    "icon": "node_soldier_skill_cd",
+    "tier": 1,
+    "grid": {
+     "x": -1,
+     "y": 18
+    },
+    "requires": [
+     "soldier_soldier_hp_1"
+    ],
+    "cost": 1200
+   },
+   {
+    "id": "soldier_skill_cooldown_2",
+    "tree": "soldier",
+    "branch": "main",
+    "name": "Skill Cooldown II",
+    "icon": "node_soldier_skill_cd",
+    "tier": 2,
+    "grid": {
+     "x": -2,
+     "y": 18
+    },
+    "requires": [
+     "soldier_skill_cooldown_1"
+    ],
+    "cost": 1300
+   },
+   {
+    "id": "soldier_skill_cooldown_3",
+    "tree": "soldier",
+    "branch": "main",
+    "name": "Skill Cooldown III",
+    "icon": "node_soldier_skill_cd",
+    "tier": 3,
+    "grid": {
+     "x": -3,
+     "y": 18
+    },
+    "requires": [
+     "soldier_skill_cooldown_2"
+    ],
+    "cost": 1410
+   },
+   {
+    "id": "soldier_skill_cooldown_4",
+    "tree": "soldier",
+    "branch": "main",
+    "name": "Skill Cooldown IV",
+    "icon": "node_soldier_skill_cd",
+    "tier": 4,
+    "grid": {
+     "x": -4,
+     "y": 18
+    },
+    "requires": [
+     "soldier_skill_cooldown_3"
+    ],
+    "cost": 1525
+   },
+   {
+    "id": "soldier_skill_cooldown_5",
+    "tree": "soldier",
+    "branch": "main",
+    "name": "Skill Cooldown V",
+    "icon": "node_soldier_skill_cd",
+    "tier": 5,
+    "grid": {
+     "x": -5,
+     "y": 18
+    },
+    "requires": [
+     "soldier_skill_cooldown_4"
+    ],
+    "cost": 1655
+   }
+  ],
+  "spine": {
+   "x": 0,
+   "y0": 0,
+   "y1": 18
+  }
+ },
+ "money": {
+  "nodes": [
+   {
+    "id": "money_coin_drop_rate_1",
+    "tree": "money",
+    "branch": "trunk",
+    "name": "Coin Drop Rate I",
+    "icon": "node_money_coin_drop",
+    "tier": 1,
+    "grid": {
+     "x": 1,
+     "y": 0
+    },
+    "requires": [],
+    "cost": 50
+   },
+   {
+    "id": "money_coin_drop_rate_2",
+    "tree": "money",
+    "branch": "trunk",
+    "name": "Coin Drop Rate II",
+    "icon": "node_money_coin_drop",
+    "tier": 2,
+    "grid": {
+     "x": 2,
+     "y": 0
+    },
+    "requires": [
+     "money_coin_drop_rate_1"
+    ],
+    "cost": 55
+   },
+   {
+    "id": "money_coin_drop_rate_3",
+    "tree": "money",
+    "branch": "trunk",
+    "name": "Coin Drop Rate III",
+    "icon": "node_money_coin_drop",
+    "tier": 3,
+    "grid": {
+     "x": 3,
+     "y": 0
+    },
+    "requires": [
+     "money_coin_drop_rate_2"
+    ],
+    "cost": 55
+   },
+   {
+    "id": "money_coin_drop_rate_4",
+    "tree": "money",
+    "branch": "trunk",
+    "name": "Coin Drop Rate IV",
+    "icon": "node_money_coin_drop",
+    "tier": 4,
+    "grid": {
+     "x": 4,
+     "y": 0
+    },
+    "requires": [
+     "money_coin_drop_rate_3"
+    ],
+    "cost": 60
+   },
+   {
+    "id": "money_coin_drop_rate_5",
+    "tree": "money",
+    "branch": "trunk",
+    "name": "Coin Drop Rate V",
+    "icon": "node_money_coin_drop",
+    "tier": 5,
+    "grid": {
+     "x": 5,
+     "y": 0
+    },
+    "requires": [
+     "money_coin_drop_rate_4"
+    ],
+    "cost": 60
+   },
+   {
+    "id": "money_payout_multiplier_1",
+    "tree": "money",
+    "branch": "trunk",
+    "name": "Payout Multiplier I",
+    "icon": "node_money_payout",
+    "tier": 1,
+    "grid": {
+     "x": -1,
+     "y": 2
+    },
+    "requires": [
+     "money_coin_drop_rate_1"
+    ],
+    "cost": 65
+   },
+   {
+    "id": "money_payout_multiplier_2",
+    "tree": "money",
+    "branch": "trunk",
+    "name": "Payout Multiplier II",
+    "icon": "node_money_payout",
+    "tier": 2,
+    "grid": {
+     "x": -2,
+     "y": 2
+    },
+    "requires": [
+     "money_payout_multiplier_1"
+    ],
+    "cost": 70
+   },
+   {
+    "id": "money_payout_multiplier_3",
+    "tree": "money",
+    "branch": "trunk",
+    "name": "Payout Multiplier III",
+    "icon": "node_money_payout",
+    "tier": 3,
+    "grid": {
+     "x": -3,
+     "y": 2
+    },
+    "requires": [
+     "money_payout_multiplier_2"
+    ],
+    "cost": 75
+   },
+   {
+    "id": "money_payout_multiplier_4",
+    "tree": "money",
+    "branch": "trunk",
+    "name": "Payout Multiplier IV",
+    "icon": "node_money_payout",
+    "tier": 4,
+    "grid": {
+     "x": -4,
+     "y": 2
+    },
+    "requires": [
+     "money_payout_multiplier_3"
+    ],
+    "cost": 80
+   },
+   {
+    "id": "money_payout_multiplier_5",
+    "tree": "money",
+    "branch": "trunk",
+    "name": "Payout Multiplier V",
+    "icon": "node_money_payout",
+    "tier": 5,
+    "grid": {
+     "x": -5,
+     "y": 2
+    },
+    "requires": [
+     "money_payout_multiplier_4"
+    ],
+    "cost": 85
+   },
+   {
+    "id": "money_interest_1",
+    "tree": "money",
+    "branch": "trunk",
+    "name": "Wave Interest I",
+    "icon": "node_money_interest",
+    "tier": 1,
+    "grid": {
+     "x": 1,
+     "y": 4
+    },
+    "requires": [
+     "money_payout_multiplier_1"
+    ],
+    "cost": 90
+   },
+   {
+    "id": "money_interest_2",
+    "tree": "money",
+    "branch": "trunk",
+    "name": "Wave Interest II",
+    "icon": "node_money_interest",
+    "tier": 2,
+    "grid": {
+     "x": 2,
+     "y": 4
+    },
+    "requires": [
+     "money_interest_1"
+    ],
+    "cost": 95
+   },
+   {
+    "id": "money_interest_3",
+    "tree": "money",
+    "branch": "trunk",
+    "name": "Wave Interest III",
+    "icon": "node_money_interest",
+    "tier": 3,
+    "grid": {
+     "x": 3,
+     "y": 4
+    },
+    "requires": [
+     "money_interest_2"
+    ],
+    "cost": 100
+   },
+   {
+    "id": "money_interest_4",
+    "tree": "money",
+    "branch": "trunk",
+    "name": "Wave Interest IV",
+    "icon": "node_money_interest",
+    "tier": 4,
+    "grid": {
+     "x": 4,
+     "y": 4
+    },
+    "requires": [
+     "money_interest_3"
+    ],
+    "cost": 105
+   },
+   {
+    "id": "money_interest_5",
+    "tree": "money",
+    "branch": "trunk",
+    "name": "Wave Interest V",
+    "icon": "node_money_interest",
+    "tier": 5,
+    "grid": {
+     "x": 5,
+     "y": 4
+    },
+    "requires": [
+     "money_interest_4"
+    ],
+    "cost": 115
+   },
+   {
+    "id": "money_bounty_1",
+    "tree": "money",
+    "branch": "trunk",
+    "name": "Boss & Elite Bounty I",
+    "icon": "node_money_bounty",
+    "tier": 1,
+    "grid": {
+     "x": -1,
+     "y": 6
+    },
+    "requires": [
+     "money_interest_1"
+    ],
+    "cost": 120
+   },
+   {
+    "id": "money_bounty_2",
+    "tree": "money",
+    "branch": "trunk",
+    "name": "Boss & Elite Bounty II",
+    "icon": "node_money_bounty",
+    "tier": 2,
+    "grid": {
+     "x": -2,
+     "y": 6
+    },
+    "requires": [
+     "money_bounty_1"
+    ],
+    "cost": 130
+   },
+   {
+    "id": "money_bounty_3",
+    "tree": "money",
+    "branch": "trunk",
+    "name": "Boss & Elite Bounty III",
+    "icon": "node_money_bounty",
+    "tier": 3,
+    "grid": {
+     "x": -3,
+     "y": 6
+    },
+    "requires": [
+     "money_bounty_2"
+    ],
+    "cost": 140
+   },
+   {
+    "id": "money_bounty_4",
+    "tree": "money",
+    "branch": "trunk",
+    "name": "Boss & Elite Bounty IV",
+    "icon": "node_money_bounty",
+    "tier": 4,
+    "grid": {
+     "x": -4,
+     "y": 6
+    },
+    "requires": [
+     "money_bounty_3"
+    ],
+    "cost": 150
+   },
+   {
+    "id": "money_bounty_5",
+    "tree": "money",
+    "branch": "trunk",
+    "name": "Boss & Elite Bounty V",
+    "icon": "node_money_bounty",
+    "tier": 5,
+    "grid": {
+     "x": -5,
+     "y": 6
+    },
+    "requires": [
+     "money_bounty_4"
+    ],
+    "cost": 160
+   },
+   {
+    "id": "money_forge_unlock_1",
+    "tree": "money",
+    "branch": "blacksmith",
+    "name": "Forge: Craft Weapons I",
+    "icon": "node_smith_unlock",
+    "tier": 1,
+    "grid": {
+     "x": -7,
+     "y": 10
+    },
+    "requires": [
+     "money_bounty_1"
+    ],
+    "cost": 50
+   },
+   {
+    "id": "money_forge_unlock_2",
+    "tree": "money",
+    "branch": "blacksmith",
+    "name": "Forge: Craft Weapons II",
+    "icon": "node_smith_unlock",
+    "tier": 2,
+    "grid": {
+     "x": -8,
+     "y": 10
+    },
+    "requires": [
+     "money_forge_unlock_1"
+    ],
+    "cost": 55
+   },
+   {
+    "id": "money_forge_unlock_3",
+    "tree": "money",
+    "branch": "blacksmith",
+    "name": "Forge: Craft Weapons III",
+    "icon": "node_smith_unlock",
+    "tier": 3,
+    "grid": {
+     "x": -9,
+     "y": 10
+    },
+    "requires": [
+     "money_forge_unlock_2"
+    ],
+    "cost": 55
+   },
+   {
+    "id": "money_forge_unlock_4",
+    "tree": "money",
+    "branch": "blacksmith",
+    "name": "Forge: Craft Weapons IV",
+    "icon": "node_smith_unlock",
+    "tier": 4,
+    "grid": {
+     "x": -10,
+     "y": 10
+    },
+    "requires": [
+     "money_forge_unlock_3"
+    ],
+    "cost": 60
+   },
+   {
+    "id": "money_forge_unlock_5",
+    "tree": "money",
+    "branch": "blacksmith",
+    "name": "Forge: Craft Weapons V",
+    "icon": "node_smith_unlock",
+    "tier": 5,
+    "grid": {
+     "x": -11,
+     "y": 10
+    },
+    "requires": [
+     "money_forge_unlock_4"
+    ],
+    "cost": 60
+   },
+   {
+    "id": "money_tier_upgrade_1",
+    "tree": "money",
+    "branch": "blacksmith",
+    "name": "Forge: Upgrade Weapon Tier I",
+    "icon": "node_smith_tier",
+    "tier": 1,
+    "grid": {
+     "x": -7,
+     "y": 12
+    },
+    "requires": [
+     "money_forge_unlock_1"
+    ],
+    "cost": 65
+   },
+   {
+    "id": "money_tier_upgrade_2",
+    "tree": "money",
+    "branch": "blacksmith",
+    "name": "Forge: Upgrade Weapon Tier II",
+    "icon": "node_smith_tier",
+    "tier": 2,
+    "grid": {
+     "x": -8,
+     "y": 12
+    },
+    "requires": [
+     "money_tier_upgrade_1"
+    ],
+    "cost": 70
+   },
+   {
+    "id": "money_tier_upgrade_3",
+    "tree": "money",
+    "branch": "blacksmith",
+    "name": "Forge: Upgrade Weapon Tier III",
+    "icon": "node_smith_tier",
+    "tier": 3,
+    "grid": {
+     "x": -9,
+     "y": 12
+    },
+    "requires": [
+     "money_tier_upgrade_2"
+    ],
+    "cost": 75
+   },
+   {
+    "id": "money_tier_upgrade_4",
+    "tree": "money",
+    "branch": "blacksmith",
+    "name": "Forge: Upgrade Weapon Tier IV",
+    "icon": "node_smith_tier",
+    "tier": 4,
+    "grid": {
+     "x": -10,
+     "y": 12
+    },
+    "requires": [
+     "money_tier_upgrade_3"
+    ],
+    "cost": 80
+   },
+   {
+    "id": "money_tier_upgrade_5",
+    "tree": "money",
+    "branch": "blacksmith",
+    "name": "Forge: Upgrade Weapon Tier V",
+    "icon": "node_smith_tier",
+    "tier": 5,
+    "grid": {
+     "x": -11,
+     "y": 12
+    },
+    "requires": [
+     "money_tier_upgrade_4"
+    ],
+    "cost": 85
+   },
+   {
+    "id": "money_affix_craft_1",
+    "tree": "money",
+    "branch": "blacksmith",
+    "name": "Forge: Affix Crafting I",
+    "icon": "node_smith_affix",
+    "tier": 1,
+    "grid": {
+     "x": -7,
+     "y": 14
+    },
+    "requires": [
+     "money_tier_upgrade_1"
+    ],
+    "cost": 90
+   },
+   {
+    "id": "money_affix_craft_2",
+    "tree": "money",
+    "branch": "blacksmith",
+    "name": "Forge: Affix Crafting II",
+    "icon": "node_smith_affix",
+    "tier": 2,
+    "grid": {
+     "x": -8,
+     "y": 14
+    },
+    "requires": [
+     "money_affix_craft_1"
+    ],
+    "cost": 95
+   },
+   {
+    "id": "money_affix_craft_3",
+    "tree": "money",
+    "branch": "blacksmith",
+    "name": "Forge: Affix Crafting III",
+    "icon": "node_smith_affix",
+    "tier": 3,
+    "grid": {
+     "x": -9,
+     "y": 14
+    },
+    "requires": [
+     "money_affix_craft_2"
+    ],
+    "cost": 100
+   },
+   {
+    "id": "money_affix_craft_4",
+    "tree": "money",
+    "branch": "blacksmith",
+    "name": "Forge: Affix Crafting IV",
+    "icon": "node_smith_affix",
+    "tier": 4,
+    "grid": {
+     "x": -10,
+     "y": 14
+    },
+    "requires": [
+     "money_affix_craft_3"
+    ],
+    "cost": 105
+   },
+   {
+    "id": "money_affix_craft_5",
+    "tree": "money",
+    "branch": "blacksmith",
+    "name": "Forge: Affix Crafting V",
+    "icon": "node_smith_affix",
+    "tier": 5,
+    "grid": {
+     "x": -11,
+     "y": 14
+    },
+    "requires": [
+     "money_affix_craft_4"
+    ],
+    "cost": 115
+   },
+   {
+    "id": "money_sell_price_1",
+    "tree": "money",
+    "branch": "shop",
+    "name": "Shop: Sell Price I",
+    "icon": "node_shop_sell",
+    "tier": 1,
+    "grid": {
+     "x": 7,
+     "y": 10
+    },
+    "requires": [
+     "money_bounty_1"
+    ],
+    "cost": 50
+   },
+   {
+    "id": "money_sell_price_2",
+    "tree": "money",
+    "branch": "shop",
+    "name": "Shop: Sell Price II",
+    "icon": "node_shop_sell",
+    "tier": 2,
+    "grid": {
+     "x": 8,
+     "y": 10
+    },
+    "requires": [
+     "money_sell_price_1"
+    ],
+    "cost": 55
+   },
+   {
+    "id": "money_sell_price_3",
+    "tree": "money",
+    "branch": "shop",
+    "name": "Shop: Sell Price III",
+    "icon": "node_shop_sell",
+    "tier": 3,
+    "grid": {
+     "x": 9,
+     "y": 10
+    },
+    "requires": [
+     "money_sell_price_2"
+    ],
+    "cost": 55
+   },
+   {
+    "id": "money_sell_price_4",
+    "tree": "money",
+    "branch": "shop",
+    "name": "Shop: Sell Price IV",
+    "icon": "node_shop_sell",
+    "tier": 4,
+    "grid": {
+     "x": 10,
+     "y": 10
+    },
+    "requires": [
+     "money_sell_price_3"
+    ],
+    "cost": 60
+   },
+   {
+    "id": "money_sell_price_5",
+    "tree": "money",
+    "branch": "shop",
+    "name": "Shop: Sell Price V",
+    "icon": "node_shop_sell",
+    "tier": 5,
+    "grid": {
+     "x": 11,
+     "y": 10
+    },
+    "requires": [
+     "money_sell_price_4"
+    ],
+    "cost": 60
+   },
+   {
+    "id": "money_stock_size_1",
+    "tree": "money",
+    "branch": "shop",
+    "name": "Shop: Stock Size & Discount I",
+    "icon": "node_shop_stock",
+    "tier": 1,
+    "grid": {
+     "x": 7,
+     "y": 12
+    },
+    "requires": [
+     "money_sell_price_1"
+    ],
+    "cost": 65
+   },
+   {
+    "id": "money_stock_size_2",
+    "tree": "money",
+    "branch": "shop",
+    "name": "Shop: Stock Size & Discount II",
+    "icon": "node_shop_stock",
+    "tier": 2,
+    "grid": {
+     "x": 8,
+     "y": 12
+    },
+    "requires": [
+     "money_stock_size_1"
+    ],
+    "cost": 70
+   },
+   {
+    "id": "money_stock_size_3",
+    "tree": "money",
+    "branch": "shop",
+    "name": "Shop: Stock Size & Discount III",
+    "icon": "node_shop_stock",
+    "tier": 3,
+    "grid": {
+     "x": 9,
+     "y": 12
+    },
+    "requires": [
+     "money_stock_size_2"
+    ],
+    "cost": 75
+   },
+   {
+    "id": "money_stock_size_4",
+    "tree": "money",
+    "branch": "shop",
+    "name": "Shop: Stock Size & Discount IV",
+    "icon": "node_shop_stock",
+    "tier": 4,
+    "grid": {
+     "x": 10,
+     "y": 12
+    },
+    "requires": [
+     "money_stock_size_3"
+    ],
+    "cost": 80
+   },
+   {
+    "id": "money_stock_size_5",
+    "tree": "money",
+    "branch": "shop",
+    "name": "Shop: Stock Size & Discount V",
+    "icon": "node_shop_stock",
+    "tier": 5,
+    "grid": {
+     "x": 11,
+     "y": 12
+    },
+    "requires": [
+     "money_stock_size_4"
+    ],
+    "cost": 85
+   },
+   {
+    "id": "money_refresh_rarity_1",
+    "tree": "money",
+    "branch": "shop",
+    "name": "Shop: Rarity Refresh I",
+    "icon": "node_shop_refresh",
+    "tier": 1,
+    "grid": {
+     "x": 7,
+     "y": 14
+    },
+    "requires": [
+     "money_stock_size_1"
+    ],
+    "cost": 90
+   },
+   {
+    "id": "money_refresh_rarity_2",
+    "tree": "money",
+    "branch": "shop",
+    "name": "Shop: Rarity Refresh II",
+    "icon": "node_shop_refresh",
+    "tier": 2,
+    "grid": {
+     "x": 8,
+     "y": 14
+    },
+    "requires": [
+     "money_refresh_rarity_1"
+    ],
+    "cost": 95
+   },
+   {
+    "id": "money_refresh_rarity_3",
+    "tree": "money",
+    "branch": "shop",
+    "name": "Shop: Rarity Refresh III",
+    "icon": "node_shop_refresh",
+    "tier": 3,
+    "grid": {
+     "x": 9,
+     "y": 14
+    },
+    "requires": [
+     "money_refresh_rarity_2"
+    ],
+    "cost": 100
+   },
+   {
+    "id": "money_refresh_rarity_4",
+    "tree": "money",
+    "branch": "shop",
+    "name": "Shop: Rarity Refresh IV",
+    "icon": "node_shop_refresh",
+    "tier": 4,
+    "grid": {
+     "x": 10,
+     "y": 14
+    },
+    "requires": [
+     "money_refresh_rarity_3"
+    ],
+    "cost": 105
+   },
+   {
+    "id": "money_refresh_rarity_5",
+    "tree": "money",
+    "branch": "shop",
+    "name": "Shop: Rarity Refresh V",
+    "icon": "node_shop_refresh",
+    "tier": 5,
+    "grid": {
+     "x": 11,
+     "y": 14
+    },
+    "requires": [
+     "money_refresh_rarity_4"
+    ],
+    "cost": 115
+   }
+  ],
+  "spine": {
+   "x": 0,
+   "y0": 0,
+   "y1": 8
+  },
+  "fork": {
+   "at": {
+    "x": 0,
+    "y": 8
+   },
+   "blacksmith_spine": {
+    "x": -6,
+    "y0": 8,
+    "y1": 14
+   },
+   "shop_spine": {
+    "x": 6,
+    "y0": 8,
+    "y1": 14
+   }
+  }
+ }
+}

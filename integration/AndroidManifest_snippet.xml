@@ -1,0 +1,28 @@
+<!-- AndroidManifest.xml: add/merge these attributes on your main <activity> -->
+<activity
+    android:name=".MainActivity"
+    android:screenOrientation="sensorLandscape"
+    android:theme="@style/AppTheme.Fullscreen"
+    android:configChanges="orientation|keyboardHidden|keyboard|screenSize|smallestScreenSize|screenLayout|uiMode|navigation"
+    android:exported="true"
+    android:launchMode="singleTask" />
+
+<!-- res/values/styles.xml -->
+<style name="AppTheme.Fullscreen" parent="Theme.AppCompat.NoActionBar">
+    <item name="android:windowBackground">@color/game_dark</item>
+    <item name="android:statusBarColor">@android:color/transparent</item>
+    <item name="android:navigationBarColor">@android:color/transparent</item>
+    <item name="android:windowFullscreen">true</item>
+    <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+</style>
+<!-- res/values/colors.xml -->
+<color name="game_dark">#090608</color>
+
+<!-- res/values-v28/styles.xml (same style name; adds the cutout mode for API 28-29; the activity code upgrades it to ALWAYS on API 30+) -->
+<style name="AppTheme.Fullscreen" parent="Theme.AppCompat.NoActionBar">
+    <item name="android:windowBackground">@color/game_dark</item>
+    <item name="android:statusBarColor">@android:color/transparent</item>
+    <item name="android:navigationBarColor">@android:color/transparent</item>
+    <item name="android:windowFullscreen">true</item>
+    <item name="android:windowLayoutInDisplayCutoutMode">shortEdges</item>
+</style>

@@ -1,0 +1,79 @@
+name: Unzip
+
+on:
+  push:
+    branches: [main, master]
+    paths:
+      - "obsidian-citadel.zip"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: unzip-${{ github.ref }}
+  cancel-in-progress: false
+
+env:
+  ZIP_NAME: obsidian-citadel.zip
+
+jobs:
+  unzip:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v5
+
+      - name: Extract archive into repo root
+        id: extract
+        run: |
+          set -euo pipefail
+          if [ ! -f "$ZIP_NAME" ]; then
+            echo "No $ZIP_NAME in repo root, nothing to extract."
+            printf 'found=false\n' >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          TMP="$(mktemp -d)"
+          unzip -q -o "$ZIP_NAME" -d "$TMP"
+          rm -rf "$TMP/__MACOSX"
+          SRC="$TMP"
+          # tolerate an accidental single wrapper folder inside the zip
+          if [ "$(find "$TMP" -mindepth 1 -maxdepth 1 | wc -l)" -eq 1 ]; then
+            ONLY="$(find "$TMP" -mindepth 1 -maxdepth 1)"
+            if [ -d "$ONLY" ]; then SRC="$ONLY"; fi
+          fi
+          if [ ! -f "$SRC/index.html" ]; then
+            echo "::error::index.html not found at the archive root"
+            exit 1
+          fi
+          # never let an archive overwrite workflows or git metadata
+          (cd "$SRC" && tar --exclude='./.git' --exclude='./.github' -cf - .) | tar -xf -
+          rm -f "$ZIP_NAME"
+          printf 'found=true\n' >> "$GITHUB_OUTPUT"
+
+      - name: Commit and push extracted files
+        id: push
+        if: steps.extract.outputs.found == 'true'
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "Nothing to commit."
+            printf 'changed=false\n' >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git commit -m "Extract $ZIP_NAME"
+          git push origin "HEAD:${GITHUB_REF_NAME}"
+          printf 'changed=true\n' >> "$GITHUB_OUTPUT"
+
+      # Pushes made with GITHUB_TOKEN do not trigger other workflows, so start the build explicitly.
+      - name: Start Build APK
+        if: steps.push.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run build-apk.yml --ref "$GITHUB_REF_NAME"
+        
